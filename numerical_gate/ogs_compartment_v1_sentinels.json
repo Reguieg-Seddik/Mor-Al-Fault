@@ -1,0 +1,331 @@
+{
+  "fidelity_gate_passed": true,
+  "max_abs_patch100_difference_mpa": 0.31163034971629244,
+  "runs": [
+    {
+      "M0R_dp": 1.474733434036603,
+      "M0R_dp_error_vs_production": 0.0056107883778884204,
+      "M0R_error_vs_production": -0.02664672027749404,
+      "M0R_margin": 13.867049963262298,
+      "M0_margin": 12.547320978803839,
+      "case": "S1-013",
+      "configuration": "sealing__closed_compartment__single_planar__normal",
+      "level": "nominal",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 13.731566892594085,
+        "maximum_fault_pressure_increase_mpa": 1.4691226456587145,
+        "patch100_minimum_margin_mpa": 13.893696683539792,
+        "patch200_minimum_margin_mpa": 13.914086743892081,
+        "patch50_minimum_margin_mpa": 13.843402791271526
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 13.809260804356857,
+        "maximum_fault_pressure_increase_mpa": 1.388153350624762,
+        "patch100_minimum_margin_mpa": 13.886655831023306,
+        "patch200_minimum_margin_mpa": 13.916401437254825,
+        "patch50_minimum_margin_mpa": 13.809260804356859
+      },
+      "q_mpa": 2.4087493405062066,
+      "runtime_production_s": 1101.2835965156555,
+      "runtime_screening_s": 15.31829023361206
+    },
+    {
+      "M0R_dp": 11.02032551343856,
+      "M0R_dp_error_vs_production": 0.04192810832430993,
+      "M0R_error_vs_production": 0.07821379136976958,
+      "M0R_margin": 12.958612419804505,
+      "M0_margin": 3.170123629001203,
+      "case": "S1-013",
+      "configuration": "sealing__closed_compartment__single_planar__normal",
+      "level": "upper",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 12.019352432810058,
+        "maximum_fault_pressure_increase_mpa": 10.97839740511425,
+        "patch100_minimum_margin_mpa": 12.880398628434735,
+        "patch200_minimum_margin_mpa": 13.045292573581005,
+        "patch50_minimum_margin_mpa": 12.646240879240727
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 12.595706945302036,
+        "maximum_fault_pressure_increase_mpa": 10.373333525918778,
+        "patch100_minimum_margin_mpa": 13.062378887569153,
+        "patch200_minimum_margin_mpa": 13.24018386759661,
+        "patch50_minimum_margin_mpa": 12.595706945302036
+      },
+      "q_mpa": 18.0,
+      "runtime_production_s": 994.1953113079071,
+      "runtime_screening_s": 16.926737785339355
+    },
+    {
+      "M0R_dp": 8.731388834283843,
+      "M0R_dp_error_vs_production": -0.5030922752518894,
+      "M0R_error_vs_production": 0.2212047597416955,
+      "M0R_margin": 8.790406997932772,
+      "M0_margin": 9.540927311559559,
+      "case": "S1-014",
+      "configuration": "sealing__closed_compartment__single_planar__reverse",
+      "level": "nominal",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 8.470560534849893,
+        "maximum_fault_pressure_increase_mpa": 9.234481109535732,
+        "patch100_minimum_margin_mpa": 8.569202238191076,
+        "patch200_minimum_margin_mpa": 8.71047312621434,
+        "patch50_minimum_margin_mpa": 8.499492184246602
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 8.781198250909016,
+        "maximum_fault_pressure_increase_mpa": 8.876356732652791,
+        "patch100_minimum_margin_mpa": 8.827769579895914,
+        "patch200_minimum_margin_mpa": 8.938468614433415,
+        "patch50_minimum_margin_mpa": 8.781198250909016
+      },
+      "q_mpa": 14.931967882463962,
+      "runtime_production_s": 1175.682841539383,
+      "runtime_screening_s": 16.50812792778015
+    },
+    {
+      "M0R_dp": 10.52540430398883,
+      "M0R_dp_error_vs_production": -0.6064613176438396,
+      "M0R_error_vs_production": 0.26665527141432843,
+      "M0R_margin": 7.366507434713909,
+      "M0_margin": 8.27123518068954,
+      "case": "S1-014",
+      "configuration": "sealing__closed_compartment__single_planar__reverse",
+      "level": "upper",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 6.9809428036536705,
+        "maximum_fault_pressure_increase_mpa": 11.13186562163267,
+        "patch100_minimum_margin_mpa": 7.09985216329958,
+        "patch200_minimum_margin_mpa": 7.270149678242829,
+        "patch50_minimum_margin_mpa": 7.0158187749437095
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 7.355379157076575,
+        "maximum_fault_pressure_increase_mpa": 10.700158375241141,
+        "patch100_minimum_margin_mpa": 7.411482513015873,
+        "patch200_minimum_margin_mpa": 7.544952115061741,
+        "patch50_minimum_margin_mpa": 7.355379157076575
+      },
+      "q_mpa": 18.0,
+      "runtime_production_s": 937.9855620861053,
+      "runtime_screening_s": 16.68594455718994
+    },
+    {
+      "M0R_dp": 9.560003213873463,
+      "M0R_dp_error_vs_production": -0.61242075024286,
+      "M0R_error_vs_production": 0.1272499772266391,
+      "M0R_margin": 4.130169802637384,
+      "M0_margin": -2.8809440851628354,
+      "case": "S1-031",
+      "configuration": "intermediate__closed_compartment__single_planar__normal",
+      "level": "nominal",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 2.876868772121869,
+        "maximum_fault_pressure_increase_mpa": 10.172423964116323,
+        "patch100_minimum_margin_mpa": 4.0029198254107445,
+        "patch200_minimum_margin_mpa": 4.1303809927162165,
+        "patch50_minimum_margin_mpa": 3.6712497231269543
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 3.3860855345069822,
+        "maximum_fault_pressure_increase_mpa": 9.640938924380698,
+        "patch100_minimum_margin_mpa": 3.9629559010529314,
+        "patch200_minimum_margin_mpa": 4.157756779581657,
+        "patch50_minimum_margin_mpa": 3.3860855345069822
+      },
+      "q_mpa": 14.54886462025435,
+      "runtime_production_s": 1045.1842157840729,
+      "runtime_screening_s": 18.32080078125
+    },
+    {
+      "M0R_dp": 11.827731052645808,
+      "M0R_dp_error_vs_production": -0.757693012715352,
+      "M0R_error_vs_production": 0.15743765602161464,
+      "M0R_margin": 4.0078569708623,
+      "M0_margin": -4.666362858272225,
+      "case": "S1-031",
+      "configuration": "intermediate__closed_compartment__single_planar__normal",
+      "level": "upper",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 2.4572430201255195,
+        "maximum_fault_pressure_increase_mpa": 12.58542406536116,
+        "patch100_minimum_margin_mpa": 3.8504193148406856,
+        "patch200_minimum_margin_mpa": 4.008116774227304,
+        "patch50_minimum_margin_mpa": 3.440070245366561
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 3.086712954584818,
+        "maximum_fault_pressure_increase_mpa": 11.927865510679194,
+        "patch100_minimum_margin_mpa": 3.8007497132473005,
+        "patch200_minimum_margin_mpa": 4.041846338880271,
+        "patch50_minimum_margin_mpa": 3.086712954584818
+      },
+      "q_mpa": 18.0,
+      "runtime_production_s": 1046.847335100174,
+      "runtime_screening_s": 19.90498161315918
+    },
+    {
+      "M0R_dp": 5.718027987028874,
+      "M0R_dp_error_vs_production": -0.9983454098017202,
+      "M0R_error_vs_production": 0.72954168801484,
+      "M0R_margin": 7.931372618786968,
+      "M0_margin": 7.380374063712674,
+      "case": "S1-032",
+      "configuration": "intermediate__closed_compartment__single_planar__reverse",
+      "level": "nominal",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 7.200732438282164,
+        "maximum_fault_pressure_increase_mpa": 6.716373396830594,
+        "patch100_minimum_margin_mpa": 7.201830930772128,
+        "patch200_minimum_margin_mpa": 7.20376469240187,
+        "patch50_minimum_margin_mpa": 7.201621187634771
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 7.20948737193185,
+        "maximum_fault_pressure_increase_mpa": 6.6442400257487755,
+        "patch100_minimum_margin_mpa": 7.221071599979626,
+        "patch200_minimum_margin_mpa": 7.226461331419391,
+        "patch50_minimum_margin_mpa": 7.20948737193185
+      },
+      "q_mpa": 6.758283540283936,
+      "runtime_production_s": 888.6009922027588,
+      "runtime_screening_s": 14.694048166275024
+    },
+    {
+      "M0R_dp": 15.229385265211226,
+      "M0R_dp_error_vs_production": -2.6589912244401734,
+      "M0R_error_vs_production": 1.9430614843666403,
+      "M0R_margin": 0.7442213028676452,
+      "M0_margin": -0.7233072392865143,
+      "case": "S1-032",
+      "configuration": "intermediate__closed_compartment__single_planar__reverse",
+      "level": "upper",
+      "ogs_production": {
+        "element_minimum_margin_mpa": -1.2017666315021682,
+        "maximum_fault_pressure_increase_mpa": 17.8883764896514,
+        "patch100_minimum_margin_mpa": -1.198840181498995,
+        "patch200_minimum_margin_mpa": -1.1936892507526844,
+        "patch50_minimum_margin_mpa": -1.1993979811026818
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": -1.178454892575643,
+        "maximum_fault_pressure_increase_mpa": 17.696256625131014,
+        "patch100_minimum_margin_mpa": -1.1475966236812154,
+        "patch200_minimum_margin_mpa": -1.1332402854602057,
+        "patch50_minimum_margin_mpa": -1.178454892575643
+      },
+      "q_mpa": 18.0,
+      "runtime_production_s": 908.253452539444,
+      "runtime_screening_s": 16.412764072418213
+    },
+    {
+      "M0R_dp": 2.0641553354457978,
+      "M0R_dp_error_vs_production": -0.056643208715402515,
+      "M0R_error_vs_production": 0.009357264706392254,
+      "M0R_margin": 0.40846859636506494,
+      "M0_margin": -0.5162367064824203,
+      "case": "S1-049",
+      "configuration": "conductive__closed_compartment__single_planar__normal",
+      "level": "nominal",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 0.11356111889740453,
+        "maximum_fault_pressure_increase_mpa": 2.1207985441612003,
+        "patch100_minimum_margin_mpa": 0.3991113316586727,
+        "patch200_minimum_margin_mpa": 0.430055348530523,
+        "patch50_minimum_margin_mpa": 0.316558278201393
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 0.2699171024341099,
+        "maximum_fault_pressure_increase_mpa": 2.0143444833342308,
+        "patch100_minimum_margin_mpa": 0.3903151722079219,
+        "patch200_minimum_margin_mpa": 0.4329625859221346,
+        "patch50_minimum_margin_mpa": 0.2699171024341099
+      },
+      "q_mpa": 3.246224906988602,
+      "runtime_production_s": 832.4025926589966,
+      "runtime_screening_s": 22.723729372024536
+    },
+    {
+      "M0R_dp": 11.445539696906408,
+      "M0R_dp_error_vs_production": -0.31395733673666726,
+      "M0R_error_vs_production": 0.06304502695477926,
+      "M0R_margin": -0.3329680249431419,
+      "M0_margin": -5.460368598890234,
+      "case": "S1-049",
+      "configuration": "conductive__closed_compartment__single_planar__normal",
+      "level": "upper",
+      "ogs_production": {
+        "element_minimum_margin_mpa": -2.0403108324073944,
+        "maximum_fault_pressure_increase_mpa": 11.759497033643076,
+        "patch100_minimum_margin_mpa": -0.3960130518979212,
+        "patch200_minimum_margin_mpa": -0.21939110176853335,
+        "patch50_minimum_margin_mpa": -0.868165950780537
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": -1.1105718064517314,
+        "maximum_fault_pressure_increase_mpa": 11.169300782602509,
+        "patch100_minimum_margin_mpa": -0.43743333569685006,
+        "patch200_minimum_margin_mpa": -0.19948624327616366,
+        "patch50_minimum_margin_mpa": -1.1105718064517314
+      },
+      "q_mpa": 18.0,
+      "runtime_production_s": 930.3511037826538,
+      "runtime_screening_s": 25.03619408607483
+    },
+    {
+      "M0R_dp": 9.823457079838688,
+      "M0R_dp_error_vs_production": -1.2813525873476816,
+      "M0R_error_vs_production": 0.5822930738777856,
+      "M0R_margin": 5.9773686805664,
+      "M0_margin": 9.569011309197432,
+      "case": "S1-050",
+      "configuration": "conductive__closed_compartment__single_planar__reverse",
+      "level": "nominal",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 5.2468987212782014,
+        "maximum_fault_pressure_increase_mpa": 11.10480966718637,
+        "patch100_minimum_margin_mpa": 5.395075606688614,
+        "patch200_minimum_margin_mpa": 5.590605902577806,
+        "patch50_minimum_margin_mpa": 5.289747212761778
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 5.57749951193841,
+        "maximum_fault_pressure_increase_mpa": 10.772153933670676,
+        "patch100_minimum_margin_mpa": 5.652399026761665,
+        "patch200_minimum_margin_mpa": 5.804446943276767,
+        "patch50_minimum_margin_mpa": 5.57749951193841
+      },
+      "q_mpa": 15.769443448946358,
+      "runtime_production_s": 1042.4251370429993,
+      "runtime_screening_s": 17.88054895401001
+    },
+    {
+      "M0R_dp": 11.212965632525911,
+      "M0R_dp_error_vs_production": -1.4625938572627497,
+      "M0R_error_vs_production": 0.6646784299845834,
+      "M0R_margin": 4.889411870980848,
+      "M0_margin": 8.989085237682836,
+      "case": "S1-050",
+      "configuration": "conductive__closed_compartment__single_planar__reverse",
+      "level": "upper",
+      "ogs_production": {
+        "element_minimum_margin_mpa": 4.055592418736636,
+        "maximum_fault_pressure_increase_mpa": 12.675559489788661,
+        "patch100_minimum_margin_mpa": 4.224733440996265,
+        "patch200_minimum_margin_mpa": 4.447930896593596,
+        "patch50_minimum_margin_mpa": 4.104482971942627
+      },
+      "ogs_screening": {
+        "element_minimum_margin_mpa": 4.432951502447032,
+        "maximum_fault_pressure_increase_mpa": 12.295852327756776,
+        "patch100_minimum_margin_mpa": 4.51840442952,
+        "patch200_minimum_margin_mpa": 4.691987674402994,
+        "patch50_minimum_margin_mpa": 4.432951502447032
+      },
+      "q_mpa": 18.0,
+      "runtime_production_s": 1058.183832168579,
+      "runtime_screening_s": 18.11793565750122
+    }
+  ],
+  "status": "ogs_compartment_sentinels_v1"
+}

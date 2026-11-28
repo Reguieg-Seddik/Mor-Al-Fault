@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_before_execution",
+  "campaigns": {
+    "open": "ogs_physics_ablation_v1 (12 replicates, D0 = 24, B = 48 and 72, batch 6)",
+    "compartment": "ogs_compartment_campaign_v1 (12 replicates, D0 = 36, B = 72 and 108, batch 6)"
+  },
+  "gp_reference": "GP arms are read from outputs/ogs_physics_ablation_v1_results.json and outputs/ogs_compartment_campaign_v1_results.json, replicate by replicate",
+  "seed_base": 20261122,
+  "analysis": {
+    "status": "exploratory; the decision on the role of any learner is taken after the results are seen and is reported as such",
+    "contrasts": "each learner arm minus its GP counterpart; physics_margin minus m0r_active_u and minus m0r_qmc",
+    "endpoints": {
+      "open": "recall on the extended set at B = 72 (also the 480-run test set)",
+      "compartment": "recall on the closed-compartment test runs at B = 108 (also all test runs, and B = 72)"
+    },
+    "inference": "exact two-sided sign-flip test over the 12 replicates and paired bootstrap 95% interval; Holm adjustment over all contrasts of a campaign"
+  },
+  "scope": "Part D: four further acquisition criteria with the per-factor GP of the article (EFF, U with kriging-believer batch, SUR, EIG), on the two OpenGeoSys campaigns with unchanged pools, designs, budgets and test sets. No tuning: EFF uses eps = 2 sigma (Bichon et al. 2008); SUR and EIG integrate over the remaining candidates with 5-point Gauss-Hermite rules; the GP is refitted at each batch with the evaluation budget of the reference campaign.",
+  "learners": {},
+  "arms": {
+    "eff_zero": {
+      "learner": "per-factor GP",
+      "acquisition": "eff",
+      "label": "EFF",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "eff_m0r": {
+      "learner": "per-factor GP",
+      "acquisition": "eff",
+      "label": "EFF",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "ukb_zero": {
+      "learner": "per-factor GP",
+      "acquisition": "u_kb",
+      "label": "U, kriging-believer batch",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "ukb_m0r": {
+      "learner": "per-factor GP",
+      "acquisition": "u_kb",
+      "label": "U, kriging-believer batch",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "sur_zero": {
+      "learner": "per-factor GP",
+      "acquisition": "sur",
+      "label": "SUR",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "sur_m0r": {
+      "learner": "per-factor GP",
+      "acquisition": "sur",
+      "label": "SUR",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "eig_zero": {
+      "learner": "per-factor GP",
+      "acquisition": "eig",
+      "label": "EIG",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "eig_m0r": {
+      "learner": "per-factor GP",
+      "acquisition": "eig",
+      "label": "EIG",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    }
+  },
+  "implementation_files": [
+    "src/paper1/alt_acquisition.py",
+    "experiments/run_alt_d_campaign.py",
+    "experiments/run_alt_learners_campaign.py",
+    "src/paper1/alt_gp_jax.py",
+    "src/paper1/alt_learners.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/acquisition.py",
+    "src/paper1/metrics.py",
+    "src/paper1/scenario_generator.py",
+    "src/paper1/recalibrated_model.py",
+    "experiments/run_ogs_compartment_al.py",
+    "experiments/run_ogs_oracle_al.py",
+    "experiments/build_ogs_oracle_manifests.py",
+    "experiments/ogs_physics_ablation_v1.yaml",
+    "experiments/ogs_compartment_campaign_v1.yaml",
+    "experiments/alt_learners_campaign_v1d.yaml"
+  ]
+}

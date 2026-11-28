@@ -1,0 +1,79 @@
+{
+  "result": {
+    "all_4800": {
+      "M0": {
+        "confusion": {
+          "both": 63,
+          "model_only": 384,
+          "neither": 4238,
+          "ogs_only": 114
+        },
+        "mean_error_mpa": 0.035204129155233375,
+        "precision": 0.14093959731543623,
+        "recall_of_ogs_reactivations": 0.3559322033898305,
+        "rmse_margin_mpa": 2.700378021065538,
+        "sign_agreement": 0.8962283809126902,
+        "spearman": 0.8487073036136039
+      },
+      "M0-R": {
+        "confusion": {
+          "both": 157,
+          "model_only": 24,
+          "neither": 4598,
+          "ogs_only": 20
+        },
+        "mean_error_mpa": -0.06553391091208245,
+        "precision": 0.8674033149171271,
+        "recall_of_ogs_reactivations": 0.8870056497175142,
+        "rmse_margin_mpa": 0.3159064193378498,
+        "sign_agreement": 0.9908314232131694,
+        "spearman": 0.9970252114363831
+      },
+      "M0-R_abs_error_max_mpa": 1.5392779735741848,
+      "M0-R_abs_error_q95_mpa": 0.7145813826499108,
+      "failed_runs": [
+        "P08-0303"
+      ],
+      "n_runs": 4799,
+      "ogs_failures": 177
+    },
+    "new_pools_06_11": {
+      "M0": {
+        "confusion": {
+          "both": 26,
+          "model_only": 166,
+          "neither": 1915,
+          "ogs_only": 52
+        },
+        "mean_error_mpa": 0.05019991640462903,
+        "precision": 0.13541666666666666,
+        "recall_of_ogs_reactivations": 0.3333333333333333,
+        "rmse_margin_mpa": 2.706372100494035,
+        "sign_agreement": 0.8990273274664197,
+        "spearman": 0.846107564186271
+      },
+      "M0-R": {
+        "confusion": {
+          "both": 71,
+          "model_only": 8,
+          "neither": 2073,
+          "ogs_only": 7
+        },
+        "mean_error_mpa": -0.06389776856855924,
+        "precision": 0.8987341772151899,
+        "recall_of_ogs_reactivations": 0.9102564102564102,
+        "rmse_margin_mpa": 0.3173415799205681,
+        "sign_agreement": 0.9930523390458545,
+        "spearman": 0.9968361063164549
+      },
+      "M0-R_abs_error_max_mpa": 1.4774259671918981,
+      "M0-R_abs_error_q95_mpa": 0.7053153284435937,
+      "failed_runs": [
+        "P08-0303"
+      ],
+      "n_runs": 2159,
+      "ogs_failures": 78
+    }
+  },
+  "status": "m0r_validation_extended"
+}

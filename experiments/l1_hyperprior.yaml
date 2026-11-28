@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.1.0",
+  "benchmark": "L1",
+  "distribution": "independent_uniform",
+  "ranges": {
+    "specific_storage_pa_inverse": [0.75e-10, 3.0e-10],
+    "completion_radius_m": [50.0, 150.0]
+  },
+  "interpretation": "FSP-type benchmark (Walsh and Zoback 2016; Walsh et al. 2017): Theis radial pressure with image wells for fault architecture and compartment boundaries, Mohr-Coulomb with pore-pressure change only. Specific storage 0.75-3e-10 1/Pa (about 0.7-3e-6 1/m) and completion radius 50-150 m are instance parameters; no instance is rejected using active-learning performance."
+}

@@ -1,0 +1,49 @@
+{
+ "learner": "BART",
+ "results": [
+  {
+   "setting": {
+    "trees": 20,
+    "categorical": "onehot"
+   },
+   "f1": 0.32463878644582655,
+   "recall": 0.35973259901720284,
+   "crps_norm": 0.40314229633120097,
+   "seconds": 366.5114996433258
+  },
+  {
+   "setting": {
+    "trees": 50,
+    "categorical": "onehot"
+   },
+   "f1": 0.35490967120783373,
+   "recall": 0.3873930731581034,
+   "crps_norm": 0.40629783030426164,
+   "seconds": 428.4651861190796
+  },
+  {
+   "setting": {
+    "trees": 100,
+    "categorical": "onehot"
+   },
+   "f1": 0.3682431972093808,
+   "recall": 0.3939014206434785,
+   "crps_norm": 0.40920316021241004,
+   "seconds": 557.5114481449127
+  },
+  {
+   "setting": {
+    "trees": 200,
+    "categorical": "onehot"
+   },
+   "f1": 0.38078994868236815,
+   "recall": 0.40476858263100424,
+   "crps_norm": 0.41493710598580336,
+   "seconds": 821.7512717247009
+  }
+ ],
+ "chosen": {
+  "trees": 200,
+  "categorical": "onehot"
+ }
+}

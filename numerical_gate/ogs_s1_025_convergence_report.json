@@ -1,0 +1,227 @@
+{
+  "schema_version": "0.1.0",
+  "case_id": "S1-025",
+  "purpose": "controlled one-day temporal and spatial convergence audit",
+  "threshold_provenance": "fixed before running the convergence series",
+  "thresholds": {
+    "pressure_relative_change": 0.02,
+    "margin_absolute_change_pa": 1000.0
+  },
+  "time_steps": {
+    "1": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\stress_projection_s1_025",
+      "result_file": "sentinel_s1_025_projection_ts_1_t_86400.000000.vtu",
+      "points": 14265,
+      "fracture_cells": 152,
+      "max_fault_pressure_increase_pa": 5488.876871213317,
+      "minimum_coulomb_margin_pa": 8440674.222000957,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 1,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 4.38926
+    },
+    "2": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\time_2",
+      "result_file": "projection_time_2_ts_2_t_86400.000000.vtu",
+      "points": 14265,
+      "fracture_cells": 152,
+      "max_fault_pressure_increase_pa": 5904.250327859074,
+      "minimum_coulomb_margin_pa": 8440394.058605487,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 2,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 8.83247
+    },
+    "4": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\time_4",
+      "result_file": "projection_time_4_ts_4_t_86400.000000.vtu",
+      "points": 14265,
+      "fracture_cells": 152,
+      "max_fault_pressure_increase_pa": 6211.321573354304,
+      "minimum_coulomb_margin_pa": 8440222.072335672,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 4,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 21.672
+    },
+    "8": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\time_8",
+      "result_file": "projection_time_8_ts_8_t_86400.000000.vtu",
+      "points": 14265,
+      "fracture_cells": 152,
+      "max_fault_pressure_increase_pa": 6415.831481903791,
+      "minimum_coulomb_margin_pa": 8440123.68172115,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 8,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 43.4072
+    },
+    "16": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\time_16",
+      "result_file": "projection_time_16_ts_16_t_86400.000000.vtu",
+      "points": 14265,
+      "fracture_cells": 152,
+      "max_fault_pressure_increase_pa": 6536.253877930343,
+      "minimum_coulomb_margin_pa": 8440070.27283104,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 16,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 87.7585
+    }
+  },
+  "time_comparisons": [
+    {
+      "coarser": "1",
+      "finer": "2",
+      "pressure_relative_change": 0.07035159987811264,
+      "margin_absolute_change_pa": 280.16339547000825
+    },
+    {
+      "coarser": "2",
+      "finer": "4",
+      "pressure_relative_change": 0.04943734467275409,
+      "margin_absolute_change_pa": 171.9862698148936
+    },
+    {
+      "coarser": "4",
+      "finer": "8",
+      "pressure_relative_change": 0.0318758229742036,
+      "margin_absolute_change_pa": 98.39061452075839
+    },
+    {
+      "coarser": "8",
+      "finer": "16",
+      "pressure_relative_change": 0.018423763561748706,
+      "margin_absolute_change_pa": 53.408890111371875
+    }
+  ],
+  "mesh_scales": {
+    "2.0": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\mesh_coarse",
+      "result_file": "projection_mesh_coarse_ts_16_t_86400.000000.vtu",
+      "points": 4131,
+      "fracture_cells": 77,
+      "max_fault_pressure_increase_pa": 7117.718787845224,
+      "minimum_coulomb_margin_pa": 8439721.594660863,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 16,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 19.6934
+    },
+    "1.0": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\time_16",
+      "result_file": "projection_time_16_ts_16_t_86400.000000.vtu",
+      "points": 14265,
+      "fracture_cells": 152,
+      "max_fault_pressure_increase_pa": 6536.253877930343,
+      "minimum_coulomb_margin_pa": 8440070.27283104,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 16,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 87.7585
+    },
+    "0.75": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\mesh_fine075",
+      "result_file": "projection_mesh_fine075_ts_16_t_86400.000000.vtu",
+      "points": 24617,
+      "fracture_cells": 202,
+      "max_fault_pressure_increase_pa": 6311.740093335509,
+      "minimum_coulomb_margin_pa": 8440208.998955986,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 16,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 210.353
+    },
+    "0.625": {
+      "directory": "<local>\\Risk and Integrity Assessment in Complex Geological Systems\\papier_1_gmb_active_failure_search\\prototype\\numerical_gate\\convergence_s1_025\\mesh_fine0625",
+      "result_file": "projection_mesh_fine0625_ts_16_t_86400.000000.vtu",
+      "points": 35330,
+      "fracture_cells": 241,
+      "max_fault_pressure_increase_pa": 6222.467698559165,
+      "minimum_coulomb_margin_pa": 8440263.308017919,
+      "solver": {
+        "ogs_version": "6.5.9.dirty",
+        "completed": true,
+        "accepted_steps": 16,
+        "rejected_steps": 0,
+        "nonlinear_iterations": 2
+      },
+      "runtime_seconds": 346.588
+    }
+  },
+  "mesh_comparisons": [
+    {
+      "coarser": "2.0",
+      "finer": "1.0",
+      "pressure_relative_change": 0.08895996403661689,
+      "margin_absolute_change_pa": 348.6781701762229
+    },
+    {
+      "coarser": "1.0",
+      "finer": "0.75",
+      "pressure_relative_change": 0.03557082219400879,
+      "margin_absolute_change_pa": 138.726124946028
+    },
+    {
+      "coarser": "0.75",
+      "finer": "0.625",
+      "pressure_relative_change": 0.014346783157591263,
+      "margin_absolute_change_pa": 54.30906193330884
+    }
+  ],
+  "computational_limit": {
+    "mesh_scale": 0.5,
+    "linear_mesh_nodes": 13713,
+    "outcome": "terminated by the scripted 600 s timeout before final output",
+    "interpretation": "cost limit, not physical or nonlinear non-convergence"
+  },
+  "recommended_control_discretisation": {
+    "time_steps_per_day": 16,
+    "step_seconds": 5400.0,
+    "mesh_scale": 0.75,
+    "near_fault_and_well_size_m": 15.0,
+    "far_field_size_m": 187.5,
+    "scope": "controlled projection and initial six-case sentinel candidate only"
+  },
+  "checks": {
+    "time_pressure_converged": true,
+    "time_margin_converged": true,
+    "mesh_pressure_converged": true,
+    "mesh_margin_converged": true,
+    "all_completed_runs_have_no_rejections": true
+  },
+  "status": "pass",
+  "scope_warning": "This pass covers the one-day small-step control problem. The 25-year scientific schedule, domain-size sensitivity and mass balance remain open."
+}

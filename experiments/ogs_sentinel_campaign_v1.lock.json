@@ -1,0 +1,18 @@
+{
+  "registry": "experiments/ogs_sentinel_campaign_v1.yaml",
+  "schema_version": "1.0.0",
+  "sha256": {
+    "experiments/analyze_ogs_long_horizon.py": "3210db7f19b1fc549d3528dcfe5b1603a75dac75a5d2696edc36cb59b7283780",
+    "experiments/analyze_ogs_sentinel_dryrun.py": "16053601f6635eb73567c4d6f2897d7e4a5e2c1399e76f4ad69b5052db289174",
+    "experiments/analyze_ogs_stress_projection.py": "20196e99a35780709974fac88367c3cb88f437d85679901a0954e271d0d2a18e",
+    "experiments/build_ogs_sentinel_dryrun.py": "5830c3c0236045ce994d40e5d1397b81c52a391424fa76d522183dd075fa2ab9",
+    "experiments/ogs_sentinel_campaign_v1.yaml": "3c6dcbf52370c52111a2cdc825be4aa601b2ae4058f41f657e7ab68fa975250d",
+    "experiments/registry_lock.py": "95815c6e9e4f82b9e3618cc2f516ccae3ad7a4d388bf48d700f12e2117143ade",
+    "experiments/run_ogs_sentinel_campaign.py": "e3ab6e3591368ffa957c05436b94ff58b42da35209381de7a848fc7379626f3a",
+    "numerical_gate/ogs_sentinel_baseline_v0.json": "6a0d774661fe369530a0a77504cd565605cfa4c5752c31bcf3f58356465fe8b6",
+    "numerical_gate/ogs_sentinel_manifest.csv": "6fdabcc5b0d3bc1ef3e084f22c8568ddf37be31376ff9f36231dd2a36a83b58d",
+    "src/paper1/config_io.py": "4aafd617166927ab551093efd6a339de795852a21ad1460467cbb8be60d804a8",
+    "src/paper1/gmb.py": "135c8d28c96d12ea4bcf34ba56a93588da055c927dcd1457808aa0b7d669ea96",
+    "src/paper1/reduced_model.py": "847641e86a7e14c477d130dea9cd70641a3b039570100c439511c6d838f8db0d"
+  }
+}

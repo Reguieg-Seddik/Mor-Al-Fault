@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_before_execution",
+  "campaigns": {
+    "open": "ogs_physics_ablation_v1 (12 replicates, D0 = 24, B = 48 and 72, batch 6)",
+    "compartment": "ogs_compartment_campaign_v1 (12 replicates, D0 = 36, B = 72 and 108, batch 6)"
+  },
+  "gp_reference": "GP arms are read from outputs/ogs_physics_ablation_v1_results.json and outputs/ogs_compartment_campaign_v1_results.json, replicate by replicate",
+  "seed_base": 20261122,
+  "analysis": {
+    "status": "exploratory; the decision on the role of any learner is taken after the results are seen and is reported as such",
+    "contrasts": "each learner arm minus its GP counterpart; physics_margin minus m0r_active_u and minus m0r_qmc",
+    "endpoints": {
+      "open": "recall on the extended set at B = 72 (also the 480-run test set)",
+      "compartment": "recall on the closed-compartment test runs at B = 108 (also all test runs, and B = 72)"
+    },
+    "inference": "exact two-sided sign-flip test over the 12 replicates and paired bootstrap 95% interval; Holm adjustment over all contrasts of a campaign"
+  },
+  "scope": "Part E: two further GP learners with Active-U on the two OpenGeoSys campaigns: a multi-task GP with an intrinsic coregionalisation model over the configurations (ICM) and deep kernel learning (DKL), both in src/paper1/alt_gp_jax.py (JAX). Settings chosen over all tuning stages on synthetic labels by the rule of the tuning script; DKL needed four grids because its optimum lay on the edge of the first three.",
+  "learners": {
+    "ICMGP": {
+      "rank": 2
+    },
+    "DKLGP": {
+      "hidden": 64,
+      "features": 12,
+      "weight_decay": 0.1
+    }
+  },
+  "arms": {
+    "icm_zero": {
+      "learner": "ICMGP",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "icm_m0r": {
+      "learner": "ICMGP",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "dkl_zero": {
+      "learner": "DKLGP",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "dkl_m0r": {
+      "learner": "DKLGP",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    }
+  },
+  "implementation_files": [
+    "src/paper1/alt_acquisition.py",
+    "experiments/run_alt_d_campaign.py",
+    "experiments/run_alt_learners_campaign.py",
+    "src/paper1/alt_gp_jax.py",
+    "src/paper1/alt_learners.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/acquisition.py",
+    "src/paper1/metrics.py",
+    "src/paper1/scenario_generator.py",
+    "src/paper1/recalibrated_model.py",
+    "experiments/run_ogs_compartment_al.py",
+    "experiments/run_ogs_oracle_al.py",
+    "experiments/build_ogs_oracle_manifests.py",
+    "experiments/ogs_physics_ablation_v1.yaml",
+    "experiments/ogs_compartment_campaign_v1.yaml",
+    "experiments/alt_learners_campaign_v1e.yaml"
+  ],
+  "tuning_records": {
+    "ICMGP": [
+      "numerical_gate/alt_learners_tuning/ICMGP.json",
+      "numerical_gate/alt_learners_tuning/ICMGP2.json"
+    ],
+    "DKLGP": [
+      "numerical_gate/alt_learners_tuning/DKLGP.json",
+      "numerical_gate/alt_learners_tuning/DKLGP2.json",
+      "numerical_gate/alt_learners_tuning/DKLGP3.json",
+      "numerical_gate/alt_learners_tuning/DKLGP4.json"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "n_runs": 480,
+ "rerun_vs_registered_patch100": {
+  "max_abs_difference_mpa": 0.0,
+  "state_agreement": 1.0
+ },
+ "metrics": {
+  "element": {
+   "reactivations": 25,
+   "reactivations_normal": 14,
+   "state_agreement_with_patch100": 0.98125,
+   "m0r_recall": 0.68,
+   "m0r_precision": 0.85,
+   "m0r_rmse_mpa": 0.427148452044853,
+   "median_minus_patch100_mpa": -0.03070170051081833
+  },
+  "patch50": {
+   "reactivations": 25,
+   "reactivations_normal": 14,
+   "state_agreement_with_patch100": 0.98125,
+   "m0r_recall": 0.68,
+   "m0r_precision": 0.85,
+   "m0r_rmse_mpa": 0.427148452044853,
+   "median_minus_patch100_mpa": -0.03070170051081833
+  },
+  "patch100": {
+   "reactivations": 16,
+   "reactivations_normal": 6,
+   "state_agreement_with_patch100": 1.0,
+   "m0r_recall": 0.75,
+   "m0r_precision": 0.6,
+   "m0r_rmse_mpa": 0.3151771392887529,
+   "median_minus_patch100_mpa": 0.0
+  },
+  "patch200": {
+   "reactivations": 15,
+   "reactivations_normal": 5,
+   "state_agreement_with_patch100": 0.9979166666666667,
+   "m0r_recall": 0.8,
+   "m0r_precision": 0.6,
+   "m0r_rmse_mpa": 0.3474505334805025,
+   "median_minus_patch100_mpa": 0.021129747474776472
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "learner": "DKLGP2",
+ "results": [
+  {
+   "setting": {
+    "hidden": 16,
+    "features": 6,
+    "weight_decay": 0.1
+   },
+   "f1": 0.6041813159568838,
+   "recall": 0.6633927687888066,
+   "crps_norm": 0.34272769617713494,
+   "seconds": 229.78256630897522
+  },
+  {
+   "setting": {
+    "hidden": 16,
+    "features": 8,
+    "weight_decay": 0.1
+   },
+   "f1": 0.6258796964599193,
+   "recall": 0.6782259498528923,
+   "crps_norm": 0.330641152720771,
+   "seconds": 219.3288435935974
+  },
+  {
+   "setting": {
+    "hidden": 32,
+    "features": 6,
+    "weight_decay": 0.1
+   },
+   "f1": 0.6290993005128253,
+   "recall": 0.6772770887427645,
+   "crps_norm": 0.3149009085213637,
+   "seconds": 249.6911289691925
+  },
+  {
+   "setting": {
+    "hidden": 32,
+    "features": 8,
+    "weight_decay": 0.1
+   },
+   "f1": 0.649629668591006,
+   "recall": 0.7021880616288257,
+   "crps_norm": 0.29982864721654284,
+   "seconds": 248.48289585113525
+  }
+ ],
+ "chosen": {
+  "hidden": 32,
+  "features": 8,
+  "weight_decay": 0.1
+ }
+}

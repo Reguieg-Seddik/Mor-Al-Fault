@@ -1,0 +1,22 @@
+{
+  "registry": "experiments/alt_learners_campaign_v1d.yaml",
+  "schema_version": "1.0.0",
+  "sha256": {
+    "experiments/alt_learners_campaign_v1d.yaml": "df8e3c3b50115d81f08c0d7bb5ffba1523e6cd4aabd7e1f170d0cfb859feb820",
+    "experiments/build_ogs_oracle_manifests.py": "36efc1f523a2984a06fff9d3e79a1347e02890fb6c570b6e6bb3153fb79901f3",
+    "experiments/ogs_compartment_campaign_v1.yaml": "26398b7e6bc9b38d7657974a1626337f87a3e34a9a71116fdf172e8985e44d2a",
+    "experiments/ogs_physics_ablation_v1.yaml": "6810d4037208836bf6375fcecf0c4237f95eb266be7bfe9c644a64435480181d",
+    "experiments/run_alt_d_campaign.py": "069ed06ced506923573efaf753cc6ca3fafa009240fbb474ea2734a7e0373a27",
+    "experiments/run_alt_learners_campaign.py": "e1d425b0fc77e2237746dc0b01e57ece7c2f98de1042c12cfd4077627aff3c84",
+    "experiments/run_ogs_compartment_al.py": "d3bd53e493b377f845cc500480e36af7b010247c0a8419fafe0b68c841de361a",
+    "experiments/run_ogs_oracle_al.py": "9f3919ab4f2e803d1deaa112125cca535e8c3129f944ffb4ae1899415cbb1d89",
+    "src/paper1/acquisition.py": "4af04ff07adb12fbc30eea2f5de491a80de1a4dd1e91fe031fd0ad1aaae13fa1",
+    "src/paper1/alt_acquisition.py": "84c95e9cdfffa1b3054f4ccb9a79832778d337f9ca8fd1764a28c8e62ebdb95a",
+    "src/paper1/alt_gp_jax.py": "d43531ccd8196574d1e54d5b1797fe563be7a33a25ef370c0db901710f6d371a",
+    "src/paper1/alt_learners.py": "f9443d480984c69698506eececfd81f46aa8648e69699acb9859943536c9b953",
+    "src/paper1/metrics.py": "242a38a70de674d4a017206231f2c03bd3b806256689a95b7e7c581f24c60ce0",
+    "src/paper1/mixed_gp.py": "3c025631cb093eb08971b6a2decfab2bb4cb42b5dc106315f0599e686ca70705",
+    "src/paper1/recalibrated_model.py": "d193e114996d0af698d1978b31d2a53f9c6c01b5655ba48c4116861ed855f0ef",
+    "src/paper1/scenario_generator.py": "057b34bb3dceb78ca687cff227b994125945ddf7f1460751bbb2fdc944a237e6"
+  }
+}

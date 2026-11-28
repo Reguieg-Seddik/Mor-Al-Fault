@@ -1,0 +1,9 @@
+{
+  "registry": "experiments/ogs_dev_probe.yaml",
+  "schema_version": "1.0.0",
+  "sha256": {
+    "experiments/build_ogs_sentinel_dryrun.py": "5830c3c0236045ce994d40e5d1397b81c52a391424fa76d522183dd075fa2ab9",
+    "experiments/ogs_dev_probe.yaml": "cab235b5376195cd6b044cee676573430f0a5c7e4867708ef92cdd2c889d7390",
+    "experiments/run_ogs_sentinel_campaign.py": "e3ab6e3591368ffa957c05436b94ff58b42da35209381de7a848fc7379626f3a"
+  }
+}

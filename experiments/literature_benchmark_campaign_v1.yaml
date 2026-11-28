@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_literature_benchmarks_before_execution",
+  "scope": "Harmonized five-method comparison (50-evaluation allowance) on three reduced benchmarks built from published formulations, sharing the GMB, the initial stress state and the Coulomb margin of M0: L1 FSP-type (Theis pressure with image wells, pore-pressure-only Mohr-Coulomb; Walsh and Zoback 2016), L2 poroelastic (L1 pressure plus the plane-strain fluid line-source stress solution of Rudnicki 1986, injection for one year then shut-in), L3 fault valve (L1 plus hydraulic opening at a fraction of the least principal effective stress; Hubbert and Willis 1957, Sibson 1990). Added alongside M0/M1/M2, which are not changed.",
+  "configuration_count": 54,
+  "benchmarks": [
+    {
+      "name": "L1",
+      "hyperprior": "l1_hyperprior.yaml",
+      "instance_seed_base": 2310000
+    },
+    {
+      "name": "L2",
+      "hyperprior": "l2_hyperprior.yaml",
+      "instance_seed_base": 2410000
+    },
+    {
+      "name": "L3",
+      "hyperprior": "l3_hyperprior.yaml",
+      "instance_seed_base": 2510000
+    }
+  ],
+  "instances_per_benchmark": 40,
+  "budgets": [
+    150,
+    300
+  ],
+  "initial_design": "common_configuration_balanced_qmc",
+  "initial_design_size": 90,
+  "batch_size": 20,
+  "candidate_per_configuration": 64,
+  "oracle_per_configuration": 256,
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "likelihood_evaluation_budget": 50,
+  "sur_validation_size": 128,
+  "methods": [
+    "minimal_active_u",
+    "balanced_qmc",
+    "random_continuation",
+    "factor_sur",
+    "lvgp_active_u"
+  ],
+  "pool_skip_base": 530000000,
+  "pool_stride": 500000,
+  "random_seed_base": 20264400,
+  "primary_analysis": {
+    "budget": 150,
+    "endpoint": "recall",
+    "contrast": "minimal_active_u_minus_balanced_qmc",
+    "benchmark_weighting": "each_benchmark_separately",
+    "test": "one_sided_paired_sign_flip",
+    "permutations": 200000,
+    "test_seed": 20264401,
+    "alpha": 0.05,
+    "minimum_practical_mean_difference": 0.05,
+    "confidence_interval": "paired_percentile_bootstrap_95",
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20264402,
+    "note": "Primary contrast tested separately for L1, L2 and L3 with Holm adjustment over the three benchmarks; success on a benchmark requires adjusted one-sided p < 0.05 and mean difference >= 0.05."
+  },
+  "secondary_analysis": {
+    "contrasts": [
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "endpoint": "recall",
+    "bootstrap_resamples": 50000,
+    "sign_flip_permutations": 200000,
+    "holm_family": "all_eight_method_by_budget_contrasts"
+  },
+  "interpretation": {
+    "role": "external-credibility check: published reduced formulations instead of author-designed coefficients; secondary to the M1/M2 reference comparison",
+    "geological_validation_claim": false,
+    "expected_behaviour_declared_before_execution": "L1 and L2 are monotone in the injection control (L2 is non-monotone in space and time); L3 is non-monotone in the control for part of the scenarios."
+  },
+  "implementation_files": [
+    "experiments/literature_benchmark_campaign_v1.yaml",
+    "experiments/run_minimal_method_campaign.py",
+    "experiments/merge_minimal_method_campaign.py",
+    "experiments/run_pilot.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/run_confirmatory_study.py",
+    "experiments/analyze_factorial_ablation.py",
+    "experiments/m1_hyperprior.yaml",
+    "experiments/m2_hyperprior.yaml",
+    "src/paper1/acquisition.py",
+    "src/paper1/benchmark_instances.py",
+    "src/paper1/config_io.py",
+    "src/paper1/gmb.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/metrics.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/qmc.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/scenario_generator.py",
+    "experiments/registry_lock.py",
+    "experiments/run_minimal_method_campaign_literature.py",
+    "src/paper1/literature_models.py",
+    "experiments/l1_hyperprior.yaml",
+    "experiments/l2_hyperprior.yaml",
+    "experiments/l3_hyperprior.yaml"
+  ],
+  "development_note": "Before locking, one development instance of L1 (instance seed 2300000, pool skip 520000000) was run only to measure run time; the hyperprior ranges were fixed from a prevalence and monotonicity probe on a separate pool (Halton skip 777000) using default parameters. Campaign instance seeds and pools are disjoint from both."
+}

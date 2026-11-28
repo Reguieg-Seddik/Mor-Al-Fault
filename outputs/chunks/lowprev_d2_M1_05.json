@@ -1,0 +1,2203 @@
+{
+  "raw_runs": [
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9234085334868831,
+        "opening_threshold_scale": 1.6958407527134574,
+        "opening_width_mpa": 0.6549843114906637,
+        "post_open_retention": 0.3468180216103875,
+        "post_open_slope": 0.04848144545108233,
+        "pressure_amplitude_scale": 0.9597903052684651,
+        "shear_stress_path_scale": 1.1087207321207448
+      },
+      "instance_seed": 2220005,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.40816326530612246,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 3,
+          "discovered_failures": 3,
+          "f1": 0.559423769507803,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.7,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.017288773148148147,
+          "precision": 0.7845117845117845,
+          "predicted_failure_prevalence": 0.021484375,
+          "recall": 0.43470149253731344,
+          "sequential_failure_yield": 0.016666666666666666
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.4036281179138322,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 20,
+          "discovered_failures": 20,
+          "f1": 0.7055555555555555,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0005787037037037063,
+          "precision": 0.7003676470588235,
+          "predicted_failure_prevalence": 0.03935185185185185,
+          "recall": 0.710820895522388,
+          "sequential_failure_yield": 0.3
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.41496598639455784,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 27,
+          "discovered_failures": 27,
+          "f1": 0.646551724137931,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.010416666666666664,
+          "precision": 0.7653061224489796,
+          "predicted_failure_prevalence": 0.028356481481481483,
+          "recall": 0.5597014925373134,
+          "sequential_failure_yield": 0.4166666666666667
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3854875283446712,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 27,
+          "discovered_failures": 27,
+          "f1": 0.679591836734694,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.006655092592592594,
+          "precision": 0.75,
+          "predicted_failure_prevalence": 0.03211805555555555,
+          "recall": 0.621268656716418,
+          "sequential_failure_yield": 0.4166666666666667
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.43537414965986393,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 5,
+          "discovered_failures": 5,
+          "f1": 0.5591647331786543,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.8,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.01519097222222222,
+          "precision": 0.7392638036809815,
+          "predicted_failure_prevalence": 0.023582175925925927,
+          "recall": 0.4496268656716418,
+          "sequential_failure_yield": 0.05
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 472500000,
+      "repeat": 5
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9234085334868831,
+        "opening_threshold_scale": 1.6958407527134574,
+        "opening_width_mpa": 0.6549843114906637,
+        "post_open_retention": 0.3468180216103875,
+        "post_open_slope": 0.04848144545108233,
+        "pressure_amplitude_scale": 0.9597903052684651,
+        "shear_stress_path_scale": 1.1087207321207448
+      },
+      "instance_seed": 2220005,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.38095238095238093,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 7,
+          "discovered_failures": 7,
+          "f1": 0.6847034339229969,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.008029513888888888,
+          "precision": 0.7741176470588236,
+          "predicted_failure_prevalence": 0.03074363425925926,
+          "recall": 0.6138059701492538,
+          "sequential_failure_yield": 0.023809523809523808
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.3922902494331066,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 22,
+          "discovered_failures": 22,
+          "f1": 0.7244995233555769,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0016637731481481469,
+          "precision": 0.7407407407407407,
+          "predicted_failure_prevalence": 0.037109375,
+          "recall": 0.7089552238805971,
+          "sequential_failure_yield": 0.09523809523809523
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3378684807256236,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 94,
+          "discovered_failures": 94,
+          "f1": 0.7629482071713147,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0049189814814814825,
+          "precision": 0.8183760683760684,
+          "predicted_failure_prevalence": 0.033854166666666664,
+          "recall": 0.7145522388059702,
+          "sequential_failure_yield": 0.4380952380952381
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3401360544217687,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 91,
+          "discovered_failures": 91,
+          "f1": 0.758,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.005208333333333329,
+          "precision": 0.8168103448275862,
+          "predicted_failure_prevalence": 0.03356481481481482,
+          "recall": 0.707089552238806,
+          "sequential_failure_yield": 0.4238095238095238
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.3492063492063492,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 10,
+          "discovered_failures": 10,
+          "f1": 0.6794462193823215,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.8,
+          "failure_prevalence": 0.03877314814814815,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.009620949074074073,
+          "precision": 0.7915632754342432,
+          "predicted_failure_prevalence": 0.029152199074074073,
+          "recall": 0.5951492537313433,
+          "sequential_failure_yield": 0.0380952380952381
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 472500000,
+      "repeat": 5
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0608194863241227,
+        "opening_threshold_scale": 1.6820773038491759,
+        "opening_width_mpa": 0.804569729557421,
+        "post_open_retention": 0.32573927653138185,
+        "post_open_slope": 0.03315186168602054,
+        "pressure_amplitude_scale": 0.992152992388255,
+        "shear_stress_path_scale": 1.0712294234241058
+      },
+      "instance_seed": 2220006,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.38392857142857145,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 6,
+          "discovered_failures": 6,
+          "f1": 0.5987577639751552,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.7,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.012948495370370367,
+          "precision": 0.7699680511182109,
+          "predicted_failure_prevalence": 0.02264178240740741,
+          "recall": 0.4898373983739837,
+          "sequential_failure_yield": 0.016666666666666666
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.3950892857142857,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 11,
+          "discovered_failures": 11,
+          "f1": 0.6885919835560124,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0007957175925925944,
+          "precision": 0.6964656964656964,
+          "predicted_failure_prevalence": 0.03479456018518518,
+          "recall": 0.6808943089430894,
+          "sequential_failure_yield": 0.1
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.375,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 41,
+          "discovered_failures": 41,
+          "f1": 0.7254707631318137,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.001808449074074077,
+          "precision": 0.7079303675048356,
+          "predicted_failure_prevalence": 0.03739872685185185,
+          "recall": 0.7439024390243902,
+          "sequential_failure_yield": 0.6
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3705357142857143,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 40,
+          "discovered_failures": 40,
+          "f1": 0.6804979253112033,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0014467592592592587,
+          "precision": 0.6949152542372882,
+          "predicted_failure_prevalence": 0.03414351851851852,
+          "recall": 0.6666666666666666,
+          "sequential_failure_yield": 0.5833333333333334
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.37723214285714285,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 6,
+          "discovered_failures": 6,
+          "f1": 0.6235827664399093,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.7,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.00737847222222222,
+          "precision": 0.7051282051282052,
+          "predicted_failure_prevalence": 0.028211805555555556,
+          "recall": 0.5589430894308943,
+          "sequential_failure_yield": 0.016666666666666666
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 473000000,
+      "repeat": 6
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0608194863241227,
+        "opening_threshold_scale": 1.6820773038491759,
+        "opening_width_mpa": 0.804569729557421,
+        "post_open_retention": 0.32573927653138185,
+        "post_open_slope": 0.03315186168602054,
+        "pressure_amplitude_scale": 0.992152992388255,
+        "shear_stress_path_scale": 1.0712294234241058
+      },
+      "instance_seed": 2220006,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.35714285714285715,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 9,
+          "discovered_failures": 9,
+          "f1": 0.6721120186697783,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.009186921296296294,
+          "precision": 0.7890410958904109,
+          "predicted_failure_prevalence": 0.026403356481481483,
+          "recall": 0.5853658536585366,
+          "sequential_failure_yield": 0.01904761904761905
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.34598214285714285,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 17,
+          "discovered_failures": 17,
+          "f1": 0.7405812701829925,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.003978587962962958,
+          "precision": 0.7871853546910755,
+          "predicted_failure_prevalence": 0.03161168981481482,
+          "recall": 0.6991869918699187,
+          "sequential_failure_yield": 0.05714285714285714
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3080357142857143,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 89,
+          "discovered_failures": 89,
+          "f1": 0.7922497308934338,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.003978587962962958,
+          "precision": 0.8421052631578947,
+          "predicted_failure_prevalence": 0.03161168981481482,
+          "recall": 0.7479674796747967,
+          "sequential_failure_yield": 0.4
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.31919642857142855,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 89,
+          "discovered_failures": 89,
+          "f1": 0.7979166666666666,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0017361111111111119,
+          "precision": 0.8183760683760684,
+          "predicted_failure_prevalence": 0.033854166666666664,
+          "recall": 0.7784552845528455,
+          "sequential_failure_yield": 0.4
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.3794642857142857,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 1.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 11,
+          "discovered_failures": 11,
+          "f1": 0.6948968512486428,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.035590277777777776,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.004557291666666664,
+          "precision": 0.745920745920746,
+          "predicted_failure_prevalence": 0.031032986111111112,
+          "recall": 0.6504065040650406,
+          "sequential_failure_yield": 0.02857142857142857
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 473000000,
+      "repeat": 6
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0453459113111931,
+        "opening_threshold_scale": 1.5590684597540976,
+        "opening_width_mpa": 0.5892403707850473,
+        "post_open_retention": 0.36494872287022523,
+        "post_open_slope": 0.061295068036461474,
+        "pressure_amplitude_scale": 0.9458316721071156,
+        "shear_stress_path_scale": 1.0157144581597681
+      },
+      "instance_seed": 2220007,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.3945409429280397,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 9,
+          "discovered_failures": 9,
+          "f1": 0.5628742514970061,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 0.8888888888888888,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.013454861111111112,
+          "precision": 0.7800829875518672,
+          "predicted_failure_prevalence": 0.017433449074074073,
+          "recall": 0.44028103044496486,
+          "sequential_failure_yield": 0.06666666666666667
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.3573200992555831,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 16,
+          "discovered_failures": 16,
+          "f1": 0.6532258064516129,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.007957175925925927,
+          "precision": 0.7665615141955836,
+          "predicted_failure_prevalence": 0.02293113425925926,
+          "recall": 0.5690866510538641,
+          "sequential_failure_yield": 0.18333333333333332
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3523573200992556,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 39,
+          "discovered_failures": 39,
+          "f1": 0.6547314578005115,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.005208333333333332,
+          "precision": 0.7211267605633803,
+          "predicted_failure_prevalence": 0.025679976851851853,
+          "recall": 0.5995316159250585,
+          "sequential_failure_yield": 0.5666666666666667
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.37220843672456577,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 39,
+          "discovered_failures": 39,
+          "f1": 0.7070938215102975,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0014467592592592622,
+          "precision": 0.6912751677852349,
+          "predicted_failure_prevalence": 0.03233506944444445,
+          "recall": 0.7236533957845434,
+          "sequential_failure_yield": 0.5666666666666667
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.38461538461538464,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 9,
+          "discovered_failures": 9,
+          "f1": 0.5580029368575623,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.012514467592592594,
+          "precision": 0.7480314960629921,
+          "predicted_failure_prevalence": 0.01837384259259259,
+          "recall": 0.4449648711943794,
+          "sequential_failure_yield": 0.06666666666666667
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 473500000,
+      "repeat": 7
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0453459113111931,
+        "opening_threshold_scale": 1.5590684597540976,
+        "opening_width_mpa": 0.5892403707850473,
+        "post_open_retention": 0.36494872287022523,
+        "post_open_slope": 0.061295068036461474,
+        "pressure_amplitude_scale": 0.9458316721071156,
+        "shear_stress_path_scale": 1.0157144581597681
+      },
+      "instance_seed": 2220007,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.3746898263027295,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 19,
+          "discovered_failures": 19,
+          "f1": 0.6990291262135921,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.002170138888888888,
+          "precision": 0.72544080604534,
+          "predicted_failure_prevalence": 0.028718171296296297,
+          "recall": 0.6744730679156908,
+          "sequential_failure_yield": 0.06666666666666667
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.369727047146402,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 17,
+          "discovered_failures": 17,
+          "f1": 0.6657929226736566,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.006582754629629629,
+          "precision": 0.7559523809523809,
+          "predicted_failure_prevalence": 0.024305555555555556,
+          "recall": 0.594847775175644,
+          "sequential_failure_yield": 0.05714285714285714
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.29528535980148884,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 107,
+          "discovered_failures": 107,
+          "f1": 0.7999999999999999,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.002821180555555556,
+          "precision": 0.8402061855670103,
+          "predicted_failure_prevalence": 0.02806712962962963,
+          "recall": 0.7634660421545667,
+          "sequential_failure_yield": 0.4857142857142857
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.2729528535980149,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 99,
+          "discovered_failures": 99,
+          "f1": 0.8127294981640146,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0026765046296296294,
+          "precision": 0.8512820512820513,
+          "predicted_failure_prevalence": 0.028211805555555556,
+          "recall": 0.7775175644028103,
+          "sequential_failure_yield": 0.44761904761904764
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.3598014888337469,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 15,
+          "discovered_failures": 15,
+          "f1": 0.6612903225806452,
+          "failure_bearing_family_count": 9.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.030888310185185185,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.007957175925925927,
+          "precision": 0.7760252365930599,
+          "predicted_failure_prevalence": 0.02293113425925926,
+          "recall": 0.5761124121779859,
+          "sequential_failure_yield": 0.047619047619047616
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 473500000,
+      "repeat": 7
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9126652181061439,
+        "opening_threshold_scale": 1.6586168706418132,
+        "opening_width_mpa": 0.8396532546394334,
+        "post_open_retention": 0.3148768125505468,
+        "post_open_slope": 0.046043946417593226,
+        "pressure_amplitude_scale": 0.9661302318673171,
+        "shear_stress_path_scale": 1.1900692989528192
+      },
+      "instance_seed": 2220008,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.3877551020408163,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 7,
+          "discovered_failures": 7,
+          "f1": 0.6565040650406505,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.8,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.005063657407407406,
+          "precision": 0.7067833698030634,
+          "predicted_failure_prevalence": 0.03305844907407408,
+          "recall": 0.6129032258064516,
+          "sequential_failure_yield": 0.05
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.4217687074829932,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 20,
+          "discovered_failures": 20,
+          "f1": 0.6925207756232687,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.002097800925925923,
+          "precision": 0.6744604316546763,
+          "predicted_failure_prevalence": 0.040219907407407406,
+          "recall": 0.7115749525616698,
+          "sequential_failure_yield": 0.26666666666666666
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.35147392290249435,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 30,
+          "discovered_failures": 30,
+          "f1": 0.7345385347288296,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.00021701388888888812,
+          "precision": 0.7366412213740458,
+          "predicted_failure_prevalence": 0.037905092592592594,
+          "recall": 0.7324478178368121,
+          "sequential_failure_yield": 0.43333333333333335
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.32653061224489793,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 37,
+          "discovered_failures": 37,
+          "f1": 0.7720848056537103,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.005642361111111112,
+          "precision": 0.7223140495867768,
+          "predicted_failure_prevalence": 0.043764467592592594,
+          "recall": 0.8292220113851992,
+          "sequential_failure_yield": 0.55
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.3968253968253968,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 5,
+          "discovered_failures": 5,
+          "f1": 0.6831683168316831,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.8,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.0031828703703703706,
+          "precision": 0.7142857142857143,
+          "predicted_failure_prevalence": 0.03493923611111111,
+          "recall": 0.6546489563567363,
+          "sequential_failure_yield": 0.016666666666666666
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 474000000,
+      "repeat": 8
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9126652181061439,
+        "opening_threshold_scale": 1.6586168706418132,
+        "opening_width_mpa": 0.8396532546394334,
+        "post_open_retention": 0.3148768125505468,
+        "post_open_slope": 0.046043946417593226,
+        "pressure_amplitude_scale": 0.9661302318673171,
+        "shear_stress_path_scale": 1.1900692989528192
+      },
+      "instance_seed": 2220008,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.36961451247165533,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 18,
+          "discovered_failures": 18,
+          "f1": 0.7112403100775193,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.0015914351851851888,
+          "precision": 0.7267326732673267,
+          "predicted_failure_prevalence": 0.036530671296296294,
+          "recall": 0.6963946869070209,
+          "sequential_failure_yield": 0.06666666666666667
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.3877551020408163,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 21,
+          "discovered_failures": 21,
+          "f1": 0.735042735042735,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 7.233796296296502e-05,
+          "precision": 0.7357414448669202,
+          "predicted_failure_prevalence": 0.03804976851851852,
+          "recall": 0.7343453510436433,
+          "sequential_failure_yield": 0.08095238095238096
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.30158730158730157,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 80,
+          "discovered_failures": 80,
+          "f1": 0.8186915887850468,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.0011574074074074056,
+          "precision": 0.8066298342541437,
+          "predicted_failure_prevalence": 0.03927951388888889,
+          "recall": 0.8311195445920304,
+          "sequential_failure_yield": 0.3619047619047619
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3356009070294785,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 81,
+          "discovered_failures": 81,
+          "f1": 0.7992599444958371,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.001953125,
+          "precision": 0.779783393501805,
+          "predicted_failure_prevalence": 0.04007523148148148,
+          "recall": 0.8197343453510436,
+          "sequential_failure_yield": 0.36666666666666664
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.3492063492063492,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 14,
+          "discovered_failures": 14,
+          "f1": 0.7571560480147738,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 0.9,
+          "failure_prevalence": 0.03812210648148148,
+          "initial_failures": 4,
+          "pf_absolute_error": 0.002097800925925923,
+          "precision": 0.737410071942446,
+          "predicted_failure_prevalence": 0.040219907407407406,
+          "recall": 0.777988614800759,
+          "sequential_failure_yield": 0.047619047619047616
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 474000000,
+      "repeat": 8
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9625346357781336,
+        "opening_threshold_scale": 1.7245728232574375,
+        "opening_width_mpa": 0.7156431404897354,
+        "post_open_retention": 0.4506060532895412,
+        "post_open_slope": 0.07638890424236011,
+        "pressure_amplitude_scale": 1.041349617015804,
+        "shear_stress_path_scale": 1.0568192889072117
+      },
+      "instance_seed": 2220009,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.4,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 9,
+          "discovered_failures": 9,
+          "f1": 0.6840684068406839,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.004557291666666664,
+          "precision": 0.7251908396946565,
+          "predicted_failure_prevalence": 0.037905092592592594,
+          "recall": 0.6473594548551959,
+          "sequential_failure_yield": 0.06666666666666667
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.4593406593406593,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 9,
+          "discovered_failures": 9,
+          "f1": 0.6889507892293407,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.007016782407407406,
+          "precision": 0.7571428571428571,
+          "predicted_failure_prevalence": 0.03544560185185185,
+          "recall": 0.6320272572402045,
+          "sequential_failure_yield": 0.06666666666666667
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.421978021978022,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 27,
+          "discovered_failures": 27,
+          "f1": 0.6918238993710693,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.004412615740740741,
+          "precision": 0.7319391634980988,
+          "predicted_failure_prevalence": 0.03804976851851852,
+          "recall": 0.65587734241908,
+          "sequential_failure_yield": 0.36666666666666664
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.4879120879120879,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 30,
+          "discovered_failures": 30,
+          "f1": 0.6228571428571429,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.008969907407407406,
+          "precision": 0.7062634989200864,
+          "predicted_failure_prevalence": 0.03349247685185185,
+          "recall": 0.5570698466780238,
+          "sequential_failure_yield": 0.4166666666666667
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.4087912087912088,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 7,
+          "discovered_failures": 7,
+          "f1": 0.6660777385159011,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0030381944444444406,
+          "precision": 0.691743119266055,
+          "predicted_failure_prevalence": 0.03942418981481482,
+          "recall": 0.6422487223168655,
+          "sequential_failure_yield": 0.03333333333333333
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 474500000,
+      "repeat": 9
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "candidate_count": 3456,
+      "initial_design_sha256": "91c4e7493a45dae0ebb55b5ac92b9e534a304dc240ebc15209c41b079d695d29",
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9625346357781336,
+        "opening_threshold_scale": 1.7245728232574375,
+        "opening_width_mpa": 0.7156431404897354,
+        "post_open_retention": 0.4506060532895412,
+        "post_open_slope": 0.07638890424236011,
+        "pressure_amplitude_scale": 1.041349617015804,
+        "shear_stress_path_scale": 1.0568192889072117
+      },
+      "instance_seed": 2220009,
+      "methods": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": 0.4043956043956044,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 17,
+          "discovered_failures": 17,
+          "f1": 0.7057823129251701,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0001446759259259231,
+          "precision": 0.7045840407470289,
+          "predicted_failure_prevalence": 0.04260706018518518,
+          "recall": 0.706984667802385,
+          "sequential_failure_yield": 0.05714285714285714
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": 0.421978021978022,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 10,
+          "discovered_failures": 10,
+          "f1": 0.6992481203007519,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.007957175925925923,
+          "precision": 0.779874213836478,
+          "predicted_failure_prevalence": 0.034505208333333336,
+          "recall": 0.6337308347529813,
+          "sequential_failure_yield": 0.023809523809523808
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.4065934065934066,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 70,
+          "discovered_failures": 70,
+          "f1": 0.7734033245844271,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.002242476851851853,
+          "precision": 0.7949640287769785,
+          "predicted_failure_prevalence": 0.040219907407407406,
+          "recall": 0.7529812606473595,
+          "sequential_failure_yield": 0.30952380952380953
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": 0.3626373626373626,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 70,
+          "discovered_failures": 70,
+          "f1": 0.7862190812720847,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.0030381944444444406,
+          "precision": 0.8165137614678899,
+          "predicted_failure_prevalence": 0.03942418981481482,
+          "recall": 0.75809199318569,
+          "sequential_failure_yield": 0.30952380952380953
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": 0.4,
+          "critical_families_missed": 0.0,
+          "critical_family_count": 0.0,
+          "critical_family_recall": 1.0,
+          "cumulative_failures": 10,
+          "discovered_failures": 10,
+          "f1": 0.7039106145251396,
+          "failure_bearing_family_count": 10.0,
+          "failure_bearing_family_coverage": 1.0,
+          "failure_prevalence": 0.04246238425925926,
+          "initial_failures": 5,
+          "pf_absolute_error": 0.007233796296296294,
+          "precision": 0.7761806981519507,
+          "predicted_failure_prevalence": 0.035228587962962965,
+          "recall": 0.6439522998296422,
+          "sequential_failure_yield": 0.023809523809523808
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 474500000,
+      "repeat": 9
+    }
+  ],
+  "registry": {
+    "batch_size": 20,
+    "benchmarks": [
+      {
+        "hyperprior": "m1_hyperprior.yaml",
+        "instance_seed_base": 2220000,
+        "name": "M1"
+      },
+      {
+        "hyperprior": "m2_hyperprior.yaml",
+        "instance_seed_base": 2230000,
+        "name": "M2"
+      }
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "candidate_per_configuration": 64,
+    "configuration_count": 54,
+    "failure_margin_shift_mpa": 2.0,
+    "implementation_files": [
+      "experiments/low_prevalence_delta2_tuning50.yaml",
+      "experiments/run_minimal_method_campaign.py",
+      "experiments/merge_minimal_method_campaign.py",
+      "experiments/run_pilot.py",
+      "experiments/run_factorial_ablation.py",
+      "experiments/run_confirmatory_study.py",
+      "experiments/analyze_factorial_ablation.py",
+      "experiments/m1_hyperprior.yaml",
+      "experiments/m2_hyperprior.yaml",
+      "src/paper1/acquisition.py",
+      "src/paper1/benchmark_instances.py",
+      "src/paper1/config_io.py",
+      "src/paper1/gmb.py",
+      "src/paper1/latent_gp.py",
+      "src/paper1/metrics.py",
+      "src/paper1/mixed_gp.py",
+      "src/paper1/qmc.py",
+      "src/paper1/reduced_model.py",
+      "src/paper1/scenario_generator.py",
+      "experiments/run_minimal_method_campaign_shifted.py",
+      "experiments/registry_lock.py"
+    ],
+    "initial_design": "common_configuration_balanced_qmc",
+    "initial_design_size": 90,
+    "instances_per_benchmark": 20,
+    "interpretation": {
+      "geological_validation_claim": false,
+      "role": "locked robustness check at lower failure prevalence; secondary to the reference comparison",
+      "threshold_choice": "delta values chosen on development instances (seeds 9800000-9800003) to give about 2% and 1% prevalence; no active-learning output used"
+    },
+    "likelihood_evaluation_budget": 50,
+    "methods": [
+      "minimal_active_u",
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "oracle_per_configuration": 256,
+    "pool_skip_base": 470000000,
+    "pool_stride": 500000,
+    "primary_analysis": {
+      "alpha": 0.05,
+      "benchmark_weighting": "equal_instances_M1_M2",
+      "bootstrap_resamples": 50000,
+      "bootstrap_seed": 20263602,
+      "budget": 150,
+      "confidence_interval": "paired_percentile_bootstrap_95",
+      "contrast": "minimal_active_u_minus_balanced_qmc",
+      "endpoint": "recall",
+      "minimum_practical_mean_difference": 0.05,
+      "permutations": 200000,
+      "test": "one_sided_paired_sign_flip",
+      "test_seed": 20263601
+    },
+    "random_seed_base": 20263600,
+    "schema_version": "1.0.0",
+    "scope": "Harmonized five-method comparison (50 evaluations) with the stricter failure event g <= -2.0 MPa (pronounced reactivation), giving failure prevalence of about 2% on the strict domain",
+    "secondary_analysis": {
+      "bootstrap_resamples": 50000,
+      "budgets": [
+        150,
+        300
+      ],
+      "contrasts": [
+        "balanced_qmc",
+        "random_continuation",
+        "factor_sur",
+        "lvgp_active_u"
+      ],
+      "endpoint": "recall",
+      "holm_family": "all_eight_method_by_budget_contrasts",
+      "sign_flip_permutations": 200000
+    },
+    "status": "frozen_low_prevalence_before_execution",
+    "strict_initial_margin_epsilon_mpa": 1e-12,
+    "sur_validation_size": 128
+  },
+  "status": "complete_harmonized_campaign_shard",
+  "summary": {
+    "M1": {
+      "150": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.40816326530612246,
+            "mean": 0.39487757634070997,
+            "minimum": 0.38392857142857145,
+            "std": 0.009662717348191225
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 9.0,
+            "mean": 6.8,
+            "minimum": 3.0,
+            "std": 2.4899799195977463
+          },
+          "discovered_failures": {
+            "maximum": 9.0,
+            "mean": 6.8,
+            "minimum": 3.0,
+            "std": 2.4899799195977463
+          },
+          "f1": {
+            "maximum": 0.6840684068406839,
+            "mean": 0.6123256513722598,
+            "minimum": 0.559423769507803,
+            "std": 0.05596180130075613
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.8177777777777777,
+            "minimum": 0.7,
+            "std": 0.12876430760727234
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.017288773148148147,
+            "mean": 0.010662615740740738,
+            "minimum": 0.004557291666666664,
+            "std": 0.0056024806636239665
+          },
+          "precision": {
+            "maximum": 0.7845117845117845,
+            "mean": 0.7533074065359165,
+            "minimum": 0.7067833698030634,
+            "std": 0.03508293511936755
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.037905092592592594,
+            "mean": 0.026504629629629628,
+            "minimum": 0.017433449074074073,
+            "std": 0.008592641720686155
+          },
+          "recall": {
+            "maximum": 0.6473594548551959,
+            "mean": 0.5250165204035819,
+            "minimum": 0.43470149253731344,
+            "std": 0.099078686836004
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.06666666666666667,
+            "mean": 0.043333333333333335,
+            "minimum": 0.016666666666666666,
+            "std": 0.025276251480171836
+          }
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.4593406593406593,
+            "mean": 0.4074293739414707,
+            "minimum": 0.3573200992555831,
+            "std": 0.0373432215154208
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 20.0,
+            "mean": 15.2,
+            "minimum": 9.0,
+            "std": 5.06951674225463
+          },
+          "discovered_failures": {
+            "maximum": 20.0,
+            "mean": 15.2,
+            "minimum": 9.0,
+            "std": 5.06951674225463
+          },
+          "f1": {
+            "maximum": 0.7055555555555555,
+            "mean": 0.6857689820831581,
+            "minimum": 0.6532258064516129,
+            "std": 0.01945666158417018
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.9399999999999998,
+            "minimum": 0.9,
+            "std": 0.0547722557505166
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.007957175925925927,
+            "mean": 0.003689236111111111,
+            "minimum": 0.0005787037037037063,
+            "std": 0.0035308781429009774
+          },
+          "precision": {
+            "maximum": 0.7665615141955836,
+            "mean": 0.7189996293035275,
+            "minimum": 0.6744604316546763,
+            "std": 0.040483662578867805
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.040219907407407406,
+            "mean": 0.03454861111111111,
+            "minimum": 0.02293113425925926,
+            "std": 0.006911323589465731
+          },
+          "recall": {
+            "maximum": 0.7115749525616698,
+            "mean": 0.6608808130642432,
+            "minimum": 0.5690866510538641,
+            "std": 0.06066948058019388
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.3,
+            "mean": 0.18333333333333335,
+            "minimum": 0.06666666666666667,
+            "std": 0.10137937550497032
+          }
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.421978021978022,
+            "mean": 0.38315505027486596,
+            "minimum": 0.35147392290249435,
+            "std": 0.03368181129784627
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 41.0,
+            "mean": 32.8,
+            "minimum": 27.0,
+            "std": 6.723094525588644
+          },
+          "discovered_failures": {
+            "maximum": 41.0,
+            "mean": 32.8,
+            "minimum": 27.0,
+            "std": 6.723094525588644
+          },
+          "f1": {
+            "maximum": 0.7345385347288296,
+            "mean": 0.690623275834031,
+            "minimum": 0.646551724137931,
+            "std": 0.03992136991104292
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.9800000000000001,
+            "minimum": 0.9,
+            "std": 0.04472135954999578
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.010416666666666664,
+            "mean": 0.00441261574074074,
+            "minimum": 0.00021701388888888812,
+            "std": 0.003907254564758794
+          },
+          "precision": {
+            "maximum": 0.7653061224489796,
+            "mean": 0.732588727077868,
+            "minimum": 0.7079303675048356,
+            "std": 0.02136986181486992
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.03804976851851852,
+            "mean": 0.03347800925925926,
+            "minimum": 0.025679976851851853,
+            "std": 0.005977278482120671
+          },
+          "recall": {
+            "maximum": 0.7439024390243902,
+            "mean": 0.6582921415485309,
+            "minimum": 0.5597014925373134,
+            "std": 0.08063332756762695
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.6,
+            "mean": 0.4766666666666667,
+            "minimum": 0.36666666666666664,
+            "std": 0.10110500592068733
+          }
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.4879120879120879,
+            "mean": 0.3885348759023874,
+            "minimum": 0.32653061224489793,
+            "std": 0.059833451640357874
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 40.0,
+            "mean": 34.6,
+            "minimum": 27.0,
+            "std": 5.770615218501403
+          },
+          "discovered_failures": {
+            "maximum": 40.0,
+            "mean": 34.6,
+            "minimum": 27.0,
+            "std": 5.770615218501403
+          },
+          "f1": {
+            "maximum": 0.7720848056537103,
+            "mean": 0.6924251064134096,
+            "minimum": 0.6228571428571429,
+            "std": 0.05410057970739859
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.96,
+            "minimum": 0.9,
+            "std": 0.0547722557505166
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.008969907407407406,
+            "mean": 0.004832175925925926,
+            "minimum": 0.0014467592592592587,
+            "std": 0.003317466617565144
+          },
+          "precision": {
+            "maximum": 0.75,
+            "mean": 0.7129535941058772,
+            "minimum": 0.6912751677852349,
+            "std": 0.023979926829700637
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.043764467592592594,
+            "mean": 0.03517071759259259,
+            "minimum": 0.03211805555555555,
+            "std": 0.004875546505691024
+          },
+          "recall": {
+            "maximum": 0.8292220113851992,
+            "mean": 0.6795761154461701,
+            "minimum": 0.5570698466780238,
+            "std": 0.10357473185124347
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.5833333333333334,
+            "mean": 0.5066666666666666,
+            "minimum": 0.4166666666666667,
+            "std": 0.08299933065325822
+          }
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.43537414965986393,
+            "mean": 0.40056765654979937,
+            "minimum": 0.37723214285714285,
+            "std": 0.02286998284379944
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 9.0,
+            "mean": 6.4,
+            "minimum": 5.0,
+            "std": 1.6733200530681511
+          },
+          "discovered_failures": {
+            "maximum": 9.0,
+            "mean": 6.4,
+            "minimum": 5.0,
+            "std": 1.6733200530681511
+          },
+          "f1": {
+            "maximum": 0.6831683168316831,
+            "mean": 0.617999298364742,
+            "minimum": 0.5580029368575623,
+            "std": 0.05841828041331691
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.86,
+            "minimum": 0.7,
+            "std": 0.1341640786499874
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.01519097222222222,
+            "mean": 0.00826099537037037,
+            "minimum": 0.0030381944444444406,
+            "std": 0.005476323019301218
+          },
+          "precision": {
+            "maximum": 0.7480314960629921,
+            "mean": 0.7196904676847897,
+            "minimum": 0.691743119266055,
+            "std": 0.023498162190178657
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.03942418981481482,
+            "mean": 0.02890625,
+            "minimum": 0.01837384259259259,
+            "std": 0.008467343193014919
+          },
+          "recall": {
+            "maximum": 0.6546489563567363,
+            "mean": 0.5500865009941035,
+            "minimum": 0.4449648711943794,
+            "std": 0.10080713845038365
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.06666666666666667,
+            "mean": 0.03666666666666667,
+            "minimum": 0.016666666666666666,
+            "std": 0.02173067468400883
+          }
+        }
+      },
+      "300": {
+        "balanced_qmc": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.4043956043956044,
+            "mean": 0.3773590362530454,
+            "minimum": 0.35714285714285715,
+            "std": 0.01746198994409051
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 19.0,
+            "mean": 14.0,
+            "minimum": 7.0,
+            "std": 5.5677643628300215
+          },
+          "discovered_failures": {
+            "maximum": 19.0,
+            "mean": 14.0,
+            "minimum": 7.0,
+            "std": 5.5677643628300215
+          },
+          "f1": {
+            "maximum": 0.7112403100775193,
+            "mean": 0.6945734403618115,
+            "minimum": 0.6721120186697783,
+            "std": 0.016009442512165517
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.9399999999999998,
+            "minimum": 0.9,
+            "std": 0.0547722557505166
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.009186921296296294,
+            "mean": 0.004224537037037036,
+            "minimum": 0.0001446759259259231,
+            "std": 0.00408968672941368
+          },
+          "precision": {
+            "maximum": 0.7890410958904109,
+            "mean": 0.743983252601786,
+            "minimum": 0.7045840407470289,
+            "std": 0.03581896731329571
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.04260706018518518,
+            "mean": 0.0330005787037037,
+            "minimum": 0.026403356481481483,
+            "std": 0.006551759165369878
+          },
+          "recall": {
+            "maximum": 0.706984667802385,
+            "mean": 0.6554048492865773,
+            "minimum": 0.5853658536585366,
+            "std": 0.053245114991959656
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.06666666666666667,
+            "mean": 0.04666666666666666,
+            "minimum": 0.01904761904761905,
+            "std": 0.023425474049997796
+          }
+        },
+        "factor_sur": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.421978021978022,
+            "mean": 0.38354651269109796,
+            "minimum": 0.34598214285714285,
+            "std": 0.028165606559961733
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 22.0,
+            "mean": 17.4,
+            "minimum": 10.0,
+            "std": 4.722287581247038
+          },
+          "discovered_failures": {
+            "maximum": 22.0,
+            "mean": 17.4,
+            "minimum": 10.0,
+            "std": 4.722287581247038
+          },
+          "f1": {
+            "maximum": 0.7405812701829925,
+            "mean": 0.7130329143111427,
+            "minimum": 0.6657929226736566,
+            "std": 0.03080772873272009
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.9399999999999998,
+            "minimum": 0.9,
+            "std": 0.0547722557505166
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.007957175925925923,
+            "mean": 0.004050925925925925,
+            "minimum": 7.233796296296502e-05,
+            "std": 0.0032864052927084903
+          },
+          "precision": {
+            "maximum": 0.7871853546910755,
+            "mean": 0.7598988270175191,
+            "minimum": 0.7357414448669202,
+            "std": 0.022966042811890804
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.03804976851851852,
+            "mean": 0.033116319444444445,
+            "minimum": 0.024305555555555556,
+            "std": 0.005525076818697235
+          },
+          "recall": {
+            "maximum": 0.7343453510436433,
+            "mean": 0.6742132353445569,
+            "minimum": 0.594847775175644,
+            "std": 0.05784519566557539
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.09523809523809523,
+            "mean": 0.06285714285714286,
+            "minimum": 0.023809523809523808,
+            "std": 0.027230435153325325
+          }
+        },
+        "lvgp_active_u": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.4065934065934066,
+            "mean": 0.32987405259870695,
+            "minimum": 0.29528535980148884,
+            "std": 0.04588899958300128
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 107.0,
+            "mean": 88.0,
+            "minimum": 70.0,
+            "std": 14.017845768876187
+          },
+          "discovered_failures": {
+            "maximum": 107.0,
+            "mean": 88.0,
+            "minimum": 70.0,
+            "std": 14.017845768876187
+          },
+          "f1": {
+            "maximum": 0.8186915887850468,
+            "mean": 0.7894585702868444,
+            "minimum": 0.7629482071713147,
+            "std": 0.021988928779772578
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.9800000000000001,
+            "minimum": 0.9,
+            "std": 0.04472135954999578
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.0049189814814814825,
+            "mean": 0.0030237268518518512,
+            "minimum": 0.0011574074074074056,
+            "std": 0.0014695470974078763
+          },
+          "precision": {
+            "maximum": 0.8421052631578947,
+            "mean": 0.820456276026419,
+            "minimum": 0.7949640287769785,
+            "std": 0.020640312476181442
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.040219907407407406,
+            "mean": 0.03460648148148148,
+            "minimum": 0.02806712962962963,
+            "std": 0.00513920372859895
+          },
+          "recall": {
+            "maximum": 0.8311195445920304,
+            "mean": 0.7620173131749446,
+            "minimum": 0.7145522388059702,
+            "std": 0.04274692548591157
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.4857142857142857,
+            "mean": 0.39904761904761904,
+            "minimum": 0.30952380952380953,
+            "std": 0.0678801130712589
+          }
+        },
+        "minimal_active_u": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.3626373626373626,
+            "mean": 0.32610472125161066,
+            "minimum": 0.2729528535980149,
+            "std": 0.03352064768280936
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 99.0,
+            "mean": 86.0,
+            "minimum": 70.0,
+            "std": 11.0
+          },
+          "discovered_failures": {
+            "maximum": 99.0,
+            "mean": 86.0,
+            "minimum": 70.0,
+            "std": 11.0
+          },
+          "f1": {
+            "maximum": 0.8127294981640146,
+            "mean": 0.7908250381197206,
+            "minimum": 0.758,
+            "std": 0.02061517752104732
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.9800000000000001,
+            "minimum": 0.9,
+            "std": 0.04472135954999578
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.005208333333333329,
+            "mean": 0.0029224537037037023,
+            "minimum": 0.0017361111111111119,
+            "std": 0.001382582676558982
+          },
+          "precision": {
+            "maximum": 0.8512820512820513,
+            "mean": 0.8165531238910801,
+            "minimum": 0.779783393501805,
+            "std": 0.025305643190962415
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.04007523148148148,
+            "mean": 0.03502604166666667,
+            "minimum": 0.028211805555555556,
+            "std": 0.004867759074390834
+          },
+          "recall": {
+            "maximum": 0.8197343453510436,
+            "mean": 0.768177747946239,
+            "minimum": 0.707089552238806,
+            "std": 0.04087919021330797
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.44761904761904764,
+            "mean": 0.3895238095238095,
+            "minimum": 0.30952380952380953,
+            "std": 0.05381163080577771
+          }
+        },
+        "random_continuation": {
+          "boundary_error_eps_0_75_mpa": {
+            "maximum": 0.4,
+            "mean": 0.3675356945921462,
+            "minimum": 0.3492063492063492,
+            "std": 0.021954328474303907
+          },
+          "critical_families_missed": {
+            "maximum": 0.0,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "std": 0.0
+          },
+          "critical_family_count": {
+            "maximum": 1.0,
+            "mean": 0.4,
+            "minimum": 0.0,
+            "std": 0.5477225575051662
+          },
+          "critical_family_recall": {
+            "maximum": 1.0,
+            "mean": 1.0,
+            "minimum": 1.0,
+            "std": 0.0
+          },
+          "cumulative_failures": {
+            "maximum": 15.0,
+            "mean": 12.0,
+            "minimum": 10.0,
+            "std": 2.345207879911715
+          },
+          "discovered_failures": {
+            "maximum": 15.0,
+            "mean": 12.0,
+            "minimum": 10.0,
+            "std": 2.345207879911715
+          },
+          "f1": {
+            "maximum": 0.7571560480147738,
+            "mean": 0.6993400111503046,
+            "minimum": 0.6612903225806452,
+            "std": 0.036148540617123755
+          },
+          "failure_bearing_family_count": {
+            "maximum": 10.0,
+            "mean": 9.8,
+            "minimum": 9.0,
+            "std": 0.4472135954999579
+          },
+          "failure_bearing_family_coverage": {
+            "maximum": 1.0,
+            "mean": 0.9199999999999999,
+            "minimum": 0.8,
+            "std": 0.08366600265340754
+          },
+          "failure_prevalence": {
+            "maximum": 0.04246238425925926,
+            "mean": 0.037167245370370375,
+            "minimum": 0.030888310185185185,
+            "std": 0.004284887197279935
+          },
+          "initial_failures": {
+            "maximum": 5.0,
+            "mean": 4.2,
+            "minimum": 2.0,
+            "std": 1.3038404810405297
+          },
+          "pf_absolute_error": {
+            "maximum": 0.009620949074074073,
+            "mean": 0.006293402777777776,
+            "minimum": 0.002097800925925923,
+            "std": 0.0029724653951539873
+          },
+          "precision": {
+            "maximum": 0.7915632754342432,
+            "mean": 0.7654200056084891,
+            "minimum": 0.737410071942446,
+            "std": 0.02278437785950811
+          },
+          "predicted_failure_prevalence": {
+            "maximum": 0.040219907407407406,
+            "mean": 0.031712962962962964,
+            "minimum": 0.02293113425925926,
+            "std": 0.0064974633226432136
+          },
+          "recall": {
+            "maximum": 0.777988614800759,
+            "mean": 0.6487218169209542,
+            "minimum": 0.5761124121779859,
+            "std": 0.07886323078911538
+          },
+          "sequential_failure_yield": {
+            "maximum": 0.047619047619047616,
+            "mean": 0.03714285714285714,
+            "minimum": 0.023809523809523808,
+            "std": 0.010858813572372743
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2036 @@
+{
+  "raw_runs": [
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8771547330988023,
+        "opening_threshold_scale": 1.4654538512601283,
+        "opening_width_mpa": 0.8309048274538663,
+        "post_open_retention": 0.3108978687684098,
+        "post_open_slope": 0.07494063704024453,
+        "pressure_amplitude_scale": 0.9696849473072778,
+        "shear_stress_path_scale": 0.9737097523126296
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 51,
+          "f1": 0.7605251244907197,
+          "failure_prevalence": 0.08873239436619719,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.004616588419405321,
+          "precision": 0.7813953488372093,
+          "predicted_failure_prevalence": 0.08411580594679187,
+          "recall": 0.7407407407407407
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 41,
+          "f1": 0.7894027840143689,
+          "failure_prevalence": 0.08873239436619719,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0032081377151799706,
+          "precision": 0.8042086001829826,
+          "predicted_failure_prevalence": 0.08552425665101722,
+          "recall": 0.7751322751322751
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 37,
+          "f1": 0.7963500622148486,
+          "failure_prevalence": 0.08873239436619719,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.01118935837245695,
+          "precision": 0.7517619420516837,
+          "predicted_failure_prevalence": 0.09992175273865414,
+          "recall": 0.8465608465608465
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 0,
+      "strict_candidate_count": 3189
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8771547330988023,
+        "opening_threshold_scale": 1.4654538512601283,
+        "opening_width_mpa": 0.8309048274538663,
+        "post_open_retention": 0.3108978687684098,
+        "post_open_slope": 0.07494063704024453,
+        "pressure_amplitude_scale": 0.9696849473072778,
+        "shear_stress_path_scale": 0.9737097523126296
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 125,
+          "f1": 0.842468709538196,
+          "failure_prevalence": 0.08873239436619719,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0038341158059467806,
+          "precision": 0.8250211327134404,
+          "predicted_failure_prevalence": 0.09256651017214397,
+          "recall": 0.8606701940035273
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 110,
+          "f1": 0.8546486250545613,
+          "failure_prevalence": 0.08873239436619719,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0017996870109546065,
+          "precision": 0.8461538461538461,
+          "predicted_failure_prevalence": 0.0905320813771518,
+          "recall": 0.86331569664903
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 90,
+          "f1": 0.8430531732418525,
+          "failure_prevalence": 0.08873239436619719,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.005007824726134577,
+          "precision": 0.820534223706177,
+          "predicted_failure_prevalence": 0.09374021909233177,
+          "recall": 0.8668430335097002
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 0,
+      "strict_candidate_count": 3189
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0074811828543928,
+        "opening_threshold_scale": 1.7767032349472736,
+        "opening_width_mpa": 0.5360084676823881,
+        "post_open_retention": 0.3302949511600137,
+        "post_open_slope": 0.06858114865957213,
+        "pressure_amplitude_scale": 0.9577886836713588,
+        "shear_stress_path_scale": 0.8161856811218531
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 46,
+          "f1": 0.7962328767123288,
+          "failure_prevalence": 0.0918487197556965,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0007830240388379955,
+          "precision": 0.7996560619088564,
+          "predicted_failure_prevalence": 0.0910656957168585,
+          "recall": 0.7928388746803069
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 46,
+          "f1": 0.8360101437024515,
+          "failure_prevalence": 0.0918487197556965,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0015660480776759772,
+          "precision": 0.829002514668902,
+          "predicted_failure_prevalence": 0.09341476783337248,
+          "recall": 0.8431372549019608
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 33,
+          "f1": 0.8146021328958164,
+          "failure_prevalence": 0.0918487197556965,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.007203821157309526,
+          "precision": 0.7849802371541502,
+          "predicted_failure_prevalence": 0.09905254091300603,
+          "recall": 0.8465473145780051
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 1,
+      "strict_candidate_count": 3201
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0074811828543928,
+        "opening_threshold_scale": 1.7767032349472736,
+        "opening_width_mpa": 0.5360084676823881,
+        "post_open_retention": 0.3302949511600137,
+        "post_open_slope": 0.06858114865957213,
+        "pressure_amplitude_scale": 0.9577886836713588,
+        "shear_stress_path_scale": 0.8161856811218531
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 128,
+          "f1": 0.8677792041078306,
+          "failure_prevalence": 0.0918487197556965,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0007047216349541918,
+          "precision": 0.8711340206185567,
+          "predicted_failure_prevalence": 0.09114399812074231,
+          "recall": 0.8644501278772379
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 109,
+          "f1": 0.8598615916955017,
+          "failure_prevalence": 0.0918487197556965,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0026622817320491737,
+          "precision": 0.8726953467954346,
+          "predicted_failure_prevalence": 0.08918643802364733,
+          "recall": 0.8473998294970162
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 102,
+          "f1": 0.8631935620499788,
+          "failure_prevalence": 0.0918487197556965,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0011745360582569864,
+          "precision": 0.8577441077441077,
+          "predicted_failure_prevalence": 0.09302325581395349,
+          "recall": 0.8687127024722933
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 1,
+      "strict_candidate_count": 3201
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8855365457797746,
+        "opening_threshold_scale": 1.665582600867498,
+        "opening_width_mpa": 0.647731682880718,
+        "post_open_retention": 0.4913241539010748,
+        "post_open_slope": 0.06002624303453033,
+        "pressure_amplitude_scale": 1.0062227218826185,
+        "shear_stress_path_scale": 0.87136367914597
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 44,
+          "f1": 0.8115695448745215,
+          "failure_prevalence": 0.0940559166731929,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00399404808520637,
+          "precision": 0.8295652173913044,
+          "predicted_failure_prevalence": 0.09006186858798652,
+          "recall": 0.794338051623647
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 39,
+          "f1": 0.7989347536617843,
+          "failure_prevalence": 0.0940559166731929,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.01166888558226957,
+          "precision": 0.8555133079847909,
+          "predicted_failure_prevalence": 0.08238703109092332,
+          "recall": 0.7493755203996669
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 35,
+          "f1": 0.8111332007952288,
+          "failure_prevalence": 0.0940559166731929,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.008849557522123894,
+          "precision": 0.776255707762557,
+          "predicted_failure_prevalence": 0.10290547419531679,
+          "recall": 0.8492922564529559
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 2,
+      "strict_candidate_count": 3197
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8855365457797746,
+        "opening_threshold_scale": 1.665582600867498,
+        "opening_width_mpa": 0.647731682880718,
+        "post_open_retention": 0.4913241539010748,
+        "post_open_slope": 0.06002624303453033,
+        "pressure_amplitude_scale": 1.0062227218826185,
+        "shear_stress_path_scale": 0.87136367914597
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 117,
+          "f1": 0.8497748669668439,
+          "failure_prevalence": 0.0940559166731929,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0032109014018325555,
+          "precision": 0.8357487922705314,
+          "predicted_failure_prevalence": 0.09726681807502545,
+          "recall": 0.8642797668609492
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 108,
+          "f1": 0.8522483940042825,
+          "failure_prevalence": 0.0940559166731929,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.005247082778604431,
+          "precision": 0.8774250440917107,
+          "predicted_failure_prevalence": 0.08880883389458846,
+          "recall": 0.8284762697751873
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 87,
+          "f1": 0.8453177257525083,
+          "failure_prevalence": 0.0940559166731929,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0007831466833738004,
+          "precision": 0.8488664987405542,
+          "predicted_failure_prevalence": 0.0932727699898191,
+          "recall": 0.8417985012489592
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 2,
+      "strict_candidate_count": 3197
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9964997533959226,
+        "opening_threshold_scale": 1.4900181837162583,
+        "opening_width_mpa": 0.5858356643980456,
+        "post_open_retention": 0.3491017030868218,
+        "post_open_slope": 0.03383482600746453,
+        "pressure_amplitude_scale": 1.0179925130170666,
+        "shear_stress_path_scale": 1.0665445386775352
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 45,
+          "f1": 0.7909654561558902,
+          "failure_prevalence": 0.08681344511478492,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.003290762359946728,
+          "precision": 0.7765217391304348,
+          "predicted_failure_prevalence": 0.09010420747473165,
+          "recall": 0.805956678700361
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 35,
+          "f1": 0.8079226163058499,
+          "failure_prevalence": 0.08681344511478492,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00352581681422863,
+          "precision": 0.8250235183443085,
+          "predicted_failure_prevalence": 0.08328762830055629,
+          "recall": 0.7915162454873647
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 27,
+          "f1": 0.7998274374460743,
+          "failure_prevalence": 0.08681344511478492,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.007991851445584897,
+          "precision": 0.7661157024793388,
+          "predicted_failure_prevalence": 0.09480529656036982,
+          "recall": 0.8366425992779783
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 3,
+      "strict_candidate_count": 3196
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9964997533959226,
+        "opening_threshold_scale": 1.4900181837162583,
+        "opening_width_mpa": 0.5858356643980456,
+        "post_open_retention": 0.3491017030868218,
+        "post_open_slope": 0.03383482600746453,
+        "pressure_amplitude_scale": 1.0179925130170666,
+        "shear_stress_path_scale": 1.0665445386775352
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 104,
+          "f1": 0.8499558693733451,
+          "failure_prevalence": 0.08681344511478492,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00391757423803181,
+          "precision": 0.8316062176165803,
+          "predicted_failure_prevalence": 0.09073101935281673,
+          "recall": 0.8691335740072202
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 101,
+          "f1": 0.8487018800358103,
+          "failure_prevalence": 0.08681344511478492,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0014103267256914548,
+          "precision": 0.8419182948490231,
+          "predicted_failure_prevalence": 0.08822377184047638,
+          "recall": 0.855595667870036
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 83,
+          "f1": 0.8352124891587164,
+          "failure_prevalence": 0.08681344511478492,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.00705163362845726,
+          "precision": 0.8038397328881469,
+          "predicted_failure_prevalence": 0.09386507874324218,
+          "recall": 0.8691335740072202
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 3,
+      "strict_candidate_count": 3196
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0410573140526977,
+        "opening_threshold_scale": 1.674597960368545,
+        "opening_width_mpa": 0.5030266320197265,
+        "post_open_retention": 0.33856186457886395,
+        "post_open_slope": 0.07512778939682013,
+        "pressure_amplitude_scale": 1.0017733661415578,
+        "shear_stress_path_scale": 1.1428305077627743
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 45,
+          "f1": 0.7941805733846812,
+          "failure_prevalence": 0.09419779187221047,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.005402865867982137,
+          "precision": 0.818342151675485,
+          "predicted_failure_prevalence": 0.08879492600422834,
+          "recall": 0.771404821280133
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 35,
+          "f1": 0.7904297740363313,
+          "failure_prevalence": 0.09419779187221047,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.011667058178686088,
+          "precision": 0.8462998102466793,
+          "predicted_failure_prevalence": 0.08253073369352439,
+          "recall": 0.741479634247714
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 30,
+          "f1": 0.794017094017094,
+          "failure_prevalence": 0.09419779187221047,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.00516795865633074,
+          "precision": 0.8170624450307827,
+          "predicted_failure_prevalence": 0.08902983321587973,
+          "recall": 0.772236076475478
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 4,
+      "strict_candidate_count": 3185
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0410573140526977,
+        "opening_threshold_scale": 1.674597960368545,
+        "opening_width_mpa": 0.5030266320197265,
+        "post_open_retention": 0.33856186457886395,
+        "post_open_slope": 0.07512778939682013,
+        "pressure_amplitude_scale": 1.0017733661415578,
+        "shear_stress_path_scale": 1.1428305077627743
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 115,
+          "f1": 0.8444823178525777,
+          "failure_prevalence": 0.09419779187221047,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.004619841829144156,
+          "precision": 0.8662587412587412,
+          "predicted_failure_prevalence": 0.08957795004306632,
+          "recall": 0.8237738985868661
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 106,
+          "f1": 0.8394954327968682,
+          "failure_prevalence": 0.09419779187221047,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.008378357215566512,
+          "precision": 0.8804744525547445,
+          "predicted_failure_prevalence": 0.08581943465664396,
+          "recall": 0.802161263507897
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 88,
+          "f1": 0.8455008488964345,
+          "failure_prevalence": 0.09419779187221047,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.003915120194189964,
+          "precision": 0.8638334778837814,
+          "predicted_failure_prevalence": 0.09028267167802051,
+          "recall": 0.827930174563591
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 4,
+      "strict_candidate_count": 3185
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9821340999661464,
+        "opening_threshold_scale": 1.5512574270015165,
+        "opening_width_mpa": 0.8947448434291336,
+        "post_open_retention": 0.338734888026565,
+        "post_open_slope": 0.07527943918519489,
+        "pressure_amplitude_scale": 1.0877216525044706,
+        "shear_stress_path_scale": 1.0461292910542368
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 48,
+          "f1": 0.8010182435299108,
+          "failure_prevalence": 0.09763730245657956,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.010874667501173524,
+          "precision": 0.8512173128944995,
+          "predicted_failure_prevalence": 0.08676263495540604,
+          "recall": 0.7564102564102564
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 42,
+          "f1": 0.8172730907636945,
+          "failure_prevalence": 0.09763730245657956,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00039117508997027484,
+          "precision": 0.8156424581005587,
+          "predicted_failure_prevalence": 0.09802847754654984,
+          "recall": 0.8189102564102564
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 30,
+          "f1": 0.7803030303030303,
+          "failure_prevalence": 0.09763730245657956,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.011265842591143799,
+          "precision": 0.7399425287356322,
+          "predicted_failure_prevalence": 0.10890314504772336,
+          "recall": 0.8253205128205128
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 5,
+      "strict_candidate_count": 3196
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9821340999661464,
+        "opening_threshold_scale": 1.5512574270015165,
+        "opening_width_mpa": 0.8947448434291336,
+        "post_open_retention": 0.338734888026565,
+        "post_open_slope": 0.07527943918519489,
+        "pressure_amplitude_scale": 1.0877216525044706,
+        "shear_stress_path_scale": 1.0461292910542368
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 122,
+          "f1": 0.8698766414643851,
+          "failure_prevalence": 0.09763730245657956,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0013299953058989178,
+          "precision": 0.8640316205533597,
+          "predicted_failure_prevalence": 0.09896729776247848,
+          "recall": 0.875801282051282
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 108,
+          "f1": 0.8477300120530333,
+          "failure_prevalence": 0.09763730245657956,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0005476451259583681,
+          "precision": 0.8501208702659145,
+          "predicted_failure_prevalence": 0.09708965733062119,
+          "recall": 0.8453525641025641
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 85,
+          "f1": 0.8427672955974842,
+          "failure_prevalence": 0.09763730245657956,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0037552808637145996,
+          "precision": 0.8271604938271605,
+          "predicted_failure_prevalence": 0.10139258332029416,
+          "recall": 0.8589743589743589
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 5,
+      "strict_candidate_count": 3196
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9779824375312012,
+        "opening_threshold_scale": 1.5067822619252882,
+        "opening_width_mpa": 0.7560456352199609,
+        "post_open_retention": 0.32436939132858283,
+        "post_open_slope": 0.0782056723041858,
+        "pressure_amplitude_scale": 0.9048961711639931,
+        "shear_stress_path_scale": 0.9319780384796221
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 47,
+          "f1": 0.8134328358208954,
+          "failure_prevalence": 0.08111076247254471,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.005961719485409481,
+          "precision": 0.7855855855855856,
+          "predicted_failure_prevalence": 0.0870724819579542,
+          "recall": 0.8433268858800773
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 41,
+          "f1": 0.8221037324285021,
+          "failure_prevalence": 0.08111076247254471,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0003922183871979956,
+          "precision": 0.8241010689990281,
+          "predicted_failure_prevalence": 0.08071854408534672,
+          "recall": 0.8201160541586073
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 29,
+          "f1": 0.7739852398523985,
+          "failure_prevalence": 0.08111076247254471,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.00784436774395983,
+          "precision": 0.7398589065255732,
+          "predicted_failure_prevalence": 0.08895513021650454,
+          "recall": 0.811411992263056
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 6,
+      "strict_candidate_count": 3190
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9779824375312012,
+        "opening_threshold_scale": 1.5067822619252882,
+        "opening_width_mpa": 0.7560456352199609,
+        "post_open_retention": 0.32436939132858283,
+        "post_open_slope": 0.0782056723041858,
+        "pressure_amplitude_scale": 0.9048961711639931,
+        "shear_stress_path_scale": 0.9319780384796221
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 122,
+          "f1": 0.8591682419659736,
+          "failure_prevalence": 0.08111076247254471,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0037652965171007247,
+          "precision": 0.8401109057301294,
+          "predicted_failure_prevalence": 0.08487605898964544,
+          "recall": 0.879110251450677
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 112,
+          "f1": 0.8398058252427184,
+          "failure_prevalence": 0.08111076247254471,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0006275494195167874,
+          "precision": 0.8430799220272904,
+          "predicted_failure_prevalence": 0.08048321305302793,
+          "recall": 0.8365570599613152
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 89,
+          "f1": 0.8236953455571225,
+          "failure_prevalence": 0.08111076247254471,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.004628176968936304,
+          "precision": 0.8014638609332113,
+          "predicted_failure_prevalence": 0.08573893944148102,
+          "recall": 0.8471953578336557
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 6,
+      "strict_candidate_count": 3190
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8670497462300637,
+        "opening_threshold_scale": 1.7020534703120456,
+        "opening_width_mpa": 0.931353224190083,
+        "post_open_retention": 0.3154639199426989,
+        "post_open_slope": 0.04327372671823395,
+        "pressure_amplitude_scale": 1.083425120920503,
+        "shear_stress_path_scale": 0.8035415667643045
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 57,
+          "f1": 0.830316742081448,
+          "failure_prevalence": 0.10120538509705698,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.005165936130244214,
+          "precision": 0.8101545253863135,
+          "predicted_failure_prevalence": 0.1063713212273012,
+          "recall": 0.851508120649652
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 46,
+          "f1": 0.8288219595882578,
+          "failure_prevalence": 0.10120538509705698,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.002896055103318723,
+          "precision": 0.8172932330827067,
+          "predicted_failure_prevalence": 0.1041014402003757,
+          "recall": 0.8406805877803558
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 40,
+          "f1": 0.8067047075606277,
+          "failure_prevalence": 0.10120538509705698,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.017063243581715723,
+          "precision": 0.7485109199205824,
+          "predicted_failure_prevalence": 0.1182686286787727,
+          "recall": 0.8747099767981439
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 7,
+      "strict_candidate_count": 3197
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8670497462300637,
+        "opening_threshold_scale": 1.7020534703120456,
+        "opening_width_mpa": 0.931353224190083,
+        "post_open_retention": 0.3154639199426989,
+        "post_open_slope": 0.04327372671823395,
+        "pressure_amplitude_scale": 1.083425120920503,
+        "shear_stress_path_scale": 0.8035415667643045
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 133,
+          "f1": 0.8616541353383458,
+          "failure_prevalence": 0.10120538509705698,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.005792110206637446,
+          "precision": 0.8383321141185077,
+          "predicted_failure_prevalence": 0.10699749530369443,
+          "recall": 0.8863109048723898
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 110,
+          "f1": 0.8608762490392006,
+          "failure_prevalence": 0.10120538509705698,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0012523481527864783,
+          "precision": 0.8556149732620321,
+          "predicted_failure_prevalence": 0.10245773324984346,
+          "recall": 0.8662026295436969
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 96,
+          "f1": 0.8581183611532626,
+          "failure_prevalence": 0.10120538509705698,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.003913587977457736,
+          "precision": 0.842144452717796,
+          "predicted_failure_prevalence": 0.10511897307451472,
+          "recall": 0.8747099767981439
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 7,
+      "strict_candidate_count": 3197
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0630649473609677,
+        "opening_threshold_scale": 1.709541404734982,
+        "opening_width_mpa": 0.7878920580227393,
+        "post_open_retention": 0.3034996517835773,
+        "post_open_slope": 0.043927710054862595,
+        "pressure_amplitude_scale": 0.9503296733174197,
+        "shear_stress_path_scale": 0.8206713355542147
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 52,
+          "f1": 0.8077969174977335,
+          "failure_prevalence": 0.08486130700517161,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.003134304967873369,
+          "precision": 0.7934105075690115,
+          "predicted_failure_prevalence": 0.08799561197304498,
+          "recall": 0.8227146814404432
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 47,
+          "f1": 0.8082319925163706,
+          "failure_prevalence": 0.08486130700517161,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0021940134775113723,
+          "precision": 0.818957345971564,
+          "predicted_failure_prevalence": 0.08266729352766024,
+          "recall": 0.7977839335180056
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 35,
+          "f1": 0.7987857762359064,
+          "failure_prevalence": 0.08486130700517161,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.010970067387556806,
+          "precision": 0.7530662305805397,
+          "predicted_failure_prevalence": 0.09583137439272842,
+          "recall": 0.850415512465374
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 8,
+      "strict_candidate_count": 3189
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0630649473609677,
+        "opening_threshold_scale": 1.709541404734982,
+        "opening_width_mpa": 0.7878920580227393,
+        "post_open_retention": 0.3034996517835773,
+        "post_open_slope": 0.043927710054862595,
+        "pressure_amplitude_scale": 0.9503296733174197,
+        "shear_stress_path_scale": 0.8206713355542147
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 137,
+          "f1": 0.8429084380610413,
+          "failure_prevalence": 0.08486130700517161,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.004858172700203722,
+          "precision": 0.8200873362445414,
+          "predicted_failure_prevalence": 0.08971947970537533,
+          "recall": 0.8670360110803325
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 120,
+          "f1": 0.8370165745856354,
+          "failure_prevalence": 0.08486130700517161,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0004701457451810054,
+          "precision": 0.8347107438016529,
+          "predicted_failure_prevalence": 0.08533145275035262,
+          "recall": 0.8393351800554016
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 106,
+          "f1": 0.8375838926174496,
+          "failure_prevalence": 0.08486130700517161,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.005406676069581562,
+          "precision": 0.8125,
+          "predicted_failure_prevalence": 0.09026798307475317,
+          "recall": 0.8642659279778393
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 8,
+      "strict_candidate_count": 3189
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8543029218490389,
+        "opening_threshold_scale": 1.658055051812781,
+        "opening_width_mpa": 0.6924619374960524,
+        "post_open_retention": 0.35504632491737037,
+        "post_open_slope": 0.05745674881437057,
+        "pressure_amplitude_scale": 1.026408670164241,
+        "shear_stress_path_scale": 1.1597740654058375
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 48,
+          "f1": 0.8211708099438653,
+          "failure_prevalence": 0.09920852597758796,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0029778230546195356,
+          "precision": 0.8338762214983714,
+          "predicted_failure_prevalence": 0.09623070292296843,
+          "recall": 0.8088467614533965
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 38,
+          "f1": 0.8305084745762711,
+          "failure_prevalence": 0.09920852597758796,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.004231643288143558,
+          "precision": 0.849009900990099,
+          "predicted_failure_prevalence": 0.0949768826894444,
+          "recall": 0.8127962085308057
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 31,
+          "f1": 0.8340392760877935,
+          "failure_prevalence": 0.09920852597758796,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.005093644698691321,
+          "precision": 0.8136739293764087,
+          "predicted_failure_prevalence": 0.10430217067627928,
+          "recall": 0.8554502369668247
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 9,
+      "strict_candidate_count": 3190
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8543029218490389,
+        "opening_threshold_scale": 1.658055051812781,
+        "opening_width_mpa": 0.6924619374960524,
+        "post_open_retention": 0.35504632491737037,
+        "post_open_slope": 0.05745674881437057,
+        "pressure_amplitude_scale": 1.026408670164241,
+        "shear_stress_path_scale": 1.1597740654058375
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 115,
+          "f1": 0.8552373479795998,
+          "failure_prevalence": 0.09920852597758796,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0013321839981192685,
+          "precision": 0.8495713172252534,
+          "predicted_failure_prevalence": 0.10054070997570723,
+          "recall": 0.8609794628751974
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 101,
+          "f1": 0.8607085346215781,
+          "failure_prevalence": 0.09920852597758796,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.003761460700572053,
+          "precision": 0.8776683087027914,
+          "predicted_failure_prevalence": 0.09544706527701591,
+          "recall": 0.844391785150079
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 84,
+          "f1": 0.8650980392156862,
+          "failure_prevalence": 0.09920852597758796,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0014105477627145285,
+          "precision": 0.8590342679127726,
+          "predicted_failure_prevalence": 0.10061907374030249,
+          "recall": 0.8712480252764613
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 9,
+      "strict_candidate_count": 3190
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0596489807589806,
+        "opening_threshold_scale": 1.4002626402102782,
+        "opening_width_mpa": 0.6645645093235086,
+        "post_open_retention": 0.3163247563224451,
+        "post_open_slope": 0.043581270844830614,
+        "pressure_amplitude_scale": 0.9564457861317422,
+        "shear_stress_path_scale": 0.9568176052023066
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 42,
+          "f1": 0.8260869565217391,
+          "failure_prevalence": 0.07865256560908734,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00485703094398747,
+          "precision": 0.8020637898686679,
+          "predicted_failure_prevalence": 0.08350959655307481,
+          "recall": 0.851593625498008
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 40,
+          "f1": 0.8155717761557179,
+          "failure_prevalence": 0.07865256560908734,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0036819428123776032,
+          "precision": 0.7973358705994291,
+          "predicted_failure_prevalence": 0.08233450842146495,
+          "recall": 0.8346613545816733
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 30,
+          "f1": 0.7760765550239235,
+          "failure_prevalence": 0.07865256560908734,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0064238151194672966,
+          "precision": 0.7467771639042358,
+          "predicted_failure_prevalence": 0.08507638072855464,
+          "recall": 0.8077689243027888
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 10,
+      "strict_candidate_count": 3193
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0596489807589806,
+        "opening_threshold_scale": 1.4002626402102782,
+        "opening_width_mpa": 0.6645645093235086,
+        "post_open_retention": 0.3163247563224451,
+        "post_open_slope": 0.043581270844830614,
+        "pressure_amplitude_scale": 0.9564457861317422,
+        "shear_stress_path_scale": 0.9568176052023066
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 98,
+          "f1": 0.8317025440313113,
+          "failure_prevalence": 0.07865256560908734,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.002820211515863688,
+          "precision": 0.8173076923076923,
+          "predicted_failure_prevalence": 0.08147277712495103,
+          "recall": 0.8466135458167331
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 97,
+          "f1": 0.8508287292817679,
+          "failure_prevalence": 0.07865256560908734,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0013317665491578423,
+          "precision": 0.8581560283687943,
+          "predicted_failure_prevalence": 0.0773207990599295,
+          "recall": 0.8436254980079682
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 82,
+          "f1": 0.8444444444444444,
+          "failure_prevalence": 0.07865256560908734,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.00485703094398747,
+          "precision": 0.8198874296435272,
+          "predicted_failure_prevalence": 0.08350959655307481,
+          "recall": 0.8705179282868526
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 10,
+      "strict_candidate_count": 3193
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8983276476313002,
+        "opening_threshold_scale": 1.6868874899788913,
+        "opening_width_mpa": 0.9736395512471033,
+        "post_open_retention": 0.4410785071162445,
+        "post_open_slope": 0.056438897583122316,
+        "pressure_amplitude_scale": 0.9362306387508121,
+        "shear_stress_path_scale": 0.9052456016401084
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 43,
+          "f1": 0.822405557967868,
+          "failure_prevalence": 0.0909873933129747,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.001644350481559781,
+          "precision": 0.8299737072743207,
+          "predicted_failure_prevalence": 0.08934304283141492,
+          "recall": 0.814974182444062
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 39,
+          "f1": 0.8293111013602458,
+          "failure_prevalence": 0.0909873933129747,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.003523608174770959,
+          "precision": 0.8460161145926589,
+          "predicted_failure_prevalence": 0.08746378513820374,
+          "recall": 0.8132530120481928
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 30,
+          "f1": 0.815185648727576,
+          "failure_prevalence": 0.0909873933129747,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.005716075483517352,
+          "precision": 0.7910931174089069,
+          "predicted_failure_prevalence": 0.09670346879649205,
+          "recall": 0.8407917383820999
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 11,
+      "strict_candidate_count": 3201
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8983276476313002,
+        "opening_threshold_scale": 1.6868874899788913,
+        "opening_width_mpa": 0.9736395512471033,
+        "post_open_retention": 0.4410785071162445,
+        "post_open_slope": 0.056438897583122316,
+        "pressure_amplitude_scale": 0.9362306387508121,
+        "shear_stress_path_scale": 0.9052456016401084
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 120,
+          "f1": 0.8581196581196582,
+          "failure_prevalence": 0.0909873933129747,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00125283846214079,
+          "precision": 0.8522920203735145,
+          "predicted_failure_prevalence": 0.09224023177511549,
+          "recall": 0.8640275387263339
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 106,
+          "f1": 0.8639365918097753,
+          "failure_prevalence": 0.0909873933129747,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.004150027405841347,
+          "precision": 0.8845807033363391,
+          "predicted_failure_prevalence": 0.08683736590713335,
+          "recall": 0.8442340791738382
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 86,
+          "f1": 0.8544839255499155,
+          "failure_prevalence": 0.0909873933129747,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.003132096155351982,
+          "precision": 0.8402662229617305,
+          "predicted_failure_prevalence": 0.09411948946832668,
+          "recall": 0.8691910499139415
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 11,
+      "strict_candidate_count": 3201
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.1292332816358306,
+        "opening_threshold_scale": 1.6428170179828256,
+        "opening_width_mpa": 0.7274778362949699,
+        "post_open_retention": 0.4577422028943491,
+        "post_open_slope": 0.06738029665276482,
+        "pressure_amplitude_scale": 0.9647325834444561,
+        "shear_stress_path_scale": 0.9421706628965477
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 46,
+          "f1": 0.8216115510013973,
+          "failure_prevalence": 0.08375773720912011,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0007051633628457343,
+          "precision": 0.8181818181818182,
+          "predicted_failure_prevalence": 0.08446290057196584,
+          "recall": 0.8250701590271281
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 31,
+          "f1": 0.8154138915318745,
+          "failure_prevalence": 0.08375773720912011,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0028206534513828957,
+          "precision": 0.829622458857696,
+          "predicted_failure_prevalence": 0.08093708375773721,
+          "recall": 0.8016838166510758
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 27,
+          "f1": 0.826278659611993,
+          "failure_prevalence": 0.08375773720912011,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.01018569301888271,
+          "precision": 0.7814845704753962,
+          "predicted_failure_prevalence": 0.09394343022800282,
+          "recall": 0.8765201122544434
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 12,
+      "strict_candidate_count": 3186
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.1292332816358306,
+        "opening_threshold_scale": 1.6428170179828256,
+        "opening_width_mpa": 0.7274778362949699,
+        "post_open_retention": 0.4577422028943491,
+        "post_open_slope": 0.06738029665276482,
+        "pressure_amplitude_scale": 0.9647325834444561,
+        "shear_stress_path_scale": 0.9421706628965477
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 113,
+          "f1": 0.8587464920486437,
+          "failure_prevalence": 0.08375773720912011,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0,
+          "precision": 0.8587464920486436,
+          "predicted_failure_prevalence": 0.08375773720912011,
+          "recall": 0.8587464920486436
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 85,
+          "f1": 0.8532583216127521,
+          "failure_prevalence": 0.08375773720912011,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00039175742380317957,
+          "precision": 0.8552631578947368,
+          "predicted_failure_prevalence": 0.08336597978531693,
+          "recall": 0.8512628624883068
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 83,
+          "f1": 0.8607825295723384,
+          "failure_prevalence": 0.08375773720912011,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.004701089085638183,
+          "precision": 0.8379096545615589,
+          "predicted_failure_prevalence": 0.08845882629475829,
+          "recall": 0.8849391955098223
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 12,
+      "strict_candidate_count": 3186
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.083948718264116,
+        "opening_threshold_scale": 1.7107260017078905,
+        "opening_width_mpa": 0.5070628848213325,
+        "post_open_retention": 0.32228250411519616,
+        "post_open_slope": 0.06830953605407158,
+        "pressure_amplitude_scale": 0.9880661024742579,
+        "shear_stress_path_scale": 0.9564965734360156
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 44,
+          "f1": 0.8001816530426885,
+          "failure_prevalence": 0.08949264015032884,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.006576886940181645,
+          "precision": 0.8319169027384324,
+          "predicted_failure_prevalence": 0.0829157532101472,
+          "recall": 0.7707786526684165
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 38,
+          "f1": 0.8008849557522124,
+          "failure_prevalence": 0.08949264015032884,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0020357031005324155,
+          "precision": 0.8102059086839749,
+          "predicted_failure_prevalence": 0.08745693704979643,
+          "recall": 0.7917760279965005
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 31,
+          "f1": 0.788128606760099,
+          "failure_prevalence": 0.08949264015032884,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.01096147823363608,
+          "precision": 0.745128604832424,
+          "predicted_failure_prevalence": 0.10045411838396492,
+          "recall": 0.8363954505686789
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 13,
+      "strict_candidate_count": 3187
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.083948718264116,
+        "opening_threshold_scale": 1.7107260017078905,
+        "opening_width_mpa": 0.5070628848213325,
+        "post_open_retention": 0.32228250411519616,
+        "post_open_slope": 0.06830953605407158,
+        "pressure_amplitude_scale": 0.9880661024742579,
+        "shear_stress_path_scale": 0.9564965734360156
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 124,
+          "f1": 0.8346525945470537,
+          "failure_prevalence": 0.08949264015032884,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0009395552771688104,
+          "precision": 0.8390804597701149,
+          "predicted_failure_prevalence": 0.08855308487316003,
+          "recall": 0.8302712160979877
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 101,
+          "f1": 0.8387383385162149,
+          "failure_prevalence": 0.08949264015032884,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.00274036955840902,
+          "precision": 0.851985559566787,
+          "predicted_failure_prevalence": 0.08675227059191983,
+          "recall": 0.8258967629046369
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 87,
+          "f1": 0.8467917939764296,
+          "failure_prevalence": 0.08949264015032884,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.00039148136548700085,
+          "precision": 0.8449477351916377,
+          "predicted_failure_prevalence": 0.08988412151581585,
+          "recall": 0.8486439195100612
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 13,
+      "strict_candidate_count": 3187
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.011941844399354,
+        "opening_threshold_scale": 1.6590167064331696,
+        "opening_width_mpa": 0.5810822670636646,
+        "post_open_retention": 0.4848666801636697,
+        "post_open_slope": 0.04132444666417936,
+        "pressure_amplitude_scale": 1.0536982597494098,
+        "shear_stress_path_scale": 1.157452784914176
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 53,
+          "f1": 0.8222940226171244,
+          "failure_prevalence": 0.09665281806067257,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0007838833581563093,
+          "precision": 0.8189863234111022,
+          "predicted_failure_prevalence": 0.09743670141882887,
+          "recall": 0.8256285482562855
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 53,
+          "f1": 0.837654567211807,
+          "failure_prevalence": 0.09665281806067257,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.003213921768440861,
+          "precision": 0.8241758241758241,
+          "predicted_failure_prevalence": 0.09986673982911343,
+          "recall": 0.851581508515815
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 38,
+          "f1": 0.8299643281807372,
+          "failure_prevalence": 0.09665281806067257,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.004468135141490956,
+          "precision": 0.8116279069767441,
+          "predicted_failure_prevalence": 0.10112095320216352,
+          "recall": 0.8491484184914841
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 14,
+      "strict_candidate_count": 3192
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.011941844399354,
+        "opening_threshold_scale": 1.6590167064331696,
+        "opening_width_mpa": 0.5810822670636646,
+        "post_open_retention": 0.4848666801636697,
+        "post_open_slope": 0.04132444666417936,
+        "pressure_amplitude_scale": 1.0536982597494098,
+        "shear_stress_path_scale": 1.157452784914176
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 136,
+          "f1": 0.854632587859425,
+          "failure_prevalence": 0.09665281806067257,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0029787567609939752,
+          "precision": 0.8418568056648308,
+          "predicted_failure_prevalence": 0.09963157482166654,
+          "recall": 0.8678021086780211
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 118,
+          "f1": 0.8664259927797834,
+          "failure_prevalence": 0.09665281806067257,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.002116485067022028,
+          "precision": 0.8571428571428571,
+          "predicted_failure_prevalence": 0.0987693031276946,
+          "recall": 0.8759124087591241
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 101,
+          "f1": 0.8534482758620691,
+          "failure_prevalence": 0.09665281806067257,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.006741396880144246,
+          "precision": 0.8256254738438211,
+          "predicted_failure_prevalence": 0.10339421494081681,
+          "recall": 0.8832116788321168
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 14,
+      "strict_candidate_count": 3192
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.088990671284119,
+        "opening_threshold_scale": 1.6584759524912638,
+        "opening_width_mpa": 0.5770403764091693,
+        "post_open_retention": 0.3319789621918757,
+        "post_open_slope": 0.061562816058130077,
+        "pressure_amplitude_scale": 1.0132252057581517,
+        "shear_stress_path_scale": 1.0455371836695504
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 52,
+          "f1": 0.8060453400503778,
+          "failure_prevalence": 0.08938503721112417,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.007833920877399134,
+          "precision": 0.7735697018533441,
+          "predicted_failure_prevalence": 0.09721895808852331,
+          "recall": 0.8413672217353199
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 43,
+          "f1": 0.8036569438397909,
+          "failure_prevalence": 0.08938503721112417,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0011750881316098666,
+          "precision": 0.7984429065743944,
+          "predicted_failure_prevalence": 0.09056012534273404,
+          "recall": 0.8089395267309377
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 31,
+          "f1": 0.8024793388429753,
+          "failure_prevalence": 0.08938503721112417,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.010810810810810798,
+          "precision": 0.7591868647380766,
+          "predicted_failure_prevalence": 0.10019584802193497,
+          "recall": 0.8510078878177038
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 15,
+      "strict_candidate_count": 3191
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.088990671284119,
+        "opening_threshold_scale": 1.6584759524912638,
+        "opening_width_mpa": 0.5770403764091693,
+        "post_open_retention": 0.3319789621918757,
+        "post_open_slope": 0.061562816058130077,
+        "pressure_amplitude_scale": 1.0132252057581517,
+        "shear_stress_path_scale": 1.0455371836695504
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 132,
+          "f1": 0.8227535037098105,
+          "failure_prevalence": 0.08938503721112417,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.011280846063454752,
+          "precision": 0.7766536964980545,
+          "predicted_failure_prevalence": 0.10066588327457893,
+          "recall": 0.8746713409290097
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 115,
+          "f1": 0.8474137931034482,
+          "failure_prevalence": 0.08938503721112417,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.002976889933411664,
+          "precision": 0.833757421543681,
+          "predicted_failure_prevalence": 0.09236192714453584,
+          "recall": 0.8615249780893953
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 90,
+          "f1": 0.8394552208006604,
+          "failure_prevalence": 0.08938503721112417,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.011045828437132782,
+          "precision": 0.7932917316692668,
+          "predicted_failure_prevalence": 0.10043086564825696,
+          "recall": 0.8913234005258545
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 15,
+      "strict_candidate_count": 3191
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8730892861139428,
+        "opening_threshold_scale": 1.6909803007469986,
+        "opening_width_mpa": 0.7005497828427454,
+        "post_open_retention": 0.3876147843488595,
+        "post_open_slope": 0.0657709075513265,
+        "pressure_amplitude_scale": 1.0644957677112468,
+        "shear_stress_path_scale": 1.1740304386002314
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 48,
+          "f1": 0.8234410217881293,
+          "failure_prevalence": 0.1031839161386216,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.001877493546115938,
+          "precision": 0.8160833953834699,
+          "predicted_failure_prevalence": 0.10506140968473754,
+          "recall": 0.8309325246398787
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 46,
+          "f1": 0.8276661514683153,
+          "failure_prevalence": 0.1031839161386216,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.003911444887741519,
+          "precision": 0.8439716312056738,
+          "predicted_failure_prevalence": 0.09927247125088008,
+          "recall": 0.8119787717968158
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 34,
+          "f1": 0.8293413173652695,
+          "failure_prevalence": 0.1031839161386216,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0026597825236642503,
+          "precision": 0.8189209164818921,
+          "predicted_failure_prevalence": 0.10584369866228585,
+          "recall": 0.8400303260045489
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 16,
+      "strict_candidate_count": 3193
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.8730892861139428,
+        "opening_threshold_scale": 1.6909803007469986,
+        "opening_width_mpa": 0.7005497828427454,
+        "post_open_retention": 0.3876147843488595,
+        "post_open_slope": 0.0657709075513265,
+        "pressure_amplitude_scale": 1.0644957677112468,
+        "shear_stress_path_scale": 1.1740304386002314
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 111,
+          "f1": 0.872048743335872,
+          "failure_prevalence": 0.1031839161386216,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0009387467730579552,
+          "precision": 0.8760520275439939,
+          "predicted_failure_prevalence": 0.10224516936556365,
+          "recall": 0.868081880212282
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 99,
+          "f1": 0.8676470588235294,
+          "failure_prevalence": 0.1031839161386216,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.004224360478760847,
+          "precision": 0.8861660079051383,
+          "predicted_failure_prevalence": 0.09895955565986075,
+          "recall": 0.8498862774829417
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 88,
+          "f1": 0.8610478359908884,
+          "failure_prevalence": 0.1031839161386216,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.00031291559101931377,
+          "precision": 0.8623574144486692,
+          "predicted_failure_prevalence": 0.10287100054760229,
+          "recall": 0.8597422289613343
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 16,
+      "strict_candidate_count": 3193
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9976488624888717,
+        "opening_threshold_scale": 1.4190809784642338,
+        "opening_width_mpa": 0.5564400925771831,
+        "post_open_retention": 0.4102190934362558,
+        "post_open_slope": 0.03173529699930609,
+        "pressure_amplitude_scale": 0.9354387517866085,
+        "shear_stress_path_scale": 0.9474070578109824
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 44,
+          "f1": 0.8086675887505764,
+          "failure_prevalence": 0.08216605368182174,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.005399483527662563,
+          "precision": 0.7837354781054513,
+          "predicted_failure_prevalence": 0.0875655372094843,
+          "recall": 0.8352380952380952
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 38,
+          "f1": 0.8317983519146874,
+          "failure_prevalence": 0.08216605368182174,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.002895375224978486,
+          "precision": 0.8469891411648569,
+          "predicted_failure_prevalence": 0.07927067845684325,
+          "recall": 0.8171428571428572
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 24,
+          "f1": 0.7790697674418605,
+          "failure_prevalence": 0.08216605368182174,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.002817121840519604,
+          "precision": 0.7928994082840237,
+          "predicted_failure_prevalence": 0.07934893184130214,
+          "recall": 0.7657142857142857
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 17,
+      "strict_candidate_count": 3188
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 0.9976488624888717,
+        "opening_threshold_scale": 1.4190809784642338,
+        "opening_width_mpa": 0.5564400925771831,
+        "post_open_retention": 0.4102190934362558,
+        "post_open_slope": 0.03173529699930609,
+        "pressure_amplitude_scale": 0.9354387517866085,
+        "shear_stress_path_scale": 0.9474070578109824
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 110,
+          "f1": 0.8376715570279224,
+          "failure_prevalence": 0.08216605368182174,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0010172939979654072,
+          "precision": 0.8325493885230479,
+          "predicted_failure_prevalence": 0.08318334767978715,
+          "recall": 0.8428571428571429
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 100,
+          "f1": 0.8600883652430044,
+          "failure_prevalence": 0.08216605368182174,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0049299632209093,
+          "precision": 0.8875379939209727,
+          "predicted_failure_prevalence": 0.07723609046091244,
+          "recall": 0.8342857142857143
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 85,
+          "f1": 0.8424528301886793,
+          "failure_prevalence": 0.08216605368182174,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0015650676891775517,
+          "precision": 0.8345794392523365,
+          "predicted_failure_prevalence": 0.08373112137099929,
+          "recall": 0.8504761904761905
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 17,
+      "strict_candidate_count": 3188
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0034037267942362,
+        "opening_threshold_scale": 1.74506374593772,
+        "opening_width_mpa": 0.7475578740299015,
+        "post_open_retention": 0.4585422695511051,
+        "post_open_slope": 0.050725977022622756,
+        "pressure_amplitude_scale": 0.9998117188083109,
+        "shear_stress_path_scale": 0.8798018352737587
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 45,
+          "f1": 0.8113607460788469,
+          "failure_prevalence": 0.09099451840250587,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0027407987470634276,
+          "precision": 0.7994987468671679,
+          "predicted_failure_prevalence": 0.0937353171495693,
+          "recall": 0.8235800344234079
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 38,
+          "f1": 0.8198970840480275,
+          "failure_prevalence": 0.09099451840250587,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0006264682850430636,
+          "precision": 0.8170940170940171,
+          "predicted_failure_prevalence": 0.09162098668754894,
+          "recall": 0.8227194492254734
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 34,
+          "f1": 0.7911999999999999,
+          "failure_prevalence": 0.09099451840250587,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.013782302270947538,
+          "precision": 0.7391629297458894,
+          "predicted_failure_prevalence": 0.10477682067345341,
+          "recall": 0.851118760757315
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 18,
+      "strict_candidate_count": 3188
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0034037267942362,
+        "opening_threshold_scale": 1.74506374593772,
+        "opening_width_mpa": 0.7475578740299015,
+        "post_open_retention": 0.4585422695511051,
+        "post_open_slope": 0.050725977022622756,
+        "pressure_amplitude_scale": 0.9998117188083109,
+        "shear_stress_path_scale": 0.8798018352737587
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 111,
+          "f1": 0.8421955403087479,
+          "failure_prevalence": 0.09099451840250587,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.0006264682850430636,
+          "precision": 0.8393162393162393,
+          "predicted_failure_prevalence": 0.09162098668754894,
+          "recall": 0.8450946643717728
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 96,
+          "f1": 0.8404395604395605,
+          "failure_prevalence": 0.09099451840250587,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.003837118245888796,
+          "precision": 0.8589398023360287,
+          "predicted_failure_prevalence": 0.08715740015661708,
+          "recall": 0.8227194492254734
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 86,
+          "f1": 0.8423289417764557,
+          "failure_prevalence": 0.09099451840250587,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.002270947533281123,
+          "precision": 0.8320738874895046,
+          "predicted_failure_prevalence": 0.093265465935787,
+          "recall": 0.8528399311531841
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 18,
+      "strict_candidate_count": 3188
+    },
+    {
+      "benchmark": "M1",
+      "budget": 150,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0759412075659345,
+        "opening_threshold_scale": 1.6696470157855958,
+        "opening_width_mpa": 0.6841644384935128,
+        "post_open_retention": 0.468319141157839,
+        "post_open_slope": 0.06547862432183996,
+        "pressure_amplitude_scale": 1.0867869411740465,
+        "shear_stress_path_scale": 1.0541346144246708
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 42,
+          "f1": 0.8100445524503848,
+          "failure_prevalence": 0.09579293087269315,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.001485767907413199,
+          "precision": 0.8038585209003215,
+          "predicted_failure_prevalence": 0.09727869878010635,
+          "recall": 0.8163265306122449
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 42,
+          "f1": 0.7755621552821382,
+          "failure_prevalence": 0.09579293087269315,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.007272442915233032,
+          "precision": 0.8074204946996466,
+          "predicted_failure_prevalence": 0.08852048795746012,
+          "recall": 0.7461224489795918
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 34,
+          "f1": 0.7950949367088609,
+          "failure_prevalence": 0.09579293087269315,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0060994682514857596,
+          "precision": 0.7712970069071374,
+          "predicted_failure_prevalence": 0.10189239912417891,
+          "recall": 0.8204081632653061
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 19,
+      "strict_candidate_count": 3188
+    },
+    {
+      "benchmark": "M1",
+      "budget": 300,
+      "censor_count": 64,
+      "instance_parameters": {
+        "normal_stress_path_scale": 1.0759412075659345,
+        "opening_threshold_scale": 1.6696470157855958,
+        "opening_width_mpa": 0.6841644384935128,
+        "post_open_retention": 0.468319141157839,
+        "post_open_slope": 0.06547862432183996,
+        "pressure_amplitude_scale": 1.0867869411740465,
+        "shear_stress_path_scale": 1.0541346144246708
+      },
+      "methods": {
+        "raw_costed": {
+          "cumulative_costed_failures": 118,
+          "f1": 0.8423169750603379,
+          "failure_prevalence": 0.09579293087269315,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.002815139192993435,
+          "precision": 0.830293417922284,
+          "predicted_failure_prevalence": 0.09860807006568659,
+          "recall": 0.8546938775510204
+        },
+        "strict_costed": {
+          "cumulative_costed_failures": 112,
+          "f1": 0.8493495593789341,
+          "failure_prevalence": 0.09579293087269315,
+          "free_censor_count": 0,
+          "pf_absolute_error": 0.005239286831404441,
+          "precision": 0.8739205526770294,
+          "predicted_failure_prevalence": 0.09055364404128871,
+          "recall": 0.8261224489795919
+        },
+        "strict_plus_censored_free": {
+          "cumulative_costed_failures": 108,
+          "f1": 0.84017893452623,
+          "failure_prevalence": 0.09579293087269315,
+          "free_censor_count": 64,
+          "pf_absolute_error": 0.0007037847982483553,
+          "precision": 0.8371150729335495,
+          "predicted_failure_prevalence": 0.09649671567094151,
+          "recall": 0.843265306122449
+        }
+      },
+      "raw_candidate_count": 3456,
+      "repeat": 19,
+      "strict_candidate_count": 3188
+    }
+  ],
+  "registry": {
+    "analysis": {
+      "bootstrap_resamples": 50000,
+      "bootstrap_seed": 20263101,
+      "primary_contrast": "strict_plus_censored_free_minus_strict_costed_recall",
+      "sign_flip_permutations": 200000,
+      "test_seed": 20263102
+    },
+    "arms": [
+      "strict_costed",
+      "raw_costed",
+      "strict_plus_censored_free"
+    ],
+    "batch_size": 20,
+    "benchmarks": [
+      {
+        "hyperprior": "m1_hyperprior.yaml",
+        "instance_seed_base": 2140000,
+        "name": "M1"
+      },
+      {
+        "hyperprior": "m2_hyperprior.yaml",
+        "instance_seed_base": 2150000,
+        "name": "M2"
+      }
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "implementation_files": [
+      "experiments/censored_auxiliary_campaign_v2_tuning50.yaml",
+      "experiments/run_censored_auxiliary_campaign.py",
+      "experiments/merge_censored_auxiliary_campaign.py",
+      "experiments/run_factorial_ablation.py",
+      "experiments/run_pilot.py",
+      "experiments/registry_lock.py",
+      "experiments/m1_hyperprior.yaml",
+      "experiments/m2_hyperprior.yaml",
+      "src/paper1/acquisition.py",
+      "src/paper1/benchmark_instances.py",
+      "src/paper1/censored_gp.py",
+      "src/paper1/config_io.py",
+      "src/paper1/gmb.py",
+      "src/paper1/metrics.py",
+      "src/paper1/mixed_gp.py",
+      "src/paper1/qmc.py",
+      "src/paper1/reduced_model.py",
+      "src/paper1/scenario_generator.py"
+    ],
+    "initial_design_size": 90,
+    "instances_per_benchmark": 20,
+    "interpretation": {
+      "comparison_to_v1": "descriptive only; different instances, no pooling",
+      "motivating_results": [
+        "outputs/decorative_tuning_campaign_v1_results.json",
+        "outputs/minimal_method_campaign_v2_tuning50_results.json"
+      ],
+      "tuning_replication_of": "experiments/censored_auxiliary_campaign_v1.yaml"
+    },
+    "likelihood_evaluation_budget": 50,
+    "maximum_balanced_censors": 64,
+    "pool_skip_base": 390000000,
+    "pool_stride": 500000,
+    "raw_candidate_per_configuration": 64,
+    "raw_oracle_per_configuration": 256,
+    "schema_version": "1.0.0",
+    "scope": "N2 initially-unstable censored auxiliary information -- replication with a 50-evaluation allowance on new instances",
+    "status": "frozen_tuning50_replication_before_execution",
+    "strict_initial_margin_epsilon_mpa": 1e-12
+  },
+  "status": "complete_frozen_shard"
+}

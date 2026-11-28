@@ -1,0 +1,16 @@
+{
+  "case_id": "P08-0303",
+  "configuration_id": "conductive__proximal__single_planar__normal",
+  "injection_intensity_mpa": 16.958335520217346,
+  "mesh_scale": 2.0,
+  "horizon_years": 2.0,
+  "runtime_seconds": 23.465129852294922,
+  "returncode": 1,
+  "solver": {
+    "completed": false
+  },
+  "ogs_series": [],
+  "ogs_final": null,
+  "ogs_reactivated_element": null,
+  "ogs_reactivated": null
+}

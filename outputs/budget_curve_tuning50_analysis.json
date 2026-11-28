@@ -1,0 +1,275 @@
+{
+  "result": {
+    "budgets": [
+      110.0,
+      130.0,
+      150.0,
+      170.0,
+      190.0,
+      210.0,
+      230.0,
+      250.0,
+      270.0,
+      290.0,
+      300.0
+    ],
+    "n_instances": 40,
+    "pooled_mean_recall": {
+      "balanced_qmc": [
+        0.6670592721340312,
+        0.6779906509068032,
+        0.7000741906331269,
+        0.7201515046725551,
+        0.7269221197254008,
+        0.7384164861979604,
+        0.7489858518255619,
+        0.7585039828515069,
+        0.768539814591877,
+        0.7740093810155757,
+        0.7759049925573664
+      ],
+      "factor_sur": [
+        0.7316733495309902,
+        0.7629594980569523,
+        0.7702632830193591,
+        0.7771773402487404,
+        0.7778243278246675,
+        0.7813862677000938,
+        0.7880410140252445,
+        0.7931092804504432,
+        0.7908479658707911,
+        0.7952907912963869,
+        0.7965743702479517
+      ],
+      "lvgp_active_u": [
+        0.7146471466419748,
+        0.7656814061064654,
+        0.7846778971338321,
+        0.7970131406856275,
+        0.8115406810142882,
+        0.81559436857525,
+        0.8230143305732313,
+        0.8297667141023151,
+        0.8350801081208878,
+        0.8390382075305478,
+        0.8400951227426317
+      ],
+      "minimal_active_u": [
+        0.7354057577467086,
+        0.7700668562775468,
+        0.7819502748650696,
+        0.7918313653089207,
+        0.803447926797015,
+        0.8103063416940361,
+        0.8143450315892201,
+        0.8216668681863866,
+        0.8283058226103307,
+        0.8328071309045045,
+        0.8334162650582456
+      ],
+      "random_continuation": [
+        0.6827497286705138,
+        0.7171868044478749,
+        0.7406417442427694,
+        0.757302786156328,
+        0.7685637197437165,
+        0.7680502296048364,
+        0.7746075340465576,
+        0.7808966065711112,
+        0.7828347521262582,
+        0.7881783461696397,
+        0.7911184567955751
+      ]
+    },
+    "targets": {
+      "0.7": {
+        "balanced_qmc": {
+          "fraction_reached_by_300": 0.9,
+          "mean_budget": 161.7280557144995,
+          "median_budget": 128.16827258762743
+        },
+        "factor_sur": {
+          "fraction_reached_by_300": 1.0,
+          "mean_budget": 115.19448372963066,
+          "median_budget": 110.0
+        },
+        "lvgp_active_u": {
+          "fraction_reached_by_300": 1.0,
+          "mean_budget": 117.6114899826055,
+          "median_budget": 110.0
+        },
+        "minimal_active_u": {
+          "fraction_reached_by_300": 1.0,
+          "mean_budget": 114.65131253413665,
+          "median_budget": 110.0
+        },
+        "random_continuation": {
+          "fraction_reached_by_300": 1.0,
+          "mean_budget": 131.28941173796602,
+          "median_budget": 110.0
+        },
+        "saving_vs_balanced_qmc": {
+          "interval": [
+            29.026107915378013,
+            66.57021346842654
+          ],
+          "mean": 47.07674318036289,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_factor_sur": {
+          "interval": [
+            -2.476089472654355,
+            4.464664314536846
+          ],
+          "mean": 0.5431711954940261,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_lvgp_active_u": {
+          "interval": [
+            -1.1789815486485349,
+            7.417833294233574
+          ],
+          "mean": 2.960177448468848,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_random_continuation": {
+          "interval": [
+            9.508099046711529,
+            24.381858668300275
+          ],
+          "mean": 16.638099203829377,
+          "note": "lower bound when the comparator is censored at 300"
+        }
+      },
+      "0.75": {
+        "balanced_qmc": {
+          "fraction_reached_by_300": 0.775,
+          "mean_budget": 207.91393431777064,
+          "median_budget": 215.20833333333334
+        },
+        "factor_sur": {
+          "fraction_reached_by_300": 0.875,
+          "mean_budget": 152.66826000684247,
+          "median_budget": 117.14285714285714
+        },
+        "lvgp_active_u": {
+          "fraction_reached_by_300": 1.0,
+          "mean_budget": 130.53176651247432,
+          "median_budget": 121.20652173913042
+        },
+        "minimal_active_u": {
+          "fraction_reached_by_300": 1.0,
+          "mean_budget": 130.99236824668282,
+          "median_budget": 114.06338028169014
+        },
+        "random_continuation": {
+          "fraction_reached_by_300": 0.95,
+          "mean_budget": 162.24940061347237,
+          "median_budget": 137.98921417565487
+        },
+        "saving_vs_balanced_qmc": {
+          "interval": [
+            55.54261283602146,
+            98.06871316556314
+          ],
+          "mean": 76.92156607108784,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_factor_sur": {
+          "interval": [
+            8.320101576155976,
+            35.947669401959615
+          ],
+          "mean": 21.67589176015968,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_lvgp_active_u": {
+          "interval": [
+            -9.220297939547336,
+            7.247425094045549
+          ],
+          "mean": -0.46060173420848366,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_random_continuation": {
+          "interval": [
+            14.717975878913498,
+            49.402008815618444
+          ],
+          "mean": 31.25703236678957,
+          "note": "lower bound when the comparator is censored at 300"
+        }
+      },
+      "0.8": {
+        "balanced_qmc": {
+          "fraction_reached_by_300": 0.45,
+          "mean_budget": 251.40341632942818,
+          "median_budget": 300.0
+        },
+        "factor_sur": {
+          "fraction_reached_by_300": 0.7,
+          "mean_budget": 208.05882716391517,
+          "median_budget": 194.10714285714292
+        },
+        "lvgp_active_u": {
+          "fraction_reached_by_300": 0.975,
+          "mean_budget": 174.33823446415235,
+          "median_budget": 166.1333333333334
+        },
+        "minimal_active_u": {
+          "fraction_reached_by_300": 0.95,
+          "mean_budget": 184.22140957703812,
+          "median_budget": 177.79716024340775
+        },
+        "random_continuation": {
+          "fraction_reached_by_300": 0.6,
+          "mean_budget": 229.96793789400007,
+          "median_budget": 272.07346938775527
+        },
+        "saving_vs_balanced_qmc": {
+          "interval": [
+            43.96232706300915,
+            90.8368371098283
+          ],
+          "mean": 67.18200675239005,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_factor_sur": {
+          "interval": [
+            0.18122522233387056,
+            46.98542310072247
+          ],
+          "mean": 23.83741758687703,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_lvgp_active_u": {
+          "interval": [
+            -24.290547275724524,
+            4.058183555784051
+          ],
+          "mean": -9.883175112885763,
+          "note": "lower bound when the comparator is censored at 300"
+        },
+        "saving_vs_random_continuation": {
+          "interval": [
+            21.58320568787887,
+            70.6720018694326
+          ],
+          "mean": 45.74652831696192,
+          "note": "lower bound when the comparator is censored at 300"
+        }
+      }
+    }
+  },
+  "sources_sha256": {
+    "budget_curve_M1_00.json": "d0450af3dba8838461e5d0b7a115ff211f880159c42c82fa394b69ef36cd7703",
+    "budget_curve_M1_05.json": "ffa7a665c4d0ba05a6eda032931a5ab93b000180a8d3e206c38d945c493c3b1a",
+    "budget_curve_M1_10.json": "c17755028173a54637f834388470961bdbab7634fd853d68efc7bd8b427c94ef",
+    "budget_curve_M1_15.json": "e2c2f459a8ddc12bca5617d1a7cbaf2990b00ee0ac83941274c511d52c613588",
+    "budget_curve_M2_00.json": "d83cafcf0f0db6c90e90a3532cdb6da623b5955ab48b94130a131078f439a2c7",
+    "budget_curve_M2_05.json": "e1c9b652381c894fa241d11e111cea122bed40ec014f3dd4f6053447c1c13d3c",
+    "budget_curve_M2_10.json": "fabbb3e421168e28986bb56b49d7aea85e3257b2295d2e367961f4ed8f379626",
+    "budget_curve_M2_15.json": "24810c025318ec8a8607b031341382a400886b21f4a52ed92efc503242215fb9"
+  },
+  "status": "descriptive_budget_to_target_analysis"
+}

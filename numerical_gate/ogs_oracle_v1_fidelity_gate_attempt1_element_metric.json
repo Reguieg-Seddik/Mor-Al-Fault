@@ -1,0 +1,133 @@
+{
+  "result": {
+    "accepted": false,
+    "identical_reactivation_state": true,
+    "max_abs_margin_difference_mpa": 0.9317166795321654,
+    "max_abs_pressure_difference_mpa": 0.27204527640544995,
+    "mean_margin_difference_mpa": 0.2765676662341901,
+    "median_runtime_ratio": 59.079812933979326,
+    "runs": [
+      {
+        "case_id": "S1-007",
+        "level": "nominal",
+        "production_margin_mpa": 3.7591738950232276,
+        "production_pressure_mpa": 10.866942335960138,
+        "production_runtime_s": 1875.7802245616913,
+        "screening_margin_mpa": 4.196434243030322,
+        "screening_pressure_mpa": 10.596704119434841,
+        "screening_runtime_s": 17.35883378982544
+      },
+      {
+        "case_id": "S1-007",
+        "level": "upper",
+        "production_margin_mpa": 3.7445517964711414,
+        "production_pressure_mpa": 10.939608657323513,
+        "production_runtime_s": 1690.4977729320526,
+        "screening_margin_mpa": 4.18468589529425,
+        "screening_pressure_mpa": 10.667563380918063,
+        "screening_runtime_s": 16.60757040977478
+      },
+      {
+        "case_id": "S1-008",
+        "level": "nominal",
+        "production_margin_mpa": 3.224665639278816,
+        "production_pressure_mpa": 9.065066431487024,
+        "production_runtime_s": 1046.7265791893005,
+        "screening_margin_mpa": 3.365009087795939,
+        "screening_pressure_mpa": 8.975064212189398,
+        "screening_runtime_s": 16.572184085845947
+      },
+      {
+        "case_id": "S1-008",
+        "level": "upper",
+        "production_margin_mpa": 0.3070728678206969,
+        "production_pressure_mpa": 13.119102196206008,
+        "production_runtime_s": 881.5986440181732,
+        "screening_margin_mpa": 0.5099566705703699,
+        "screening_pressure_mpa": 12.98884959831399,
+        "screening_runtime_s": 17.045222520828247
+      },
+      {
+        "case_id": "S1-025",
+        "level": "nominal",
+        "production_margin_mpa": 6.9281537160256335,
+        "production_pressure_mpa": 8.452435266544875,
+        "production_runtime_s": 1999.5301859378815,
+        "screening_margin_mpa": 7.395071756087733,
+        "screening_pressure_mpa": 8.405456461402833,
+        "screening_runtime_s": 27.033759355545044
+      },
+      {
+        "case_id": "S1-025",
+        "level": "upper",
+        "production_margin_mpa": 5.38592090110879,
+        "production_pressure_mpa": 17.045741357099264,
+        "production_runtime_s": 1896.9717576503754,
+        "screening_margin_mpa": 6.317637580640955,
+        "screening_pressure_mpa": 16.951000824892358,
+        "screening_runtime_s": 27.79387903213501
+      },
+      {
+        "case_id": "S1-026",
+        "level": "nominal",
+        "production_margin_mpa": 7.347453286948303,
+        "production_pressure_mpa": 3.037715189360224,
+        "production_runtime_s": 954.4917335510254,
+        "screening_margin_mpa": 7.3689030412671865,
+        "screening_pressure_mpa": 3.005701155825086,
+        "screening_runtime_s": 17.769286155700684
+      },
+      {
+        "case_id": "S1-026",
+        "level": "upper",
+        "production_margin_mpa": -2.119678372021103,
+        "production_pressure_mpa": 15.699388539627943,
+        "production_runtime_s": 1170.2120513916016,
+        "screening_margin_mpa": -2.0088912340256107,
+        "screening_pressure_mpa": 15.533935003649708,
+        "screening_runtime_s": 20.083467721939087
+      },
+      {
+        "case_id": "S1-043",
+        "level": "nominal",
+        "production_margin_mpa": 5.718721582746329,
+        "production_pressure_mpa": 0.36888365999767186,
+        "production_runtime_s": 601.2972962856293,
+        "screening_margin_mpa": 5.735335800420675,
+        "screening_pressure_mpa": 0.363793164977815,
+        "screening_runtime_s": 19.60093927383423
+      },
+      {
+        "case_id": "S1-043",
+        "level": "upper",
+        "production_margin_mpa": 3.7770851235560103,
+        "production_pressure_mpa": 8.83035310040475,
+        "production_runtime_s": 783.9975552558899,
+        "screening_margin_mpa": 4.182428442078339,
+        "screening_pressure_mpa": 8.708527880011763,
+        "screening_runtime_s": 23.814533472061157
+      },
+      {
+        "case_id": "S1-044",
+        "level": "nominal",
+        "production_margin_mpa": 0.5917311328673736,
+        "production_pressure_mpa": 9.853976975803857,
+        "production_runtime_s": 962.6651949882507,
+        "screening_margin_mpa": 0.6529129561074599,
+        "screening_pressure_mpa": 9.857797149052054,
+        "screening_runtime_s": 16.073299407958984
+      },
+      {
+        "case_id": "S1-044",
+        "level": "upper",
+        "production_margin_mpa": -1.6616853735751844,
+        "production_pressure_mpa": 13.360905966644705,
+        "production_runtime_s": 920.8382084369659,
+        "screening_margin_mpa": -1.5775060482073036,
+        "screening_pressure_mpa": 13.366186238389634,
+        "screening_runtime_s": 16.515685558319092
+      }
+    ]
+  },
+  "status": "ogs_oracle_v1_fidelity"
+}

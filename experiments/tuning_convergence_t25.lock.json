@@ -1,0 +1,25 @@
+{
+  "registry": "experiments/tuning_convergence_t25.yaml",
+  "schema_version": "1.0.0",
+  "sha256": {
+    "experiments/analyze_factorial_ablation.py": "98305e8c59722094043ba5c7e2f55d5aa19713727755a71d2728b859ddfe34a1",
+    "experiments/m1_hyperprior.yaml": "e244d693dce7c58361739b71cd98874ed13f251cac557bcfcb788d5ef4fc2383",
+    "experiments/m2_hyperprior.yaml": "44651a4a56b3d03a30e006e77dac16d93324470ee2b36c8d9d593112e11b7e46",
+    "experiments/merge_minimal_method_campaign.py": "2eefc50f9c90c07ac735b5f6e08b62b17d2447bb1e7a063ea4bb2feb0c22c1d2",
+    "experiments/run_confirmatory_study.py": "ac231c19f391bc2056e676278c157d6454eb1488b09f606cb6d7092c4710bc82",
+    "experiments/run_factorial_ablation.py": "65f6944667343778d6a98530fb9f5bc1c6210bbc0931b8826a5e5628c0b34a7b",
+    "experiments/run_minimal_method_campaign.py": "e724fcb9d5b9dcf651cb314d533cd2562ba271c4fb083c377301be11fd06067e",
+    "experiments/run_pilot.py": "c32f8032cf9445963ced324b2d782b49903cfbea9b76326784d234d5a4781f0d",
+    "experiments/tuning_convergence_t25.yaml": "f3ddeea3e233b27c02c49526a388e1b3d7ad9a099ce5ae184b041a9b4a86ffff",
+    "src/paper1/acquisition.py": "4af04ff07adb12fbc30eea2f5de491a80de1a4dd1e91fe031fd0ad1aaae13fa1",
+    "src/paper1/benchmark_instances.py": "6ee0e058f041c1b7f97610975bd1e0852c71875861606966bc0cfba35e132671",
+    "src/paper1/config_io.py": "4aafd617166927ab551093efd6a339de795852a21ad1460467cbb8be60d804a8",
+    "src/paper1/gmb.py": "135c8d28c96d12ea4bcf34ba56a93588da055c927dcd1457808aa0b7d669ea96",
+    "src/paper1/latent_gp.py": "4a78d1ee974c0a2e1947c18aab666ebbe077f87176bda7529ed4509fa539f424",
+    "src/paper1/metrics.py": "242a38a70de674d4a017206231f2c03bd3b806256689a95b7e7c581f24c60ce0",
+    "src/paper1/mixed_gp.py": "3c025631cb093eb08971b6a2decfab2bb4cb42b5dc106315f0599e686ca70705",
+    "src/paper1/qmc.py": "7b08f637cb52530558059d77334f3126b093d3ed1e9a3928160db6594b2ea2b0",
+    "src/paper1/reduced_model.py": "847641e86a7e14c477d130dea9cd70641a3b039570100c439511c6d838f8db0d",
+    "src/paper1/scenario_generator.py": "057b34bb3dceb78ca687cff227b994125945ddf7f1460751bbb2fdc944a237e6"
+  }
+}

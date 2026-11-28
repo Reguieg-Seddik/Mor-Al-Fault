@@ -1,0 +1,67 @@
+{
+  "case_id": "S1-025",
+  "configuration_id": "intermediate__proximal__single_planar__normal",
+  "injection_intensity_mpa": 8.925621421437878,
+  "mesh_scale": 2.0,
+  "horizon_years": 2.0,
+  "runtime_seconds": 27.033759355545044,
+  "returncode": 0,
+  "solver": {
+    "ogs_version": "6.5.9",
+    "completed": true,
+    "accepted_steps": 22,
+    "rejected_steps": 0,
+    "nonlinear_iterations": 4
+  },
+  "ogs_series": [
+    {
+      "time_s": 86400.0,
+      "time_years": 0.0027378507871321013,
+      "maximum_fault_pressure_increase_mpa": 0.0019667088590189816,
+      "minimum_coulomb_margin_mpa": 8.443702572054324
+    },
+    {
+      "time_s": 604800.0,
+      "time_years": 0.019164955509924708,
+      "maximum_fault_pressure_increase_mpa": 0.0687774004251808,
+      "minimum_coulomb_margin_mpa": 8.430652910742264
+    },
+    {
+      "time_s": 2592000.0,
+      "time_years": 0.08213552361396304,
+      "maximum_fault_pressure_increase_mpa": 0.4709612861262709,
+      "minimum_coulomb_margin_mpa": 8.358651740660651
+    },
+    {
+      "time_s": 7776000.0,
+      "time_years": 0.2464065708418891,
+      "maximum_fault_pressure_increase_mpa": 1.693307517811656,
+      "minimum_coulomb_margin_mpa": 8.17062358661397
+    },
+    {
+      "time_s": 15552000.0,
+      "time_years": 0.4928131416837782,
+      "maximum_fault_pressure_increase_mpa": 3.64160625706093,
+      "minimum_coulomb_margin_mpa": 7.900513023185723
+    },
+    {
+      "time_s": 31557600.0,
+      "time_years": 1.0,
+      "maximum_fault_pressure_increase_mpa": 7.801888290941175,
+      "minimum_coulomb_margin_mpa": 7.364410078506836
+    },
+    {
+      "time_s": 63115200.0,
+      "time_years": 2.0,
+      "maximum_fault_pressure_increase_mpa": 8.405456461402833,
+      "minimum_coulomb_margin_mpa": 7.395071756087733
+    }
+  ],
+  "ogs_final": {
+    "time_s": 63115200.0,
+    "time_years": 2.0,
+    "maximum_fault_pressure_increase_mpa": 8.405456461402833,
+    "minimum_coulomb_margin_mpa": 7.395071756087733
+  },
+  "ogs_reactivated": false
+}

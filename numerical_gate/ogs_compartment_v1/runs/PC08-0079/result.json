@@ -1,0 +1,21 @@
+{
+  "case_id": "PC08-0079",
+  "configuration_id": "intermediate__closed_compartment__single_planar__normal",
+  "injection_intensity_mpa": 17.42056389241971,
+  "mesh_scale": 2.0,
+  "compartment": true,
+  "compartment_bounds_m": [
+    -997.6766612809843,
+    498.83833064049213
+  ],
+  "horizon_years": 2.0,
+  "runtime_seconds": 35.99091696739197,
+  "returncode": 1,
+  "solver": {
+    "completed": false
+  },
+  "ogs_series": [],
+  "ogs_final": null,
+  "ogs_reactivated_element": null,
+  "ogs_reactivated": null
+}

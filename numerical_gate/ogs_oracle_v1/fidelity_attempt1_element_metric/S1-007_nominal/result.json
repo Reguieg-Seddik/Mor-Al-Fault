@@ -1,0 +1,67 @@
+{
+  "case_id": "S1-007",
+  "configuration_id": "sealing__proximal__single_planar__normal",
+  "injection_intensity_mpa": 17.880435047747106,
+  "mesh_scale": 2.0,
+  "horizon_years": 2.0,
+  "runtime_seconds": 17.35883378982544,
+  "returncode": 0,
+  "solver": {
+    "ogs_version": "6.5.9",
+    "completed": true,
+    "accepted_steps": 22,
+    "rejected_steps": 0,
+    "nonlinear_iterations": 4
+  },
+  "ogs_series": [
+    {
+      "time_s": 86400.0,
+      "time_years": 0.0027378507871321013,
+      "maximum_fault_pressure_increase_mpa": 1.161091596633196e-05,
+      "minimum_coulomb_margin_mpa": 5.945336117674179
+    },
+    {
+      "time_s": 604800.0,
+      "time_years": 0.019164955509924708,
+      "maximum_fault_pressure_increase_mpa": 0.0003672617770917714,
+      "minimum_coulomb_margin_mpa": 5.944447892986936
+    },
+    {
+      "time_s": 2592000.0,
+      "time_years": 0.08213552361396304,
+      "maximum_fault_pressure_increase_mpa": 0.029467771176449956,
+      "minimum_coulomb_margin_mpa": 5.934854618053909
+    },
+    {
+      "time_s": 7776000.0,
+      "time_years": 0.2464065708418891,
+      "maximum_fault_pressure_increase_mpa": 0.4986446492347233,
+      "minimum_coulomb_margin_mpa": 5.886512885440469
+    },
+    {
+      "time_s": 15552000.0,
+      "time_years": 0.4928131416837782,
+      "maximum_fault_pressure_increase_mpa": 1.9388653199056574,
+      "minimum_coulomb_margin_mpa": 5.664629378120823
+    },
+    {
+      "time_s": 31557600.0,
+      "time_years": 1.0,
+      "maximum_fault_pressure_increase_mpa": 6.318711401785411,
+      "minimum_coulomb_margin_mpa": 4.923044640495493
+    },
+    {
+      "time_s": 63115200.0,
+      "time_years": 2.0,
+      "maximum_fault_pressure_increase_mpa": 10.596704119434841,
+      "minimum_coulomb_margin_mpa": 4.196434243030322
+    }
+  ],
+  "ogs_final": {
+    "time_s": 63115200.0,
+    "time_years": 2.0,
+    "maximum_fault_pressure_increase_mpa": 10.596704119434841,
+    "minimum_coulomb_margin_mpa": 4.196434243030322
+  },
+  "ogs_reactivated": false
+}

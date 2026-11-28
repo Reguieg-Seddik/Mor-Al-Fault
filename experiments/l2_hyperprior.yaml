@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1.0",
+  "benchmark": "L2",
+  "distribution": "independent_uniform",
+  "ranges": {
+    "specific_storage_pa_inverse": [0.75e-10, 3.0e-10],
+    "completion_radius_m": [50.0, 150.0],
+    "biot_coefficient": [0.6, 1.0],
+    "poisson_ratio": [0.2, 0.3]
+  },
+  "interpretation": "Poroelastic benchmark: L1 pore pressure plus the plane-strain fluid line-source stress solution (Rudnicki 1986; Wang 2000), one year of injection followed by shut-in and a two-year horizon (Segall and Lu 2015; Chang and Segall 2016). Linear in injection, hence monotone in the control; non-monotone in space and time."
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_before_execution",
+  "created": "2026-11-21",
+  "scope": "Closed-compartment OpenGeoSys campaign requested in review (corrV1 E1): a coupled setting in which the frozen recalibrated model M0-R is expected to be imperfect, to test whether boundary-targeted acquisition adds value over the corrected physics when the physics is wrong for part of the alternatives; plus a 200 m patch-size sensitivity of the failure metric on the open-reservoir test set (corrV1 D10).",
+  "compartment_representation": "reservoir layer truncated at x = -2d (behind the injector) and x = +d (beyond the fault), low-permeability surrounding rock outside, far-field Dirichlet pressure removed; same no-flow geometry as the closed-compartment image well of benchmark L1; fault permeability by architecture unchanged (ogs_case_runner_v2.py)",
+  "production_fidelity": {
+    "mesh_scale": 0.75,
+    "ramp_seconds": 31557600.0,
+    "output_times_s": [
+      86400.0,
+      604800.0,
+      2592000.0,
+      7776000.0,
+      15552000.0,
+      31557600.0,
+      63115200.0
+    ],
+    "stage_repeats": [
+      16,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  "screening_fidelity": {
+    "mesh_scale": 2.0,
+    "output_times_s": [
+      86400.0,
+      604800.0,
+      2592000.0,
+      7776000.0,
+      15552000.0,
+      31557600.0,
+      63115200.0
+    ],
+    "stage_repeats": [
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "ramp_seconds": 31557600.0,
+    "note": "coarser mesh (minimum element 40 m instead of 15 m) and 22 instead of 88 time steps; same physics, materials, ramp and two-year horizon as the sentinel campaign"
+  },
+  "upper_injection_mpa": 18.0,
+  "stage_1_sentinels": {
+    "cases": "one S1 consequence-blind closed-compartment single-planar case per architecture x regime cell (build_ogs_compartment_manifests.py), at the manifest injection (nominal) and at 18 MPa (upper)",
+    "runs": "12 at production fidelity and the same 12 at screening fidelity",
+    "diagnosis": "M0 and frozen M0-R margins compared with OGS (descriptive); M0-R is NOT recalibrated on these runs",
+    "fidelity_gate": "screening fidelity accepted for the compartment campaign if the 100 m patch margin differs from production by at most 0.5 MPa in all 12 runs and the reactivation state is identical; otherwise stop before any test or pool run"
+  },
+  "sub_gmb": {
+    "fault_hydraulic_architecture": [
+      "sealing",
+      "intermediate",
+      "conductive"
+    ],
+    "well_fault_relation": [
+      "distal",
+      "proximal",
+      "closed_compartment"
+    ],
+    "structural_continuity": [
+      "single_planar"
+    ],
+    "stress_regime": [
+      "normal",
+      "reverse"
+    ]
+  },
+  "closed_sub_gmb": {
+    "fault_hydraulic_architecture": [
+      "sealing",
+      "intermediate",
+      "conductive"
+    ],
+    "stress_regime": [
+      "normal",
+      "reverse"
+    ]
+  },
+  "reused_open_reservoir_runs": "ogs_oracle_v1 test set (480) and pools 00-11 (360 each), unchanged",
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "test_per_configuration": 40,
+  "test_per_configuration_open": 40,
+  "test_skip": 930000000,
+  "replicates": 12,
+  "pool_per_configuration": 30,
+  "pool_skip_base": 940000000,
+  "pool_stride": 500000,
+  "initial_design_size": 36,
+  "batch_size": 6,
+  "budgets": [
+    72,
+    108
+  ],
+  "reference_evaluation_budget": 50,
+  "lvgp_evaluation_budget": 200,
+  "random_seed_base": 20266000,
+  "arms": [
+    "balanced_qmc",
+    "random_continuation",
+    "mor_al_fault",
+    "lvgp_active_u",
+    "m0r_qmc",
+    "m0r_random",
+    "m0r_active_u",
+    "m0r_lvgp_active_u",
+    "ko_active_u",
+    "loo_active_u"
+  ],
+  "evaluation": "independent test set only (480 open + 240 closed runs), never seen by any replicate; no overlap between replicates",
+  "analysis": {
+    "primary": "m0r_active_u minus m0r_qmc, held-out recall on the closed-compartment test subset at B = 108 (paired over 12 replicates); exact two-sided sign-flip test and paired bootstrap 95% interval; practical threshold 0.05",
+    "secondary": [
+      "same contrast on the full test set and at B = 72",
+      "m0r_active_u minus the M0-R screen (closed subset and full)",
+      "mor_al_fault minus balanced_qmc",
+      "m0r_active_u minus m0r_lvgp_active_u",
+      "ko_active_u minus m0r_active_u",
+      "loo_active_u minus m0r_active_u and minus mor_al_fault",
+      "precision, F1 and margin RMSE; LOO choice per replicate"
+    ],
+    "multiplicity": "Holm adjustment over the secondary contrasts at each budget; descriptive",
+    "bootstrap_seed": 20266001
+  },
+  "patch_size_sensitivity": {
+    "runs": "the 480 open-reservoir test cases rerun at screening fidelity with ogs_case_runner_v2 (open reservoir) to add the 200 m patch; the 100 m value must reproduce the stored v1 value (reproducibility check)",
+    "analysis": "descriptive: reactivation states and M0-R recall/precision under the element, 50, 100 and 200 m metrics"
+  },
+  "development_checks": "one open/closed probe pair on a non-campaign case (numerical_gate/dev_compartment_probe) to test the construction; run_ogs_compartment_al.py tested with M0-R development labels only",
+  "not_claimed": [
+    "site-specific prediction",
+    "segmented or relay geometries",
+    "post-slip behaviour",
+    "validation of all 54 alternatives"
+  ],
+  "implementation_files": [
+    "experiments/ogs_compartment_campaign_v1.yaml",
+    "experiments/ogs_case_runner_v2.py",
+    "experiments/run_ogs_batch_v2.py",
+    "experiments/build_ogs_compartment_manifests.py",
+    "experiments/run_ogs_compartment_al.py",
+    "experiments/build_ogs_oracle_manifests.py",
+    "experiments/run_ogs_oracle_al.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/build_ogs_sentinel_dryrun.py",
+    "experiments/analyze_ogs_long_horizon.py",
+    "experiments/analyze_ogs_sentinel_dryrun.py",
+    "experiments/run_ogs_sentinel_campaign.py",
+    "experiments/ogs_patch_metric.py",
+    "experiments/analyze_ogs_stress_projection.py",
+    "experiments/prepare_ogs_sentinel.py",
+    "experiments/registry_lock.py",
+    "numerical_gate/recalibrated_m0r_calibration.json",
+    "numerical_gate/ogs_sentinel_baseline_v0.json",
+    "numerical_gate/case_manifest.csv",
+    "src/paper1/recalibrated_model.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/scenario_generator.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/acquisition.py",
+    "src/paper1/metrics.py",
+    "src/paper1/gmb.py",
+    "src/paper1/qmc.py"
+  ]
+}

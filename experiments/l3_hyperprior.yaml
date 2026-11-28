@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1.0",
+  "benchmark": "L3",
+  "distribution": "independent_uniform",
+  "ranges": {
+    "specific_storage_pa_inverse": [0.75e-10, 3.0e-10],
+    "completion_radius_m": [50.0, 150.0],
+    "opening_fraction": [0.6, 1.0],
+    "retention": [0.0, 0.3]
+  },
+  "interpretation": "Fault-valve benchmark: L1 plus hydraulic opening when injection overpressure reaches a fraction of the least principal effective stress (Hubbert and Willis 1957; Sibson 1990, 1992), after which a fraction of the injected fluid leaves the reservoir (Theis rate superposition). Opening fraction and retention are literature-motivated instance parameters, not calibrated values."
+}

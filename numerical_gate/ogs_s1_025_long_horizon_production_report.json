@@ -1,0 +1,226 @@
+{
+  "case_id": "S1-025",
+  "purpose": "production-mesh execution audit of the 168-step 25-year candidate",
+  "mesh_scale": 0.75,
+  "pressure_step_mpa": 8.925621421437878,
+  "solver": {
+    "ogs_version": "6.5.9.dirty",
+    "completed": true,
+    "accepted_steps": 168,
+    "rejected_steps": 0,
+    "nonlinear_iterations": 3
+  },
+  "expected_positive_output_times_s": [
+    86400.0,
+    604800.0,
+    2592000.0,
+    7776000.0,
+    15552000.0,
+    31557600.0,
+    63115200.0,
+    157788000.0,
+    788940000.0
+  ],
+  "missing_output_times_s": [],
+  "production_metrics": [
+    {
+      "time_s": 86400.0,
+      "time_years": 0.0027378507871321013,
+      "maximum_fault_pressure_increase_pa": 1455.5999478697777,
+      "minimum_coulomb_margin_pa": 8443786.572891947
+    },
+    {
+      "time_s": 604800.0,
+      "time_years": 0.019164955509924708,
+      "maximum_fault_pressure_increase_pa": 64849.90765101835,
+      "minimum_coulomb_margin_pa": 8430119.167743033
+    },
+    {
+      "time_s": 2592000.0,
+      "time_years": 0.08213552361396304,
+      "maximum_fault_pressure_increase_pa": 462277.7344179563,
+      "minimum_coulomb_margin_pa": 8349432.581141245
+    },
+    {
+      "time_s": 7776000.0,
+      "time_years": 0.2464065708418891,
+      "maximum_fault_pressure_increase_pa": 1682872.919188179,
+      "minimum_coulomb_margin_pa": 8129617.432150368
+    },
+    {
+      "time_s": 15552000.0,
+      "time_years": 0.4928131416837782,
+      "maximum_fault_pressure_increase_pa": 3635471.385838613,
+      "minimum_coulomb_margin_pa": 7799944.704267485
+    },
+    {
+      "time_s": 31557600.0,
+      "time_years": 1.0,
+      "maximum_fault_pressure_increase_pa": 7804317.90813959,
+      "minimum_coulomb_margin_pa": 7099953.100497827
+    },
+    {
+      "time_s": 63115200.0,
+      "time_years": 2.0,
+      "maximum_fault_pressure_increase_pa": 8452435.236895714,
+      "minimum_coulomb_margin_pa": 6928153.747766446
+    },
+    {
+      "time_s": 157788000.0,
+      "time_years": 5.0,
+      "maximum_fault_pressure_increase_pa": 8768717.391234335,
+      "minimum_coulomb_margin_pa": 6491482.5864823
+    },
+    {
+      "time_s": 788940000.0,
+      "time_years": 25.0,
+      "maximum_fault_pressure_increase_pa": 8847970.96902245,
+      "minimum_coulomb_margin_pa": 5818121.929613807
+    }
+  ],
+  "first_day_production_mesh_check": {
+    "steps_32": {
+      "maximum_fault_pressure_increase_pa": 1490.6597784236073,
+      "minimum_coulomb_margin_pa": 8443783.890807826
+    },
+    "steps_64": {
+      "maximum_fault_pressure_increase_pa": 1455.5999478697777,
+      "minimum_coulomb_margin_pa": 8443786.572891947
+    },
+    "fault_pressure_relative_change_32_to_64": 0.024086171894371507,
+    "minimum_margin_absolute_change_pa": 2.682084120810032,
+    "pressure_threshold": 0.02,
+    "status": "fail",
+    "steps_128_status": "not_run"
+  },
+  "diagnostic_comparison_with_development_fine": [
+    {
+      "time_s": 86400.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 1455.5999478697777,
+        "minimum_coulomb_margin_pa": 8443786.572891947
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 1565.05854832381,
+        "minimum_coulomb_margin_pa": 8443731.976391641
+      },
+      "fault_pressure_relative_difference": 0.0699389812421161,
+      "minimum_margin_absolute_difference_pa": 54.5965003054589,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 604800.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 64849.90765101835,
+        "minimum_coulomb_margin_pa": 8430119.167743033
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 66091.73074847832,
+        "minimum_coulomb_margin_pa": 8431051.175041951
+      },
+      "fault_pressure_relative_difference": 0.0187893868627213,
+      "minimum_margin_absolute_difference_pa": 932.0072989184409,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 2592000.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 462277.7344179563,
+        "minimum_coulomb_margin_pa": 8349432.581141245
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 465574.7220217511,
+        "minimum_coulomb_margin_pa": 8358620.708303921
+      },
+      "fault_pressure_relative_difference": 0.007081543408279696,
+      "minimum_margin_absolute_difference_pa": 9188.127162676305,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 7776000.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 1682872.919188179,
+        "minimum_coulomb_margin_pa": 8129617.432150368
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 1684953.6502550915,
+        "minimum_coulomb_margin_pa": 8169617.597123088
+      },
+      "fault_pressure_relative_difference": 0.0012348892010159466,
+      "minimum_margin_absolute_difference_pa": 40000.16497272067,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 15552000.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 3635471.385838613,
+        "minimum_coulomb_margin_pa": 7799944.704267485
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 3632232.8371003047,
+        "minimum_coulomb_margin_pa": 7899035.62713958
+      },
+      "fault_pressure_relative_difference": 0.0008916137493249632,
+      "minimum_margin_absolute_difference_pa": 99090.92287209537,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 31557600.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 7804317.90813959,
+        "minimum_coulomb_margin_pa": 7099953.100497827
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 7787900.20135197,
+        "minimum_coulomb_margin_pa": 7363390.268622335
+      },
+      "fault_pressure_relative_difference": 0.0021081044136607766,
+      "minimum_margin_absolute_difference_pa": 263437.1681245081,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 63115200.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 8452435.236895714,
+        "minimum_coulomb_margin_pa": 6928153.747766446
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 8420027.221170172,
+        "minimum_coulomb_margin_pa": 7402111.174072997
+      },
+      "fault_pressure_relative_difference": 0.003848920540786323,
+      "minimum_margin_absolute_difference_pa": 473957.4263065504,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 157788000.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 8768717.391234335,
+        "minimum_coulomb_margin_pa": 6491482.5864823
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 8752478.23638703,
+        "minimum_coulomb_margin_pa": 7298734.3631988
+      },
+      "fault_pressure_relative_difference": 0.001855377917969973,
+      "minimum_margin_absolute_difference_pa": 807251.7767164996,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    },
+    {
+      "time_s": 788940000.0,
+      "production_candidate": {
+        "maximum_fault_pressure_increase_pa": 8847970.96902245,
+        "minimum_coulomb_margin_pa": 5818121.929613807
+      },
+      "development_fine": {
+        "maximum_fault_pressure_increase_pa": 8867161.70553169,
+        "minimum_coulomb_margin_pa": 6614618.801431614
+      },
+      "fault_pressure_relative_difference": 0.0021642479461346934,
+      "minimum_margin_absolute_difference_pa": 796496.8718178067,
+      "acceptance_use": "diagnostic_only_mesh_and_time_grid_both_change"
+    }
+  ],
+  "scope_warning": "Solver completion is not a convergence or geological-validity result. Production-mesh 64-versus-128 first-day refinement, all-step mass balance, domain sensitivity and the six-case sentinel remain required.",
+  "status": "execution_pass_convergence_pending"
+}

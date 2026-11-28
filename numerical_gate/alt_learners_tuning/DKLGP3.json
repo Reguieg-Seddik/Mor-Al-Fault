@@ -1,0 +1,54 @@
+{
+ "learner": "DKLGP3",
+ "results": [
+  {
+   "setting": {
+    "hidden": 16,
+    "features": 12,
+    "weight_decay": 0.1
+   },
+   "f1": 0.643354358757614,
+   "recall": 0.7087150451822748,
+   "crps_norm": 0.3163191385907446,
+   "seconds": 237.15108108520508
+  },
+  {
+   "setting": {
+    "hidden": 16,
+    "features": 16,
+    "weight_decay": 0.1
+   },
+   "f1": 0.6369670868098408,
+   "recall": 0.7112634970353615,
+   "crps_norm": 0.30758145927944647,
+   "seconds": 215.77685809135437
+  },
+  {
+   "setting": {
+    "hidden": 32,
+    "features": 12,
+    "weight_decay": 0.1
+   },
+   "f1": 0.6701905031293666,
+   "recall": 0.7313043247466285,
+   "crps_norm": 0.2742234107296186,
+   "seconds": 196.97858595848083
+  },
+  {
+   "setting": {
+    "hidden": 32,
+    "features": 16,
+    "weight_decay": 0.1
+   },
+   "f1": 0.6651930675446132,
+   "recall": 0.7265562191957098,
+   "crps_norm": 0.27611958463385466,
+   "seconds": 198.89307117462158
+  }
+ ],
+ "chosen": {
+  "hidden": 32,
+  "features": 12,
+  "weight_decay": 0.1
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "learner": "NGBoostNormal",
+ "results": [
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.01,
+    "max_depth": 2
+   },
+   "f1": 0.3034821822516446,
+   "recall": 0.35428206052045486,
+   "crps_norm": 0.3742450489443823,
+   "seconds": 84.28665614128113
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.01,
+    "max_depth": 3
+   },
+   "f1": 0.3838319075150836,
+   "recall": 0.41167656166309186,
+   "crps_norm": 0.3700278236415334,
+   "seconds": 88.12283873558044
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.03,
+    "max_depth": 2
+   },
+   "f1": 0.37953934808548034,
+   "recall": 0.4001881196406865,
+   "crps_norm": 0.39788518902080877,
+   "seconds": 73.71374177932739
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.03,
+    "max_depth": 3
+   },
+   "f1": 0.44287489098787236,
+   "recall": 0.45518813468323954,
+   "crps_norm": 0.430628285203713,
+   "seconds": 88.52471160888672
+  },
+  {
+   "setting": {
+    "n_estimators": 500,
+    "learning_rate": 0.01,
+    "max_depth": 2
+   },
+   "f1": 0.3665963197439091,
+   "recall": 0.3900088830566511,
+   "crps_norm": 0.38965120119761754,
+   "seconds": 191.28435707092285
+  },
+  {
+   "setting": {
+    "n_estimators": 500,
+    "learning_rate": 0.01,
+    "max_depth": 3
+   },
+   "f1": 0.43784949824140906,
+   "recall": 0.4521161705464799,
+   "crps_norm": 0.4223643445194554,
+   "seconds": 193.92314386367798
+  },
+  {
+   "setting": {
+    "n_estimators": 500,
+    "learning_rate": 0.03,
+    "max_depth": 2
+   },
+   "f1": 0.4148720534692805,
+   "recall": 0.42448191217348863,
+   "crps_norm": 0.4257477552540891,
+   "seconds": 210.3226613998413
+  },
+  {
+   "setting": {
+    "n_estimators": 500,
+    "learning_rate": 0.03,
+    "max_depth": 3
+   },
+   "f1": 0.44794544862274155,
+   "recall": 0.45893660250231233,
+   "crps_norm": 0.4415922253522978,
+   "seconds": 203.03143620491028
+  }
+ ],
+ "chosen": {
+  "n_estimators": 200,
+  "learning_rate": 0.03,
+  "max_depth": 3
+ }
+}

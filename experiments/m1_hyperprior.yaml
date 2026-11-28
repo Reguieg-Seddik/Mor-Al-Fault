@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "benchmark": "M1",
+  "distribution": "independent_uniform",
+  "ranges": {
+    "normal_stress_path_scale": [0.85, 1.15],
+    "opening_threshold_scale": [1.40, 1.80],
+    "opening_width_mpa": [0.50, 1.00],
+    "post_open_retention": [0.30, 0.50],
+    "post_open_slope": [0.03, 0.08],
+    "pressure_amplitude_scale": [0.90, 1.10],
+    "shear_stress_path_scale": [0.80, 1.20]
+  },
+  "development_acceptance_diagnostics": {
+    "sampled_control_failure_prevalence": [0.03, 0.20],
+    "margin_nonmonotone_fraction": [0.10, 0.70]
+  },
+  "interpretation": "Ranges are frozen for family diagnostics; no instance is rejected using active-learning performance"
+}

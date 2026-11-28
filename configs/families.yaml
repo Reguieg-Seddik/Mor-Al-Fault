@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.1.0",
+  "policy": "Families are non-exclusive labelled groups, not a single partition; metrics are reported separately by family system.",
+  "family_systems": {
+    "hydraulic_architecture": {
+      "field": "fault_hydraulic_architecture",
+      "levels": ["sealing", "intermediate", "conductive"]
+    },
+    "well_relation": {
+      "field": "well_fault_relation",
+      "levels": ["distal", "proximal", "closed_compartment"]
+    },
+    "structural_continuity": {
+      "field": "structural_continuity",
+      "levels": ["single_planar", "segmented", "relay_connected"]
+    },
+    "stress_regime": {
+      "field": "stress_regime",
+      "levels": ["normal", "reverse"]
+    }
+  },
+  "criticality_rule": {
+    "status": "provisional",
+    "minimum_oracle_failures": 20,
+    "relative_risk_threshold": 2.0,
+    "note": "Apply within each family system with uncertainty intervals; do not pool overlapping groups."
+  }
+}
+

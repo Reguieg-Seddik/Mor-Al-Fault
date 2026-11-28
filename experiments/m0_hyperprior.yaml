@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "benchmark": "M0",
+  "distribution": "independent_uniform",
+  "ranges": {
+    "normal_stress_path_scale": [0.85, 1.15],
+    "pressure_amplitude_scale": [0.90, 1.10],
+    "shear_stress_path_scale": [0.80, 1.20]
+  },
+  "interpretation": "Monotone-in-control reference benchmark (no pressure relief, constant stress-path coefficients). Ranges copied from the shared M1/M2 scales. Used only as a robustness check on a benchmark with a connected threshold boundary in q; no instance is rejected using active-learning performance"
+}

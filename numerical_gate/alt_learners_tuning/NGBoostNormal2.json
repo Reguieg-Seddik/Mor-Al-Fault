@@ -1,0 +1,142 @@
+{
+ "learner": "NGBoostNormal2",
+ "results": [
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.03,
+    "max_depth": 3
+   },
+   "f1": 0.44287489098787236,
+   "recall": 0.45518813468323954,
+   "crps_norm": 0.430628285203713,
+   "seconds": 135.77276992797852
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.03,
+    "max_depth": 4
+   },
+   "f1": 0.47106450624865054,
+   "recall": 0.5032311829312477,
+   "crps_norm": 0.45946147602434473,
+   "seconds": 111.16574549674988
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.03,
+    "max_depth": 5
+   },
+   "f1": 0.48433028352379565,
+   "recall": 0.5358936519686551,
+   "crps_norm": 0.4908546102116493,
+   "seconds": 98.85312032699585
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.06,
+    "max_depth": 3
+   },
+   "f1": 0.4455794215812305,
+   "recall": 0.4588030448608392,
+   "crps_norm": 0.4413037902754055,
+   "seconds": 81.41028952598572
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.06,
+    "max_depth": 4
+   },
+   "f1": 0.4692365266101476,
+   "recall": 0.5008401554657785,
+   "crps_norm": 0.4619390491195631,
+   "seconds": 92.53093957901001
+  },
+  {
+   "setting": {
+    "n_estimators": 200,
+    "learning_rate": 0.06,
+    "max_depth": 5
+   },
+   "f1": 0.4850431079009041,
+   "recall": 0.5384019648090529,
+   "crps_norm": 0.4910521973206528,
+   "seconds": 88.0298228263855
+  },
+  {
+   "setting": {
+    "n_estimators": 400,
+    "learning_rate": 0.03,
+    "max_depth": 3
+   },
+   "f1": 0.44742187728991606,
+   "recall": 0.4587819525221253,
+   "crps_norm": 0.4402265112096955,
+   "seconds": 148.79393458366394
+  },
+  {
+   "setting": {
+    "n_estimators": 400,
+    "learning_rate": 0.03,
+    "max_depth": 4
+   },
+   "f1": 0.47151909133749725,
+   "recall": 0.5034334623679967,
+   "crps_norm": 0.46135365366221354,
+   "seconds": 167.4185013771057
+  },
+  {
+   "setting": {
+    "n_estimators": 400,
+    "learning_rate": 0.03,
+    "max_depth": 5
+   },
+   "f1": 0.48433028352379565,
+   "recall": 0.5358936519686551,
+   "crps_norm": 0.49101269734634545,
+   "seconds": 184.29679703712463
+  },
+  {
+   "setting": {
+    "n_estimators": 400,
+    "learning_rate": 0.06,
+    "max_depth": 3
+   },
+   "f1": 0.44531123452164567,
+   "recall": 0.45831743249909923,
+   "crps_norm": 0.44463450841975555,
+   "seconds": 185.91439843177795
+  },
+  {
+   "setting": {
+    "n_estimators": 400,
+    "learning_rate": 0.06,
+    "max_depth": 4
+   },
+   "f1": 0.4692300781908657,
+   "recall": 0.5008401554657785,
+   "crps_norm": 0.4621909680553188,
+   "seconds": 234.65058612823486
+  },
+  {
+   "setting": {
+    "n_estimators": 400,
+    "learning_rate": 0.06,
+    "max_depth": 5
+   },
+   "f1": 0.4850431079009041,
+   "recall": 0.5384019648090529,
+   "crps_norm": 0.4910542863342718,
+   "seconds": 221.67599821090698
+  }
+ ],
+ "chosen": {
+  "n_estimators": 200,
+  "learning_rate": 0.03,
+  "max_depth": 5
+ }
+}

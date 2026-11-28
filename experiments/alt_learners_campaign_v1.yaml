@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_before_execution",
+  "scope": "Residual-learning stage of Mor-AL-Fault with non-GP learners on the two OpenGeoSys campaigns (pools, initial designs, budgets, batches and test sets unchanged); exploratory comparison requested after pre-submission review; part A (random forest, deep ensemble, bootstrap PCE, PC-Kriging, active SVM, physics-only selection). Boosting and BART, whose tuning took longer, are frozen separately in alt_learners_campaign_v1b.yaml before their own runs.",
+  "campaigns": {
+    "open": "ogs_physics_ablation_v1 (12 replicates, D0 = 24, B = 48 and 72, batch 6)",
+    "compartment": "ogs_compartment_campaign_v1 (12 replicates, D0 = 36, B = 72 and 108, batch 6)"
+  },
+  "gp_reference": "GP arms are read from outputs/ogs_physics_ablation_v1_results.json and outputs/ogs_compartment_campaign_v1_results.json, replicate by replicate",
+  "tuning": "settings chosen on synthetic labels only (experiments/tune_alt_learners.py, numerical_gate/alt_learners_tuning/*.json): mean F1 over M1, M2, M1-M0, M2-M0 tasks at n = 36, 72, 108; tie-break by normalised CRPS. No OpenGeoSys label was used.",
+  "learners": {
+    "RandomForest": {
+      "max_features": 1.0,
+      "min_samples_leaf": 3
+    },
+    "DeepEnsemble": {
+      "hidden": [
+        32,
+        32
+      ],
+      "alpha": 0.01
+    },
+    "BootstrapPCE": {
+      "degree": 2,
+      "q": 0.5
+    },
+    "PCKriging": {
+      "degree": 1,
+      "q": 0.75
+    },
+    "ActiveSVM": {
+      "C": 100.0,
+      "gamma": 0.01,
+      "prior_scale": 1.0
+    }
+  },
+  "svm_batch_min_distance": 0.25,
+  "seed_base": 20261122,
+  "arms": {
+    "rf_zero": {
+      "learner": "RandomForest",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "rf_m0r": {
+      "learner": "RandomForest",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "deepens_zero": {
+      "learner": "DeepEnsemble",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "deepens_m0r": {
+      "learner": "DeepEnsemble",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "bpce_zero": {
+      "learner": "BootstrapPCE",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "bpce_m0r": {
+      "learner": "BootstrapPCE",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "pck_zero": {
+      "learner": "PCKriging",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "pck_m0r": {
+      "learner": "PCKriging",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "svm_zero": {
+      "learner": "ActiveSVM",
+      "prior_mean": "none",
+      "gp_counterpart": "mor_al_fault"
+    },
+    "svm_m0r": {
+      "learner": "ActiveSVM",
+      "prior_mean": "M0-R",
+      "gp_counterpart": "m0r_active_u"
+    },
+    "physics_margin": {
+      "learner": null,
+      "prior_mean": "M0-R",
+      "selection": "smallest |M0-R margin|, no learner",
+      "prediction": "per-factor GP on the M0-R residual"
+    }
+  },
+  "analysis": {
+    "status": "exploratory; the decision on the role of any learner is taken after the results are seen and is reported as such",
+    "contrasts": "each learner arm minus its GP counterpart; physics_margin minus m0r_active_u and minus m0r_qmc",
+    "endpoints": {
+      "open": "recall on the extended set at B = 72 (also the 480-run test set)",
+      "compartment": "recall on the closed-compartment test runs at B = 108 (also all test runs, and B = 72)"
+    },
+    "inference": "exact two-sided sign-flip test over the 12 replicates and paired bootstrap 95% interval; Holm adjustment over all contrasts of a campaign"
+  },
+  "implementation_files": [
+    "src/paper1/alt_learners.py",
+    "src/paper1/alt_bart.py",
+    "experiments/run_alt_learners_campaign.py",
+    "experiments/run_ogs_compartment_al.py",
+    "experiments/run_ogs_oracle_al.py",
+    "experiments/build_ogs_oracle_manifests.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/acquisition.py",
+    "src/paper1/metrics.py",
+    "src/paper1/scenario_generator.py",
+    "src/paper1/recalibrated_model.py",
+    "experiments/ogs_physics_ablation_v1.yaml",
+    "experiments/ogs_compartment_campaign_v1.yaml",
+    "experiments/alt_learners_campaign_v1.yaml"
+  ],
+  "tuning_records": {
+    "RandomForest": "numerical_gate/alt_learners_tuning/RandomForest.json",
+    "DeepEnsemble": "numerical_gate/alt_learners_tuning/DeepEnsemble.json",
+    "BootstrapPCE": "numerical_gate/alt_learners_tuning/BootstrapPCE.json",
+    "PCKriging": "numerical_gate/alt_learners_tuning/PCKriging.json",
+    "ActiveSVM": "numerical_gate/alt_learners_tuning/ActiveSVM.json"
+  },
+  "lock_history": "Lock rewritten on 2026-11-22 after BART-only memory fixes (pymc-bart kept every sampled tree of every fit in memory; BART now runs in src/paper1/alt_bart.py with one worker process per fit). Part A, already run under the first lock, was re-run under this lock and compared with the first run in numerical_gate/alt_learners_v1/partA_rerun_check.json."
+}

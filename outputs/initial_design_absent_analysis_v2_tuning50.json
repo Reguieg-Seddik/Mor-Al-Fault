@@ -1,0 +1,81 @@
+{
+  "contrasts": {
+    "D0_30_B150_active_u_minus_balanced_qmc_absent_configuration_recall": {
+      "mean_difference": 0.12149877573277808,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        0.09323186368753082,
+        0.14956844107207742
+      ],
+      "two_sided_sign_flip_pvalue": 4.9999750001249995e-06
+    },
+    "D0_30_B150_active_u_minus_factor_sur_absent_configuration_recall": {
+      "mean_difference": 0.04189481594747832,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        0.026533324975221928,
+        0.05764772599187828
+      ],
+      "two_sided_sign_flip_pvalue": 9.999950000249999e-06
+    },
+    "D0_30_B150_active_u_minus_lvgp_active_u_absent_configuration_recall": {
+      "mean_difference": -0.004837108948421267,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        -0.0205039294567679,
+        0.010298638549048358
+      ],
+      "two_sided_sign_flip_pvalue": 0.7261013694931525
+    },
+    "D0_30_B150_active_u_minus_random_continuation_absent_configuration_recall": {
+      "mean_difference": 0.06165044634000538,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        0.03802655523677609,
+        0.08786144621829405
+      ],
+      "two_sided_sign_flip_pvalue": 4.9999750001249995e-06
+    },
+    "D0_30_B300_active_u_minus_balanced_qmc_absent_configuration_recall": {
+      "mean_difference": 0.0900814114197852,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        0.06534446181222396,
+        0.11546448250359725
+      ],
+      "two_sided_sign_flip_pvalue": 4.9999750001249995e-06
+    },
+    "D0_30_B300_active_u_minus_factor_sur_absent_configuration_recall": {
+      "mean_difference": 0.053288999644243884,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        0.03741400683463953,
+        0.06972130172866431
+      ],
+      "two_sided_sign_flip_pvalue": 4.9999750001249995e-06
+    },
+    "D0_30_B300_active_u_minus_lvgp_active_u_absent_configuration_recall": {
+      "mean_difference": -0.003177113817187685,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        -0.01190277256552347,
+        0.005756296643992454
+      ],
+      "two_sided_sign_flip_pvalue": 0.7558162209188954
+    },
+    "D0_30_B300_active_u_minus_random_continuation_absent_configuration_recall": {
+      "mean_difference": 0.05202415265154745,
+      "n": 40,
+      "paired_bootstrap_95_interval": [
+        0.03484670313295681,
+        0.06931002312610779
+      ],
+      "two_sided_sign_flip_pvalue": 4.9999750001249995e-06
+    }
+  },
+  "multiplicity": "unadjusted descriptive intervals",
+  "scope": "paired absent-configuration recall contrasts requested after review",
+  "source": "outputs/initial_design_sensitivity_v2_tuning50_results.json",
+  "source_sha256": "0f238cbbe3e1798cd8da161b4d86f8fd81c58ae7e351727ba921e2cc6904634e",
+  "status": "complete_post_review_analysis"
+}

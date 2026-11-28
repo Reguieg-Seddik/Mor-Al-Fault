@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_tuning_sensitivity_harmonized_validation_before_execution",
+  "scope": "Replication of the harmonized minimal-method comparison with every GP (factor mixed GP, SUR, LVGP) given a 50-evaluation marginal-likelihood allowance instead of 12, on new instances, to test whether the method ranking depends on GP under-tuning",
+  "configuration_count": 54,
+  "benchmarks": [
+    {
+      "name": "M1",
+      "hyperprior": "m1_hyperprior.yaml",
+      "instance_seed_base": 2040000
+    },
+    {
+      "name": "M2",
+      "hyperprior": "m2_hyperprior.yaml",
+      "instance_seed_base": 2050000
+    }
+  ],
+  "instances_per_benchmark": 20,
+  "budgets": [
+    150,
+    300
+  ],
+  "initial_design": "common_configuration_balanced_qmc",
+  "initial_design_size": 90,
+  "batch_size": 20,
+  "candidate_per_configuration": 64,
+  "oracle_per_configuration": 256,
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "likelihood_evaluation_budget": 50,
+  "sur_validation_size": 128,
+  "methods": [
+    "minimal_active_u",
+    "balanced_qmc",
+    "random_continuation",
+    "factor_sur",
+    "lvgp_active_u"
+  ],
+  "pool_skip_base": 290000000,
+  "pool_stride": 500000,
+  "random_seed_base": 20262400,
+  "primary_analysis": {
+    "budget": 150,
+    "endpoint": "recall",
+    "contrast": "minimal_active_u_minus_balanced_qmc",
+    "benchmark_weighting": "equal_instances_M1_M2",
+    "test": "one_sided_paired_sign_flip",
+    "permutations": 200000,
+    "test_seed": 20262401,
+    "alpha": 0.05,
+    "minimum_practical_mean_difference": 0.05,
+    "confidence_interval": "paired_percentile_bootstrap_95",
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20262402
+  },
+  "secondary_analysis": {
+    "contrasts": [
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "endpoint": "recall",
+    "bootstrap_resamples": 50000,
+    "sign_flip_permutations": 200000,
+    "holm_family": "all_eight_method_by_budget_contrasts"
+  },
+  "interpretation": {
+    "role": "internally locked tuning-sensitivity replication of minimal_method_campaign_v1; motivated by decorative_tuning_campaign_v1, where raising the allowance from 12 to 50 changed complete-GMB recall by +0.047 at B=150; not external preregistration",
+    "minimal_pipeline": "strict g0>0 -> common balanced QMC D0 -> shared per-factor mixed GP -> Active-U",
+    "common_initial_design_required": true,
+    "geological_validation_claim": false,
+    "motivating_result": "outputs/decorative_tuning_campaign_v1_results.json",
+    "comparison_to_v1": "descriptive only; different instances, no pooling with v1"
+  },
+  "implementation_files": [
+    "experiments/minimal_method_campaign_v2_tuning50.yaml",
+    "experiments/run_minimal_method_campaign.py",
+    "experiments/merge_minimal_method_campaign.py",
+    "experiments/run_pilot.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/run_confirmatory_study.py",
+    "experiments/analyze_factorial_ablation.py",
+    "experiments/m1_hyperprior.yaml",
+    "experiments/m2_hyperprior.yaml",
+    "src/paper1/acquisition.py",
+    "src/paper1/benchmark_instances.py",
+    "src/paper1/config_io.py",
+    "src/paper1/gmb.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/metrics.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/qmc.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/scenario_generator.py"
+  ]
+}

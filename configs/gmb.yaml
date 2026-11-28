@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "name": "paper1_reduced_gmb",
+  "description": "Four categorical dimensions; 54 nominal configurations.",
+  "dimensions": {
+    "fault_hydraulic_architecture": ["sealing", "intermediate", "conductive"],
+    "well_fault_relation": ["distal", "proximal", "closed_compartment"],
+    "structural_continuity": ["single_planar", "segmented", "relay_connected"],
+    "stress_regime": ["normal", "reverse"]
+  },
+  "continuous_parameters": {
+    "fault_dip_deg": {"unit": "degree", "role": "theta"},
+    "friction_coefficient": {"unit": "1", "role": "theta"},
+    "cohesion_mpa": {"unit": "MPa", "role": "theta"},
+    "reservoir_log10_permeability_m2": {"unit": "log10(m2)", "role": "theta"},
+    "fault_log10_transmissivity_m2": {"unit": "log10(m2)", "role": "theta"},
+    "initial_pressure_mpa": {"unit": "MPa", "role": "theta"},
+    "horizontal_vertical_stress_ratio": {"unit": "1", "role": "theta"},
+    "well_fault_distance_m": {"unit": "m", "role": "theta"}
+  },
+  "control": {
+    "injection_intensity_mpa": {"unit": "MPa", "range": [0.0, 18.0]}
+  },
+  "fixed_representation": {
+    "continuous_dimension": 8,
+    "categorical_dimension": 4,
+    "conditional_ranges_are_encoded_without_changing_vector_length": true
+  }
+}
+

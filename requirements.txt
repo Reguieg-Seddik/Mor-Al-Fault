@@ -1,0 +1,15 @@
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+meshio>=5.3
+pytest>=8
+# coupled campaigns only:
+# ogs==6.5.9
+# gmsh>=4.11
+# optional, for the non-GP learner comparison (supplement)
+ngboost==0.6.0
+pymc==6.4.0
+pymc-bart==0.13.1
+jax==0.12.1
+optax==0.2.9

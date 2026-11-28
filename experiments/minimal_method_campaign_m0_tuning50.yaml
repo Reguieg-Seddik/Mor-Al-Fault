@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_m0_robustness_before_execution",
+  "scope": "Harmonized five-method comparison (50-evaluation allowance) on sampled monotone M0 instances with a connected threshold boundary in the control, a benchmark less favourable to boundary-targeted learning than M1/M2",
+  "configuration_count": 54,
+  "benchmarks": [
+    {
+      "name": "M0",
+      "hyperprior": "m0_hyperprior.yaml",
+      "instance_seed_base": 2200000
+    }
+  ],
+  "instances_per_benchmark": 40,
+  "budgets": [
+    150,
+    300
+  ],
+  "initial_design": "common_configuration_balanced_qmc",
+  "initial_design_size": 90,
+  "batch_size": 20,
+  "candidate_per_configuration": 64,
+  "oracle_per_configuration": 256,
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "likelihood_evaluation_budget": 50,
+  "sur_validation_size": 128,
+  "methods": [
+    "minimal_active_u",
+    "balanced_qmc",
+    "random_continuation",
+    "factor_sur",
+    "lvgp_active_u"
+  ],
+  "pool_skip_base": 450000000,
+  "pool_stride": 500000,
+  "random_seed_base": 20263400,
+  "primary_analysis": {
+    "budget": 150,
+    "endpoint": "recall",
+    "contrast": "minimal_active_u_minus_balanced_qmc",
+    "benchmark_weighting": "single_benchmark_M0",
+    "test": "one_sided_paired_sign_flip",
+    "permutations": 200000,
+    "test_seed": 20263401,
+    "alpha": 0.05,
+    "minimum_practical_mean_difference": 0.05,
+    "confidence_interval": "paired_percentile_bootstrap_95",
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20263402
+  },
+  "secondary_analysis": {
+    "contrasts": [
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "endpoint": "recall",
+    "bootstrap_resamples": 50000,
+    "sign_flip_permutations": 200000,
+    "holm_family": "all_eight_method_by_budget_contrasts"
+  },
+  "interpretation": {
+    "role": "locked robustness check on a monotone benchmark; secondary to the M1/M2 reference comparison",
+    "geological_validation_claim": false
+  },
+  "implementation_files": [
+    "experiments/minimal_method_campaign_m0_tuning50.yaml",
+    "experiments/run_minimal_method_campaign.py",
+    "experiments/merge_minimal_method_campaign.py",
+    "experiments/run_pilot.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/run_confirmatory_study.py",
+    "experiments/analyze_factorial_ablation.py",
+    "experiments/m1_hyperprior.yaml",
+    "experiments/m2_hyperprior.yaml",
+    "src/paper1/acquisition.py",
+    "src/paper1/benchmark_instances.py",
+    "src/paper1/config_io.py",
+    "src/paper1/gmb.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/metrics.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/qmc.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/scenario_generator.py",
+    "experiments/run_minimal_method_campaign_m0.py",
+    "experiments/m0_hyperprior.yaml",
+    "experiments/registry_lock.py"
+  ]
+}

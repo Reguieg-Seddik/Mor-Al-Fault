@@ -1,0 +1,86 @@
+{
+  "status": "development_probe_mesh_dependence_of_failure_metric",
+  "note": "S1-025 and S1-007 at 18 MPa, 22-step grid; mesh_scale 0.75 values are the production sentinel runs (88 steps). Probes were run to diagnose the failed fidelity gate; not part of a locked campaign.",
+  "runs": [
+    {
+      "case_id": "S1-007",
+      "mesh_scale": 1.0,
+      "near_fault_element_m": 20.0,
+      "runtime_seconds": 109.21894264221191,
+      "element_minimum_margin_mpa": 3.939728129905454,
+      "patch50_minimum_margin_mpa": 4.64832830689998,
+      "patch100_minimum_margin_mpa": 4.896815621394659,
+      "maximum_fault_pressure_increase_mpa": 10.722360079182199
+    },
+    {
+      "case_id": "S1-007",
+      "mesh_scale": 1.5,
+      "near_fault_element_m": 30.0,
+      "runtime_seconds": 43.623340129852295,
+      "element_minimum_margin_mpa": 4.152428341384081,
+      "patch50_minimum_margin_mpa": 4.152428341384081,
+      "patch100_minimum_margin_mpa": 4.791555969254356,
+      "maximum_fault_pressure_increase_mpa": 10.680913523599553
+    },
+    {
+      "case_id": "S1-007",
+      "mesh_scale": 2.0,
+      "near_fault_element_m": 40.0,
+      "runtime_seconds": 16.89645791053772,
+      "element_minimum_margin_mpa": 4.18468589529425,
+      "patch50_minimum_margin_mpa": 4.18468589529425,
+      "patch100_minimum_margin_mpa": 4.776734704021319,
+      "maximum_fault_pressure_increase_mpa": 10.667563380918065
+    },
+    {
+      "case_id": "S1-025",
+      "mesh_scale": 1.0,
+      "near_fault_element_m": 20.0,
+      "runtime_seconds": 128.14035391807556,
+      "element_minimum_margin_mpa": 5.698115759779019,
+      "patch50_minimum_margin_mpa": 6.849111693696692,
+      "patch100_minimum_margin_mpa": 7.133604913924394,
+      "maximum_fault_pressure_increase_mpa": 17.011399347109947
+    },
+    {
+      "case_id": "S1-025",
+      "mesh_scale": 1.5,
+      "near_fault_element_m": 30.0,
+      "runtime_seconds": 41.744505405426025,
+      "element_minimum_margin_mpa": 6.1157329000969805,
+      "patch50_minimum_margin_mpa": 6.1157329000969805,
+      "patch100_minimum_margin_mpa": 7.073911370272442,
+      "maximum_fault_pressure_increase_mpa": 16.963981455749018
+    },
+    {
+      "case_id": "S1-025",
+      "mesh_scale": 2.0,
+      "near_fault_element_m": 40.0,
+      "runtime_seconds": 28.71619415283203,
+      "element_minimum_margin_mpa": 6.317637580640955,
+      "patch50_minimum_margin_mpa": 6.317637580640955,
+      "patch100_minimum_margin_mpa": 7.131560816261485,
+      "maximum_fault_pressure_increase_mpa": 16.951000824892358
+    },
+    {
+      "case_id": "S1-007",
+      "mesh_scale": 0.75,
+      "near_fault_element_m": 15.0,
+      "runtime_seconds": 1690.4977729320526,
+      "element_minimum_margin_mpa": 3.7445517964711414,
+      "patch50_minimum_margin_mpa": 4.52134019704025,
+      "patch100_minimum_margin_mpa": 4.913433984315463,
+      "maximum_fault_pressure_increase_mpa": 10.939608657323515
+    },
+    {
+      "case_id": "S1-025",
+      "mesh_scale": 0.75,
+      "near_fault_element_m": 15.0,
+      "runtime_seconds": 1896.9717576503754,
+      "element_minimum_margin_mpa": 5.38592090110879,
+      "patch50_minimum_margin_mpa": 6.789541448930722,
+      "patch100_minimum_margin_mpa": 7.228486110451262,
+      "maximum_fault_pressure_increase_mpa": 17.045741357099264
+    }
+  ]
+}
