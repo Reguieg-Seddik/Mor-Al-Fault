@@ -1,0 +1,54 @@
+{
+ "learner": "BART3",
+ "results": [
+  {
+   "setting": {
+    "trees": 200,
+    "beta": 2.0,
+    "noise_scale": 1.0
+   },
+   "f1": 0.38078994868236815,
+   "recall": 0.40476858263100424,
+   "crps_norm": 0.41493710598580336,
+   "seconds": 1327.6210374832153
+  },
+  {
+   "setting": {
+    "trees": 200,
+    "beta": 2.0,
+    "noise_scale": 0.1
+   },
+   "f1": 0.3800200395287175,
+   "recall": 0.400735096505591,
+   "crps_norm": 0.4235721994768771,
+   "seconds": 1173.0402891635895
+  },
+  {
+   "setting": {
+    "trees": 200,
+    "beta": 1.0,
+    "noise_scale": 1.0
+   },
+   "failed": "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')",
+   "f1": -1.0,
+   "recall": -1.0,
+   "crps_norm": null
+  },
+  {
+   "setting": {
+    "trees": 200,
+    "beta": 1.0,
+    "noise_scale": 0.1
+   },
+   "failed": "BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')",
+   "f1": -1.0,
+   "recall": -1.0,
+   "crps_norm": null
+  }
+ ],
+ "chosen": {
+  "trees": 200,
+  "beta": 2.0,
+  "noise_scale": 1.0
+ }
+}

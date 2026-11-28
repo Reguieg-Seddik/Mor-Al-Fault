@@ -1,0 +1,67 @@
+{
+  "case_id": "S1-008",
+  "configuration_id": "sealing__proximal__single_planar__reverse",
+  "injection_intensity_mpa": 12.437680054733216,
+  "mesh_scale": 2.0,
+  "horizon_years": 2.0,
+  "runtime_seconds": 16.572184085845947,
+  "returncode": 0,
+  "solver": {
+    "ogs_version": "6.5.9",
+    "completed": true,
+    "accepted_steps": 22,
+    "rejected_steps": 0,
+    "nonlinear_iterations": 4
+  },
+  "ogs_series": [
+    {
+      "time_s": 86400.0,
+      "time_years": 0.0027378507871321013,
+      "maximum_fault_pressure_increase_mpa": 1.0227996062487364e-05,
+      "minimum_coulomb_margin_mpa": 9.748406921438091
+    },
+    {
+      "time_s": 604800.0,
+      "time_years": 0.019164955509924708,
+      "maximum_fault_pressure_increase_mpa": 0.0017888235450871288,
+      "minimum_coulomb_margin_mpa": 9.743136610398858
+    },
+    {
+      "time_s": 2592000.0,
+      "time_years": 0.08213552361396304,
+      "maximum_fault_pressure_increase_mpa": 0.08915288014252111,
+      "minimum_coulomb_margin_mpa": 9.656172635182187
+    },
+    {
+      "time_s": 7776000.0,
+      "time_years": 0.2464065708418891,
+      "maximum_fault_pressure_increase_mpa": 0.7679439705028794,
+      "minimum_coulomb_margin_mpa": 9.142620676542025
+    },
+    {
+      "time_s": 15552000.0,
+      "time_years": 0.4928131416837782,
+      "maximum_fault_pressure_increase_mpa": 2.318148204417441,
+      "minimum_coulomb_margin_mpa": 8.034128723745111
+    },
+    {
+      "time_s": 31557600.0,
+      "time_years": 1.0,
+      "maximum_fault_pressure_increase_mpa": 6.339054688255139,
+      "minimum_coulomb_margin_mpa": 5.189288713940061
+    },
+    {
+      "time_s": 63115200.0,
+      "time_years": 2.0,
+      "maximum_fault_pressure_increase_mpa": 8.975064212189398,
+      "minimum_coulomb_margin_mpa": 3.365009087795939
+    }
+  ],
+  "ogs_final": {
+    "time_s": 63115200.0,
+    "time_years": 2.0,
+    "maximum_fault_pressure_increase_mpa": 8.975064212189398,
+    "minimum_coulomb_margin_mpa": 3.365009087795939
+  },
+  "ogs_reactivated": false
+}

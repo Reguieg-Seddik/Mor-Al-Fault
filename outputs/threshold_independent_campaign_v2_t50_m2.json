@@ -1,0 +1,2900 @@
+{
+  "raw_runs": [
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.7814661950165296,
+        "normal_stress_path_scale": 0.8879064735919265,
+        "pressure_amplitude_scale": 1.0938784632675413,
+        "shear_relaxation_fraction": 0.35039283433271495,
+        "shear_stress_path_scale": 0.9283891403143627,
+        "stress_transition_scale": 0.9051708466472581,
+        "stress_transition_width_mpa": 1.460741811305898
+      },
+      "instance_seed": 2110000,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8517993272042138,
+          "brier_score": 0.02395177252835165,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.692834890965732,
+          "physical_threshold_precision": 0.8567026194144838,
+          "physical_threshold_recall": 0.5815899581589958,
+          "predicted_failure_prevalence": 0.046947337962962965,
+          "recall_at_true_prevalence": 0.7730125523012552
+        },
+        "factor_sur": {
+          "average_precision": 0.8150808689622889,
+          "brier_score": 0.025575560989957388,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.7127718906860011,
+          "physical_threshold_precision": 0.7634408602150538,
+          "physical_threshold_recall": 0.6684100418410042,
+          "predicted_failure_prevalence": 0.060546875,
+          "recall_at_true_prevalence": 0.7364016736401674
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8588620732905288,
+          "brier_score": 0.02136801807949343,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.7746478873239436,
+          "physical_threshold_precision": 0.8033707865168539,
+          "physical_threshold_recall": 0.747907949790795,
+          "predicted_failure_prevalence": 0.06438078703703703,
+          "recall_at_true_prevalence": 0.7803347280334728
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8612893495707603,
+          "brier_score": 0.02098757008936616,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.778247096092925,
+          "physical_threshold_precision": 0.7857142857142857,
+          "physical_threshold_recall": 0.7709205020920502,
+          "predicted_failure_prevalence": 0.06785300925925926,
+          "recall_at_true_prevalence": 0.7771966527196653
+        },
+        "random_continuation": {
+          "average_precision": 0.8366678514654634,
+          "brier_score": 0.023822252227028426,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.7302516091281451,
+          "physical_threshold_precision": 0.8286852589641435,
+          "physical_threshold_recall": 0.6527196652719666,
+          "predicted_failure_prevalence": 0.05447048611111111,
+          "recall_at_true_prevalence": 0.7625523012552301
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 360000000,
+      "repeat": 0
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.7814661950165296,
+        "normal_stress_path_scale": 0.8879064735919265,
+        "pressure_amplitude_scale": 1.0938784632675413,
+        "shear_relaxation_fraction": 0.35039283433271495,
+        "shear_stress_path_scale": 0.9283891403143627,
+        "stress_transition_scale": 0.9051708466472581,
+        "stress_transition_width_mpa": 1.460741811305898
+      },
+      "instance_seed": 2110000,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8614745221530438,
+          "brier_score": 0.022067928434612867,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.75626423690205,
+          "physical_threshold_precision": 0.83,
+          "physical_threshold_recall": 0.694560669456067,
+          "predicted_failure_prevalence": 0.05787037037037037,
+          "recall_at_true_prevalence": 0.7740585774058577
+        },
+        "factor_sur": {
+          "average_precision": 0.8663638024025494,
+          "brier_score": 0.021999748600304778,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.7495741056218058,
+          "physical_threshold_precision": 0.8198757763975155,
+          "physical_threshold_recall": 0.6903765690376569,
+          "predicted_failure_prevalence": 0.05823206018518518,
+          "recall_at_true_prevalence": 0.7730125523012552
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9227144726556671,
+          "brier_score": 0.01650649912063219,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.8286014721345951,
+          "physical_threshold_precision": 0.8329809725158562,
+          "physical_threshold_recall": 0.8242677824267782,
+          "predicted_failure_prevalence": 0.06843171296296297,
+          "recall_at_true_prevalence": 0.8274058577405857
+        },
+        "minimal_active_u": {
+          "average_precision": 0.912312316216637,
+          "brier_score": 0.017110798059261762,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.8248823836905383,
+          "physical_threshold_precision": 0.8244514106583072,
+          "physical_threshold_recall": 0.8253138075313807,
+          "predicted_failure_prevalence": 0.06922743055555555,
+          "recall_at_true_prevalence": 0.8242677824267782
+        },
+        "random_continuation": {
+          "average_precision": 0.8489910876498608,
+          "brier_score": 0.02280927457569,
+          "failure_prevalence": 0.06915509259259259,
+          "physical_threshold_f1": 0.7475672581568403,
+          "physical_threshold_precision": 0.8255372945638433,
+          "physical_threshold_recall": 0.6830543933054394,
+          "predicted_failure_prevalence": 0.057219328703703706,
+          "recall_at_true_prevalence": 0.7719665271966527
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 360000000,
+      "repeat": 0
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8837854187366221,
+        "normal_stress_path_scale": 1.0947156003158531,
+        "pressure_amplitude_scale": 1.0236469813033529,
+        "shear_relaxation_fraction": 0.7366358791310171,
+        "shear_stress_path_scale": 1.045134924172551,
+        "stress_transition_scale": 0.8946112725234425,
+        "stress_transition_width_mpa": 1.4170721109679767
+      },
+      "instance_seed": 2110001,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.7991385127522137,
+          "brier_score": 0.026920273447431257,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.6392881587953456,
+          "physical_threshold_precision": 0.8414414414414414,
+          "physical_threshold_recall": 0.5154525386313465,
+          "predicted_failure_prevalence": 0.04014756944444445,
+          "recall_at_true_prevalence": 0.7218543046357616
+        },
+        "factor_sur": {
+          "average_precision": 0.8266059707047093,
+          "brier_score": 0.023060212681132234,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.7221556886227545,
+          "physical_threshold_precision": 0.7892670157068062,
+          "physical_threshold_recall": 0.6655629139072847,
+          "predicted_failure_prevalence": 0.055266203703703706,
+          "recall_at_true_prevalence": 0.7450331125827815
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8570010158854652,
+          "brier_score": 0.02167676523682253,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.7412755716004814,
+          "physical_threshold_precision": 0.8148148148148148,
+          "physical_threshold_recall": 0.6799116997792495,
+          "predicted_failure_prevalence": 0.0546875,
+          "recall_at_true_prevalence": 0.7682119205298014
+        },
+        "minimal_active_u": {
+          "average_precision": 0.862510194669682,
+          "brier_score": 0.02126133916746071,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.7551379917792131,
+          "physical_threshold_precision": 0.8067754077791719,
+          "physical_threshold_recall": 0.7097130242825607,
+          "predicted_failure_prevalence": 0.05765335648148148,
+          "recall_at_true_prevalence": 0.7649006622516556
+        },
+        "random_continuation": {
+          "average_precision": 0.8536909255322997,
+          "brier_score": 0.021284835655934375,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.7377450980392158,
+          "physical_threshold_precision": 0.8292011019283747,
+          "physical_threshold_recall": 0.6644591611479028,
+          "predicted_failure_prevalence": 0.05251736111111111,
+          "recall_at_true_prevalence": 0.7737306843267108
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 360500000,
+      "repeat": 1
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8837854187366221,
+        "normal_stress_path_scale": 1.0947156003158531,
+        "pressure_amplitude_scale": 1.0236469813033529,
+        "shear_relaxation_fraction": 0.7366358791310171,
+        "shear_stress_path_scale": 1.045134924172551,
+        "stress_transition_scale": 0.8946112725234425,
+        "stress_transition_width_mpa": 1.4170721109679767
+      },
+      "instance_seed": 2110001,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.860754280059635,
+          "brier_score": 0.021974899209671727,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.7221869040050858,
+          "physical_threshold_precision": 0.8515742128935532,
+          "physical_threshold_recall": 0.6269315673289183,
+          "predicted_failure_prevalence": 0.048249421296296294,
+          "recall_at_true_prevalence": 0.7582781456953642
+        },
+        "factor_sur": {
+          "average_precision": 0.8900377115722583,
+          "brier_score": 0.01786432775036911,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.8036219581211091,
+          "physical_threshold_precision": 0.8246225319396051,
+          "physical_threshold_recall": 0.7836644591611479,
+          "predicted_failure_prevalence": 0.06228298611111111,
+          "recall_at_true_prevalence": 0.8090507726269316
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.921461997549573,
+          "brier_score": 0.015889318730972633,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.8309938236945535,
+          "physical_threshold_precision": 0.8457142857142858,
+          "physical_threshold_recall": 0.8167770419426048,
+          "predicted_failure_prevalence": 0.06329571759259259,
+          "recall_at_true_prevalence": 0.8344370860927153
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9170108275893577,
+          "brier_score": 0.015938402195272403,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.8262108262108261,
+          "physical_threshold_precision": 0.8539458186101295,
+          "physical_threshold_recall": 0.8002207505518764,
+          "predicted_failure_prevalence": 0.06141493055555555,
+          "recall_at_true_prevalence": 0.8289183222958058
+        },
+        "random_continuation": {
+          "average_precision": 0.8308744680949417,
+          "brier_score": 0.0236046015093412,
+          "failure_prevalence": 0.06553819444444445,
+          "physical_threshold_f1": 0.7376044568245126,
+          "physical_threshold_precision": 0.7446569178852643,
+          "physical_threshold_recall": 0.7306843267108167,
+          "predicted_failure_prevalence": 0.06430844907407407,
+          "recall_at_true_prevalence": 0.739514348785872
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 360500000,
+      "repeat": 1
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8840149260607952,
+        "normal_stress_path_scale": 1.0638625406271238,
+        "pressure_amplitude_scale": 1.0067580206659488,
+        "shear_relaxation_fraction": 0.46398829399286784,
+        "shear_stress_path_scale": 0.9049484723219073,
+        "stress_transition_scale": 1.074247116705774,
+        "stress_transition_width_mpa": 1.2916979888207587
+      },
+      "instance_seed": 2110002,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.864772378676178,
+          "brier_score": 0.022461795367382416,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.7723919915700738,
+          "physical_threshold_precision": 0.8117386489479512,
+          "physical_threshold_recall": 0.7366834170854272,
+          "predicted_failure_prevalence": 0.06532118055555555,
+          "recall_at_true_prevalence": 0.785929648241206
+        },
+        "factor_sur": {
+          "average_precision": 0.8507861500616412,
+          "brier_score": 0.023667420240905315,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.7664233576642336,
+          "physical_threshold_precision": 0.7963163596966414,
+          "physical_threshold_recall": 0.7386934673366834,
+          "predicted_failure_prevalence": 0.06676793981481481,
+          "recall_at_true_prevalence": 0.7688442211055276
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8645118527852033,
+          "brier_score": 0.0224894784737484,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.7772126144455748,
+          "physical_threshold_precision": 0.7868177136972193,
+          "physical_threshold_recall": 0.7678391959798995,
+          "predicted_failure_prevalence": 0.07024016203703703,
+          "recall_at_true_prevalence": 0.7809045226130653
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8612892980930185,
+          "brier_score": 0.02329617685609242,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.752953813104189,
+          "physical_threshold_precision": 0.8085351787773933,
+          "physical_threshold_recall": 0.7045226130653266,
+          "predicted_failure_prevalence": 0.0627170138888889,
+          "recall_at_true_prevalence": 0.7728643216080402
+        },
+        "random_continuation": {
+          "average_precision": 0.8711882450431909,
+          "brier_score": 0.022604270566689146,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.762574364521363,
+          "physical_threshold_precision": 0.8255269320843092,
+          "physical_threshold_recall": 0.7085427135678392,
+          "predicted_failure_prevalence": 0.06177662037037037,
+          "recall_at_true_prevalence": 0.7738693467336684
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 361000000,
+      "repeat": 2
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8840149260607952,
+        "normal_stress_path_scale": 1.0638625406271238,
+        "pressure_amplitude_scale": 1.0067580206659488,
+        "shear_relaxation_fraction": 0.46398829399286784,
+        "shear_stress_path_scale": 0.9049484723219073,
+        "stress_transition_scale": 1.074247116705774,
+        "stress_transition_width_mpa": 1.2916979888207587
+      },
+      "instance_seed": 2110002,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8841234445925475,
+          "brier_score": 0.020948045688934363,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.7967396841569028,
+          "physical_threshold_precision": 0.8078512396694215,
+          "physical_threshold_recall": 0.785929648241206,
+          "predicted_failure_prevalence": 0.07002314814814815,
+          "recall_at_true_prevalence": 0.7989949748743719
+        },
+        "factor_sur": {
+          "average_precision": 0.897426825075267,
+          "brier_score": 0.020013110719386214,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.7924932975871313,
+          "physical_threshold_precision": 0.8494252873563218,
+          "physical_threshold_recall": 0.742713567839196,
+          "predicted_failure_prevalence": 0.06293402777777778,
+          "recall_at_true_prevalence": 0.8010050251256281
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9143532476464256,
+          "brier_score": 0.018118858560123647,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.8176229508196721,
+          "physical_threshold_precision": 0.8338557993730408,
+          "physical_threshold_recall": 0.8020100502512563,
+          "predicted_failure_prevalence": 0.06922743055555555,
+          "recall_at_true_prevalence": 0.8201005025125628
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9127945697589993,
+          "brier_score": 0.01825650039247245,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.8223918575063613,
+          "physical_threshold_precision": 0.8329896907216495,
+          "physical_threshold_recall": 0.8120603015075377,
+          "predicted_failure_prevalence": 0.07016782407407407,
+          "recall_at_true_prevalence": 0.821105527638191
+        },
+        "random_continuation": {
+          "average_precision": 0.8876839335223897,
+          "brier_score": 0.020582336135551212,
+          "failure_prevalence": 0.07197627314814815,
+          "physical_threshold_f1": 0.7985499741066805,
+          "physical_threshold_precision": 0.8237179487179487,
+          "physical_threshold_recall": 0.7748743718592965,
+          "predicted_failure_prevalence": 0.06770833333333333,
+          "recall_at_true_prevalence": 0.8030150753768844
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 361000000,
+      "repeat": 2
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0476423882157135,
+        "normal_stress_path_scale": 0.9964789961158744,
+        "pressure_amplitude_scale": 1.033047282849184,
+        "shear_relaxation_fraction": 0.4064485538575442,
+        "shear_stress_path_scale": 0.8382444129122442,
+        "stress_transition_scale": 1.092169289847173,
+        "stress_transition_width_mpa": 0.9484258053449676
+      },
+      "instance_seed": 2110003,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8361920006077124,
+          "brier_score": 0.026185015689106857,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7380952380952381,
+          "physical_threshold_precision": 0.8074745186862967,
+          "physical_threshold_recall": 0.6796949475691134,
+          "predicted_failure_prevalence": 0.0638744212962963,
+          "recall_at_true_prevalence": 0.7588179218303146
+        },
+        "factor_sur": {
+          "average_precision": 0.8437410988968962,
+          "brier_score": 0.02466613769278367,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7859154929577464,
+          "physical_threshold_precision": 0.7742830712303422,
+          "physical_threshold_recall": 0.797902764537655,
+          "predicted_failure_prevalence": 0.07819733796296297,
+          "recall_at_true_prevalence": 0.780743565300286
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8696908982180493,
+          "brier_score": 0.02330591645000333,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7795957651588065,
+          "physical_threshold_precision": 0.7871720116618076,
+          "physical_threshold_recall": 0.7721639656816015,
+          "predicted_failure_prevalence": 0.0744357638888889,
+          "recall_at_true_prevalence": 0.7816968541468065
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8735668948732398,
+          "brier_score": 0.02244866319751279,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7899478425794214,
+          "physical_threshold_precision": 0.7858490566037736,
+          "physical_threshold_recall": 0.7940896091515729,
+          "predicted_failure_prevalence": 0.07667824074074074,
+          "recall_at_true_prevalence": 0.7883698760724499
+        },
+        "random_continuation": {
+          "average_precision": 0.8738481933892256,
+          "brier_score": 0.02210453908827938,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7956064947468959,
+          "physical_threshold_precision": 0.7971291866028708,
+          "physical_threshold_recall": 0.7940896091515729,
+          "predicted_failure_prevalence": 0.0755931712962963,
+          "recall_at_true_prevalence": 0.7959961868446139
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 361500000,
+      "repeat": 3
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0476423882157135,
+        "normal_stress_path_scale": 0.9964789961158744,
+        "pressure_amplitude_scale": 1.033047282849184,
+        "shear_relaxation_fraction": 0.4064485538575442,
+        "shear_stress_path_scale": 0.8382444129122442,
+        "stress_transition_scale": 1.092169289847173,
+        "stress_transition_width_mpa": 0.9484258053449676
+      },
+      "instance_seed": 2110003,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8571046969139547,
+          "brier_score": 0.025429408116976276,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7595549104983067,
+          "physical_threshold_precision": 0.7711198428290766,
+          "physical_threshold_recall": 0.7483317445185891,
+          "predicted_failure_prevalence": 0.0736400462962963,
+          "recall_at_true_prevalence": 0.7626310772163966
+        },
+        "factor_sur": {
+          "average_precision": 0.8655082297492933,
+          "brier_score": 0.02292277791998794,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7888942077549066,
+          "physical_threshold_precision": 0.7923076923076923,
+          "physical_threshold_recall": 0.7855100095328885,
+          "predicted_failure_prevalence": 0.07523148148148148,
+          "recall_at_true_prevalence": 0.7893231649189705
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9259306170168748,
+          "brier_score": 0.01751249288498728,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.8345120226308345,
+          "physical_threshold_precision": 0.8255597014925373,
+          "physical_threshold_recall": 0.8436606291706387,
+          "predicted_failure_prevalence": 0.0775462962962963,
+          "recall_at_true_prevalence": 0.8369876072449952
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9198604481577229,
+          "brier_score": 0.018305459279746465,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.8290353390639923,
+          "physical_threshold_precision": 0.830622009569378,
+          "physical_threshold_recall": 0.8274547187797903,
+          "predicted_failure_prevalence": 0.0755931712962963,
+          "recall_at_true_prevalence": 0.8303145853193518
+        },
+        "random_continuation": {
+          "average_precision": 0.8627802042397996,
+          "brier_score": 0.023998674137213974,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7862523540489642,
+          "physical_threshold_precision": 0.7767441860465116,
+          "physical_threshold_recall": 0.7959961868446139,
+          "predicted_failure_prevalence": 0.07776331018518519,
+          "recall_at_true_prevalence": 0.7855100095328885
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 361500000,
+      "repeat": 3
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.9431270803294681,
+        "normal_stress_path_scale": 0.9157497873855929,
+        "pressure_amplitude_scale": 1.0709005494145045,
+        "shear_relaxation_fraction": 0.42565315916714175,
+        "shear_stress_path_scale": 0.927630656708445,
+        "stress_transition_scale": 0.932123510425019,
+        "stress_transition_width_mpa": 0.9747146215076296
+      },
+      "instance_seed": 2110004,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.7932876855072821,
+          "brier_score": 0.033076156531942735,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.574372182871861,
+          "physical_threshold_precision": 0.8544061302681992,
+          "physical_threshold_recall": 0.4325897187196896,
+          "predicted_failure_prevalence": 0.037760416666666664,
+          "recall_at_true_prevalence": 0.7070805043646945
+        },
+        "factor_sur": {
+          "average_precision": 0.8832045579051206,
+          "brier_score": 0.021401258884235334,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.803501945525292,
+          "physical_threshold_precision": 0.8058536585365854,
+          "physical_threshold_recall": 0.8011639185257032,
+          "predicted_failure_prevalence": 0.07414641203703703,
+          "recall_at_true_prevalence": 0.8050436469447139
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8595385513019572,
+          "brier_score": 0.024106510033545463,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.7595066803699898,
+          "physical_threshold_precision": 0.8076502732240437,
+          "physical_threshold_recall": 0.7167798254122212,
+          "predicted_failure_prevalence": 0.0661892361111111,
+          "recall_at_true_prevalence": 0.7672162948593598
+        },
+        "minimal_active_u": {
+          "average_precision": 0.861218362412553,
+          "brier_score": 0.02399003964792687,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.7548321464903357,
+          "physical_threshold_precision": 0.7935828877005348,
+          "physical_threshold_recall": 0.7196896217264791,
+          "predicted_failure_prevalence": 0.06763599537037036,
+          "recall_at_true_prevalence": 0.7681862269641125
+        },
+        "random_continuation": {
+          "average_precision": 0.8368270644746263,
+          "brier_score": 0.026900553645840167,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.7111853088480801,
+          "physical_threshold_precision": 0.8342036553524804,
+          "physical_threshold_recall": 0.6197866149369544,
+          "predicted_failure_prevalence": 0.05541087962962963,
+          "recall_at_true_prevalence": 0.7400581959262852
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 362000000,
+      "repeat": 4
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.9431270803294681,
+        "normal_stress_path_scale": 0.9157497873855929,
+        "pressure_amplitude_scale": 1.0709005494145045,
+        "shear_relaxation_fraction": 0.42565315916714175,
+        "shear_stress_path_scale": 0.927630656708445,
+        "stress_transition_scale": 0.932123510425019,
+        "stress_transition_width_mpa": 0.9747146215076296
+      },
+      "instance_seed": 2110004,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8590230069320347,
+          "brier_score": 0.02392342254378305,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.7614053487152596,
+          "physical_threshold_precision": 0.8287671232876712,
+          "physical_threshold_recall": 0.7041707080504365,
+          "predicted_failure_prevalence": 0.06336805555555555,
+          "recall_at_true_prevalence": 0.7710960232783706
+        },
+        "factor_sur": {
+          "average_precision": 0.867895613484629,
+          "brier_score": 0.022706655887048517,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.7823470411233702,
+          "physical_threshold_precision": 0.8099688473520249,
+          "physical_threshold_recall": 0.7565470417070805,
+          "predicted_failure_prevalence": 0.06966145833333333,
+          "recall_at_true_prevalence": 0.7856450048496605
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.903067095232173,
+          "brier_score": 0.020045599719119983,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.7981744421906694,
+          "physical_threshold_precision": 0.8363443145589798,
+          "physical_threshold_recall": 0.7633365664403492,
+          "predicted_failure_prevalence": 0.06807002314814815,
+          "recall_at_true_prevalence": 0.8079534432589719
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9018375232627891,
+          "brier_score": 0.019837848458961017,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.807070707070707,
+          "physical_threshold_precision": 0.8419388830347735,
+          "physical_threshold_recall": 0.7749757516973812,
+          "predicted_failure_prevalence": 0.06864872685185185,
+          "recall_at_true_prevalence": 0.8157129000969933
+        },
+        "random_continuation": {
+          "average_precision": 0.880898730452462,
+          "brier_score": 0.022382603044298573,
+          "failure_prevalence": 0.07458043981481481,
+          "physical_threshold_f1": 0.7797619047619048,
+          "physical_threshold_precision": 0.7979695431472081,
+          "physical_threshold_recall": 0.7623666343355965,
+          "predicted_failure_prevalence": 0.07125289351851852,
+          "recall_at_true_prevalence": 0.7866149369544132
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 362000000,
+      "repeat": 4
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0651249540240195,
+        "normal_stress_path_scale": 0.9183225394737472,
+        "pressure_amplitude_scale": 0.9000654810268913,
+        "shear_relaxation_fraction": 0.3920199673225875,
+        "shear_stress_path_scale": 0.8125280180535749,
+        "stress_transition_scale": 1.106170198775059,
+        "stress_transition_width_mpa": 1.2273734746349398
+      },
+      "instance_seed": 2110005,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8317540654982672,
+          "brier_score": 0.025792185443120095,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.7005253940455342,
+          "physical_threshold_precision": 0.823045267489712,
+          "physical_threshold_recall": 0.6097560975609756,
+          "predicted_failure_prevalence": 0.052734375,
+          "recall_at_true_prevalence": 0.7459349593495935
+        },
+        "factor_sur": {
+          "average_precision": 0.8518940481511382,
+          "brier_score": 0.023459406903939335,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.7670103092783506,
+          "physical_threshold_precision": 0.7782426778242678,
+          "physical_threshold_recall": 0.7560975609756098,
+          "predicted_failure_prevalence": 0.06915509259259259,
+          "recall_at_true_prevalence": 0.7672764227642277
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8855426708318876,
+          "brier_score": 0.020209075682064183,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.7966457023060797,
+          "physical_threshold_precision": 0.8225108225108225,
+          "physical_threshold_recall": 0.7723577235772358,
+          "predicted_failure_prevalence": 0.06684027777777778,
+          "recall_at_true_prevalence": 0.7987804878048781
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8769571000858711,
+          "brier_score": 0.021777774126589943,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.7853509664292981,
+          "physical_threshold_precision": 0.7861507128309573,
+          "physical_threshold_recall": 0.7845528455284553,
+          "predicted_failure_prevalence": 0.07103587962962964,
+          "recall_at_true_prevalence": 0.7855691056910569
+        },
+        "random_continuation": {
+          "average_precision": 0.8638335102155894,
+          "brier_score": 0.022506430973518524,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.7531472359058565,
+          "physical_threshold_precision": 0.8161328588374852,
+          "physical_threshold_recall": 0.6991869918699187,
+          "predicted_failure_prevalence": 0.060980902777777776,
+          "recall_at_true_prevalence": 0.7764227642276422
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 362500000,
+      "repeat": 5
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0651249540240195,
+        "normal_stress_path_scale": 0.9183225394737472,
+        "pressure_amplitude_scale": 0.9000654810268913,
+        "shear_relaxation_fraction": 0.3920199673225875,
+        "shear_stress_path_scale": 0.8125280180535749,
+        "stress_transition_scale": 1.106170198775059,
+        "stress_transition_width_mpa": 1.2273734746349398
+      },
+      "instance_seed": 2110005,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8747337913740574,
+          "brier_score": 0.021904361938043217,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.7565752658086178,
+          "physical_threshold_precision": 0.8418430884184309,
+          "physical_threshold_recall": 0.6869918699186992,
+          "predicted_failure_prevalence": 0.05808738425925926,
+          "recall_at_true_prevalence": 0.7855691056910569
+        },
+        "factor_sur": {
+          "average_precision": 0.8748377108067019,
+          "brier_score": 0.022392535110231634,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.773797338792221,
+          "physical_threshold_precision": 0.7793814432989691,
+          "physical_threshold_recall": 0.7682926829268293,
+          "predicted_failure_prevalence": 0.07016782407407407,
+          "recall_at_true_prevalence": 0.7723577235772358
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9364225568143888,
+          "brier_score": 0.015179321612301297,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.8446753246753247,
+          "physical_threshold_precision": 0.8639744952178533,
+          "physical_threshold_recall": 0.8262195121951219,
+          "predicted_failure_prevalence": 0.06807002314814815,
+          "recall_at_true_prevalence": 0.8455284552845529
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9272525436859942,
+          "brier_score": 0.01646175929328322,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.8325652841781874,
+          "physical_threshold_precision": 0.8390092879256966,
+          "physical_threshold_recall": 0.8262195121951219,
+          "predicted_failure_prevalence": 0.0700954861111111,
+          "recall_at_true_prevalence": 0.8302845528455285
+        },
+        "random_continuation": {
+          "average_precision": 0.8971170953266747,
+          "brier_score": 0.019506144010293693,
+          "failure_prevalence": 0.07118055555555555,
+          "physical_threshold_f1": 0.8059855521155831,
+          "physical_threshold_precision": 0.8186582809224319,
+          "physical_threshold_recall": 0.7936991869918699,
+          "predicted_failure_prevalence": 0.06901041666666667,
+          "recall_at_true_prevalence": 0.8089430894308943
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 362500000,
+      "repeat": 5
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.7763860597352495,
+        "normal_stress_path_scale": 1.1372901783883547,
+        "pressure_amplitude_scale": 0.9188744460185233,
+        "shear_relaxation_fraction": 0.6024708580207643,
+        "shear_stress_path_scale": 1.1340013226601917,
+        "stress_transition_scale": 1.1136595170997128,
+        "stress_transition_width_mpa": 0.9181918652121777
+      },
+      "instance_seed": 2110006,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8476907222907438,
+          "brier_score": 0.02400220575660861,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.755068493150685,
+          "physical_threshold_precision": 0.8153846153846154,
+          "physical_threshold_recall": 0.7030612244897959,
+          "predicted_failure_prevalence": 0.061125578703703706,
+          "recall_at_true_prevalence": 0.7571428571428571
+        },
+        "factor_sur": {
+          "average_precision": 0.8446250308427565,
+          "brier_score": 0.023972854437138636,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.7626186906546727,
+          "physical_threshold_precision": 0.7473065621939275,
+          "physical_threshold_recall": 0.7785714285714286,
+          "predicted_failure_prevalence": 0.07385706018518519,
+          "recall_at_true_prevalence": 0.7642857142857142
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8929001286685374,
+          "brier_score": 0.01943935685606184,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.8043126684636118,
+          "physical_threshold_precision": 0.8525714285714285,
+          "physical_threshold_recall": 0.7612244897959184,
+          "predicted_failure_prevalence": 0.06329571759259259,
+          "recall_at_true_prevalence": 0.8091836734693878
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8748623692911948,
+          "brier_score": 0.020961268628610676,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.7871313672922253,
+          "physical_threshold_precision": 0.8293785310734463,
+          "physical_threshold_recall": 0.7489795918367347,
+          "predicted_failure_prevalence": 0.06401909722222222,
+          "recall_at_true_prevalence": 0.7969387755102041
+        },
+        "random_continuation": {
+          "average_precision": 0.8290843603669192,
+          "brier_score": 0.024999952621611893,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.7416576964477932,
+          "physical_threshold_precision": 0.784738041002278,
+          "physical_threshold_recall": 0.7030612244897959,
+          "predicted_failure_prevalence": 0.06351273148148148,
+          "recall_at_true_prevalence": 0.7520408163265306
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 363000000,
+      "repeat": 6
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.7763860597352495,
+        "normal_stress_path_scale": 1.1372901783883547,
+        "pressure_amplitude_scale": 0.9188744460185233,
+        "shear_relaxation_fraction": 0.6024708580207643,
+        "shear_stress_path_scale": 1.1340013226601917,
+        "stress_transition_scale": 1.1136595170997128,
+        "stress_transition_width_mpa": 0.9181918652121777
+      },
+      "instance_seed": 2110006,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8739435831859199,
+          "brier_score": 0.021803789262410417,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.7829181494661922,
+          "physical_threshold_precision": 0.7801418439716312,
+          "physical_threshold_recall": 0.7857142857142857,
+          "predicted_failure_prevalence": 0.07139756944444445,
+          "recall_at_true_prevalence": 0.7826530612244897
+        },
+        "factor_sur": {
+          "average_precision": 0.8670057005599299,
+          "brier_score": 0.021872042984036114,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.7810107197549769,
+          "physical_threshold_precision": 0.7814096016343207,
+          "physical_threshold_recall": 0.7806122448979592,
+          "predicted_failure_prevalence": 0.07081886574074074,
+          "recall_at_true_prevalence": 0.7816326530612245
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.945228655823656,
+          "brier_score": 0.013787168181363508,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.8662486938349009,
+          "physical_threshold_precision": 0.8875802997858673,
+          "physical_threshold_recall": 0.8459183673469388,
+          "predicted_failure_prevalence": 0.06756365740740741,
+          "recall_at_true_prevalence": 0.8653061224489796
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9337865535252462,
+          "brier_score": 0.015200152292062593,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.8403183023872679,
+          "physical_threshold_precision": 0.8751381215469614,
+          "physical_threshold_recall": 0.8081632653061225,
+          "predicted_failure_prevalence": 0.06546585648148148,
+          "recall_at_true_prevalence": 0.85
+        },
+        "random_continuation": {
+          "average_precision": 0.8597995032938807,
+          "brier_score": 0.022844147029363056,
+          "failure_prevalence": 0.0708912037037037,
+          "physical_threshold_f1": 0.7683923705722071,
+          "physical_threshold_precision": 0.8245614035087719,
+          "physical_threshold_recall": 0.7193877551020408,
+          "predicted_failure_prevalence": 0.061848958333333336,
+          "recall_at_true_prevalence": 0.7785714285714286
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 363000000,
+      "repeat": 6
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8676411567018997,
+        "normal_stress_path_scale": 0.8543106288108299,
+        "pressure_amplitude_scale": 0.9665396249220861,
+        "shear_relaxation_fraction": 0.6133585028527639,
+        "shear_stress_path_scale": 1.1951242601245846,
+        "stress_transition_scale": 1.0041556045284743,
+        "stress_transition_width_mpa": 1.1077300166288195
+      },
+      "instance_seed": 2110007,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8614293394954938,
+          "brier_score": 0.02403460669008203,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7563901930099113,
+          "physical_threshold_precision": 0.8352534562211982,
+          "physical_threshold_recall": 0.6911344137273594,
+          "predicted_failure_prevalence": 0.06278935185185185,
+          "recall_at_true_prevalence": 0.784556720686368
+        },
+        "factor_sur": {
+          "average_precision": 0.8896904090860818,
+          "brier_score": 0.02124375313693425,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7949465500485909,
+          "physical_threshold_precision": 0.8107036669970268,
+          "physical_threshold_recall": 0.7797902764537655,
+          "predicted_failure_prevalence": 0.07298900462962964,
+          "recall_at_true_prevalence": 0.7998093422306959
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8826108017041246,
+          "brier_score": 0.021969601430963975,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7809812847749115,
+          "physical_threshold_precision": 0.8318965517241379,
+          "physical_threshold_recall": 0.7359389895138226,
+          "predicted_failure_prevalence": 0.06712962962962964,
+          "recall_at_true_prevalence": 0.8007626310772163
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8829072139999232,
+          "brier_score": 0.021478979633685724,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7944800394282898,
+          "physical_threshold_precision": 0.8224489795918367,
+          "physical_threshold_recall": 0.7683508102955195,
+          "predicted_failure_prevalence": 0.0708912037037037,
+          "recall_at_true_prevalence": 0.8036224976167778
+        },
+        "random_continuation": {
+          "average_precision": 0.8536551943287236,
+          "brier_score": 0.023541383048291765,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.760313315926893,
+          "physical_threshold_precision": 0.8406466512702079,
+          "physical_threshold_recall": 0.6939942802669209,
+          "predicted_failure_prevalence": 0.06264467592592593,
+          "recall_at_true_prevalence": 0.7874165872259294
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 363500000,
+      "repeat": 7
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8676411567018997,
+        "normal_stress_path_scale": 0.8543106288108299,
+        "pressure_amplitude_scale": 0.9665396249220861,
+        "shear_relaxation_fraction": 0.6133585028527639,
+        "shear_stress_path_scale": 1.1951242601245846,
+        "stress_transition_scale": 1.0041556045284743,
+        "stress_transition_width_mpa": 1.1077300166288195
+      },
+      "instance_seed": 2110007,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8690193522015229,
+          "brier_score": 0.022771190130740443,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.7852383393131728,
+          "physical_threshold_precision": 0.8492239467849224,
+          "physical_threshold_recall": 0.7302192564346998,
+          "predicted_failure_prevalence": 0.06524884259259259,
+          "recall_at_true_prevalence": 0.7988560533841754
+        },
+        "factor_sur": {
+          "average_precision": 0.8950330655989824,
+          "brier_score": 0.02057296415320932,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.813786500718047,
+          "physical_threshold_precision": 0.8173076923076923,
+          "physical_threshold_recall": 0.8102955195424214,
+          "predicted_failure_prevalence": 0.07523148148148148,
+          "recall_at_true_prevalence": 0.8131553860819828
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9287926753124189,
+          "brier_score": 0.016904181130458593,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.8421573478476003,
+          "physical_threshold_precision": 0.8755144032921811,
+          "physical_threshold_recall": 0.8112488083889419,
+          "predicted_failure_prevalence": 0.0703125,
+          "recall_at_true_prevalence": 0.8427073403241182
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9237093665608292,
+          "brier_score": 0.018084797377603903,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.8236453201970443,
+          "physical_threshold_precision": 0.8521916411824668,
+          "physical_threshold_recall": 0.7969494756911344,
+          "predicted_failure_prevalence": 0.07096354166666667,
+          "recall_at_true_prevalence": 0.8293612964728313
+        },
+        "random_continuation": {
+          "average_precision": 0.8951049505477685,
+          "brier_score": 0.020508637864972753,
+          "failure_prevalence": 0.07588252314814815,
+          "physical_threshold_f1": 0.8099173553719009,
+          "physical_threshold_precision": 0.8263888888888888,
+          "physical_threshold_recall": 0.7940896091515729,
+          "predicted_failure_prevalence": 0.07291666666666667,
+          "recall_at_true_prevalence": 0.8083889418493804
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 363500000,
+      "repeat": 7
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.019135322492951,
+        "normal_stress_path_scale": 0.8812151298009193,
+        "pressure_amplitude_scale": 1.0736614006193936,
+        "shear_relaxation_fraction": 0.5156684381668815,
+        "shear_stress_path_scale": 0.8498324188067801,
+        "stress_transition_scale": 0.9570860590830964,
+        "stress_transition_width_mpa": 0.8582811171604418
+      },
+      "instance_seed": 2110008,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8555276224099932,
+          "brier_score": 0.023811825235413933,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7394866193336974,
+          "physical_threshold_precision": 0.8186215235792019,
+          "physical_threshold_recall": 0.6743027888446215,
+          "predicted_failure_prevalence": 0.05982349537037037,
+          "recall_at_true_prevalence": 0.7639442231075697
+        },
+        "factor_sur": {
+          "average_precision": 0.8627137215042199,
+          "brier_score": 0.02316595143215787,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7608806963645673,
+          "physical_threshold_precision": 0.7829293993677555,
+          "physical_threshold_recall": 0.7400398406374502,
+          "predicted_failure_prevalence": 0.06864872685185185,
+          "recall_at_true_prevalence": 0.7599601593625498
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8635974542562597,
+          "brier_score": 0.023223432208390776,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7615584415584417,
+          "physical_threshold_precision": 0.7958740499457112,
+          "physical_threshold_recall": 0.7300796812749004,
+          "predicted_failure_prevalence": 0.0666232638888889,
+          "recall_at_true_prevalence": 0.7609561752988048
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8828640299556623,
+          "brier_score": 0.02145374963786518,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7924528301886792,
+          "physical_threshold_precision": 0.7900990099009901,
+          "physical_threshold_recall": 0.7948207171314741,
+          "predicted_failure_prevalence": 0.07306134259259259,
+          "recall_at_true_prevalence": 0.7928286852589641
+        },
+        "random_continuation": {
+          "average_precision": 0.8531950148550581,
+          "brier_score": 0.023769703416570306,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7396226415094339,
+          "physical_threshold_precision": 0.8061104582843713,
+          "physical_threshold_recall": 0.6832669322709163,
+          "predicted_failure_prevalence": 0.06155960648148148,
+          "recall_at_true_prevalence": 0.7629482071713147
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 364000000,
+      "repeat": 8
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.019135322492951,
+        "normal_stress_path_scale": 0.8812151298009193,
+        "pressure_amplitude_scale": 1.0736614006193936,
+        "shear_relaxation_fraction": 0.5156684381668815,
+        "shear_stress_path_scale": 0.8498324188067801,
+        "stress_transition_scale": 0.9570860590830964,
+        "stress_transition_width_mpa": 0.8582811171604418
+      },
+      "instance_seed": 2110008,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.857449237094021,
+          "brier_score": 0.02361501486867926,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7544596012591815,
+          "physical_threshold_precision": 0.7971175166297118,
+          "physical_threshold_recall": 0.7161354581673307,
+          "predicted_failure_prevalence": 0.06524884259259259,
+          "recall_at_true_prevalence": 0.7649402390438247
+        },
+        "factor_sur": {
+          "average_precision": 0.8708981795720199,
+          "brier_score": 0.02263901026340678,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7729618163054696,
+          "physical_threshold_precision": 0.8019271948608137,
+          "physical_threshold_recall": 0.7460159362549801,
+          "predicted_failure_prevalence": 0.06756365740740741,
+          "recall_at_true_prevalence": 0.7768924302788844
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9100553452202385,
+          "brier_score": 0.01821419038135272,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.818825910931174,
+          "physical_threshold_precision": 0.8323045267489712,
+          "physical_threshold_recall": 0.8057768924302788,
+          "predicted_failure_prevalence": 0.0703125,
+          "recall_at_true_prevalence": 0.8276892430278885
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9154260868564316,
+          "brier_score": 0.017980476533423,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.8342351205115592,
+          "physical_threshold_precision": 0.8241010689990281,
+          "physical_threshold_recall": 0.8446215139442231,
+          "predicted_failure_prevalence": 0.0744357638888889,
+          "recall_at_true_prevalence": 0.8386454183266933
+        },
+        "random_continuation": {
+          "average_precision": 0.8706535605201104,
+          "brier_score": 0.022019029185926,
+          "failure_prevalence": 0.07262731481481481,
+          "physical_threshold_f1": 0.7704239917269907,
+          "physical_threshold_precision": 0.8010752688172043,
+          "physical_threshold_recall": 0.7420318725099602,
+          "predicted_failure_prevalence": 0.06727430555555555,
+          "recall_at_true_prevalence": 0.7828685258964143
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 364000000,
+      "repeat": 8
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.1133574619104505,
+        "normal_stress_path_scale": 1.0053304744494276,
+        "pressure_amplitude_scale": 1.0843830032754567,
+        "shear_relaxation_fraction": 0.5367396464553533,
+        "shear_stress_path_scale": 0.8261018174911581,
+        "stress_transition_scale": 0.9456758821600861,
+        "stress_transition_width_mpa": 1.132801969905369
+      },
+      "instance_seed": 2110009,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8375180724589025,
+          "brier_score": 0.023323683727916194,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7649918962722853,
+          "physical_threshold_precision": 0.815668202764977,
+          "physical_threshold_recall": 0.7202441505595117,
+          "predicted_failure_prevalence": 0.06278935185185185,
+          "recall_at_true_prevalence": 0.7761953204476093
+        },
+        "factor_sur": {
+          "average_precision": 0.850388013354301,
+          "brier_score": 0.023085231003409132,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7688229056203605,
+          "physical_threshold_precision": 0.8028792912513842,
+          "physical_threshold_recall": 0.7375381485249237,
+          "predicted_failure_prevalence": 0.06532118055555555,
+          "recall_at_true_prevalence": 0.775178026449644
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8493406542642444,
+          "brier_score": 0.023290221429540788,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7537796976241901,
+          "physical_threshold_precision": 0.8032220943613348,
+          "physical_threshold_recall": 0.7100712105798576,
+          "predicted_failure_prevalence": 0.06286168981481481,
+          "recall_at_true_prevalence": 0.7700915564598169
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8591356145839257,
+          "brier_score": 0.02242249661610258,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7652081109925293,
+          "physical_threshold_precision": 0.8047138047138047,
+          "physical_threshold_recall": 0.7293997965412004,
+          "predicted_failure_prevalence": 0.064453125,
+          "recall_at_true_prevalence": 0.7833163784333672
+        },
+        "random_continuation": {
+          "average_precision": 0.8376403014111452,
+          "brier_score": 0.024118760383263962,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7509062661833247,
+          "physical_threshold_precision": 0.7647679324894515,
+          "physical_threshold_recall": 0.7375381485249237,
+          "predicted_failure_prevalence": 0.0685763888888889,
+          "recall_at_true_prevalence": 0.7507629704984741
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 364500000,
+      "repeat": 9
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.1133574619104505,
+        "normal_stress_path_scale": 1.0053304744494276,
+        "pressure_amplitude_scale": 1.0843830032754567,
+        "shear_relaxation_fraction": 0.5367396464553533,
+        "shear_stress_path_scale": 0.8261018174911581,
+        "stress_transition_scale": 0.9456758821600861,
+        "stress_transition_width_mpa": 1.132801969905369
+      },
+      "instance_seed": 2110009,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8521073479932859,
+          "brier_score": 0.022038467000310785,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7818756585879874,
+          "physical_threshold_precision": 0.8109289617486338,
+          "physical_threshold_recall": 0.7548321464903357,
+          "predicted_failure_prevalence": 0.0661892361111111,
+          "recall_at_true_prevalence": 0.7833163784333672
+        },
+        "factor_sur": {
+          "average_precision": 0.8699877122580242,
+          "brier_score": 0.020980354169001073,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7799564270152506,
+          "physical_threshold_precision": 0.839390386869871,
+          "physical_threshold_recall": 0.728382502543235,
+          "predicted_failure_prevalence": 0.061704282407407406,
+          "recall_at_true_prevalence": 0.7924720244150559
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9150240063097737,
+          "brier_score": 0.017239883574746102,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.8232217573221758,
+          "physical_threshold_precision": 0.8471474703982778,
+          "physical_threshold_recall": 0.8006103763987793,
+          "predicted_failure_prevalence": 0.06720196759259259,
+          "recall_at_true_prevalence": 0.8280773143438453
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8912339166636889,
+          "brier_score": 0.020086668897594858,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7983104540654699,
+          "physical_threshold_precision": 0.8298572996706916,
+          "physical_threshold_recall": 0.7690742624618515,
+          "predicted_failure_prevalence": 0.06589988425925926,
+          "recall_at_true_prevalence": 0.8087487283825026
+        },
+        "random_continuation": {
+          "average_precision": 0.860369559054692,
+          "brier_score": 0.022679319640590268,
+          "failure_prevalence": 0.07110821759259259,
+          "physical_threshold_f1": 0.7729618163054695,
+          "physical_threshold_precision": 0.7842931937172775,
+          "physical_threshold_recall": 0.7619532044760936,
+          "predicted_failure_prevalence": 0.06908275462962964,
+          "recall_at_true_prevalence": 0.7782299084435402
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 364500000,
+      "repeat": 9
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.1249254502669275,
+        "normal_stress_path_scale": 1.0045419119744525,
+        "pressure_amplitude_scale": 0.9518686202431096,
+        "shear_relaxation_fraction": 0.351059883690338,
+        "shear_stress_path_scale": 0.8186852940303079,
+        "stress_transition_scale": 0.852756791429964,
+        "stress_transition_width_mpa": 0.7569928315475379
+      },
+      "instance_seed": 2110010,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8228416513112504,
+          "brier_score": 0.02348321616051203,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.6860158311345647,
+          "physical_threshold_precision": 0.804953560371517,
+          "physical_threshold_recall": 0.5977011494252874,
+          "predicted_failure_prevalence": 0.04673032407407408,
+          "recall_at_true_prevalence": 0.7379310344827587
+        },
+        "factor_sur": {
+          "average_precision": 0.7969461818696808,
+          "brier_score": 0.024825207762514952,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.7054455445544554,
+          "physical_threshold_precision": 0.7640750670241286,
+          "physical_threshold_recall": 0.6551724137931034,
+          "predicted_failure_prevalence": 0.05396412037037037,
+          "recall_at_true_prevalence": 0.732183908045977
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8497271540668849,
+          "brier_score": 0.021025690669140232,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.7459119496855346,
+          "physical_threshold_precision": 0.8236111111111111,
+          "physical_threshold_recall": 0.6816091954022988,
+          "predicted_failure_prevalence": 0.052083333333333336,
+          "recall_at_true_prevalence": 0.7701149425287356
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8565755366655966,
+          "brier_score": 0.020422372439250488,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.7616707616707616,
+          "physical_threshold_precision": 0.8179419525065963,
+          "physical_threshold_recall": 0.7126436781609196,
+          "predicted_failure_prevalence": 0.05483217592592592,
+          "recall_at_true_prevalence": 0.774712643678161
+        },
+        "random_continuation": {
+          "average_precision": 0.836197334899245,
+          "brier_score": 0.023508253589113466,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.6823529411764706,
+          "physical_threshold_precision": 0.8573913043478261,
+          "physical_threshold_recall": 0.5666666666666667,
+          "predicted_failure_prevalence": 0.041594328703703706,
+          "recall_at_true_prevalence": 0.7482758620689656
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 365000000,
+      "repeat": 10
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.1249254502669275,
+        "normal_stress_path_scale": 1.0045419119744525,
+        "pressure_amplitude_scale": 0.9518686202431096,
+        "shear_relaxation_fraction": 0.351059883690338,
+        "shear_stress_path_scale": 0.8186852940303079,
+        "stress_transition_scale": 0.852756791429964,
+        "stress_transition_width_mpa": 0.7569928315475379
+      },
+      "instance_seed": 2110010,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8234436549803348,
+          "brier_score": 0.023339969336674128,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.7011118378024853,
+          "physical_threshold_precision": 0.8133535660091047,
+          "physical_threshold_recall": 0.6160919540229886,
+          "predicted_failure_prevalence": 0.047670717592592594,
+          "recall_at_true_prevalence": 0.7402298850574712
+        },
+        "factor_sur": {
+          "average_precision": 0.8573592488246986,
+          "brier_score": 0.020496008015658634,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.7576499388004896,
+          "physical_threshold_precision": 0.8102094240837696,
+          "physical_threshold_recall": 0.7114942528735633,
+          "predicted_failure_prevalence": 0.055266203703703706,
+          "recall_at_true_prevalence": 0.7724137931034483
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9181047839695572,
+          "brier_score": 0.015438708453457807,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.8195937873357227,
+          "physical_threshold_precision": 0.8532338308457711,
+          "physical_threshold_recall": 0.7885057471264367,
+          "predicted_failure_prevalence": 0.058159722222222224,
+          "recall_at_true_prevalence": 0.828735632183908
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8994307239498123,
+          "brier_score": 0.017893901347959637,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.8011661807580175,
+          "physical_threshold_precision": 0.8130177514792899,
+          "physical_threshold_recall": 0.7896551724137931,
+          "predicted_failure_prevalence": 0.061125578703703706,
+          "recall_at_true_prevalence": 0.8022988505747126
+        },
+        "random_continuation": {
+          "average_precision": 0.8477661283155975,
+          "brier_score": 0.021283502764247224,
+          "failure_prevalence": 0.06293402777777778,
+          "physical_threshold_f1": 0.7572115384615384,
+          "physical_threshold_precision": 0.7934508816120907,
+          "physical_threshold_recall": 0.7241379310344828,
+          "predicted_failure_prevalence": 0.057436342592592594,
+          "recall_at_true_prevalence": 0.7586206896551724
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 365000000,
+      "repeat": 10
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0692475534710568,
+        "normal_stress_path_scale": 0.8610583290237209,
+        "pressure_amplitude_scale": 0.967782948672573,
+        "shear_relaxation_fraction": 0.35611148657918706,
+        "shear_stress_path_scale": 0.9603664415943983,
+        "stress_transition_scale": 0.9083534868515337,
+        "stress_transition_width_mpa": 1.3806479650409178
+      },
+      "instance_seed": 2110011,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8395128309796259,
+          "brier_score": 0.023474073312528227,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.6978832584990379,
+          "physical_threshold_precision": 0.8460342146189735,
+          "physical_threshold_recall": 0.5938864628820961,
+          "predicted_failure_prevalence": 0.04651331018518518,
+          "recall_at_true_prevalence": 0.7587336244541485
+        },
+        "factor_sur": {
+          "average_precision": 0.8316941475268399,
+          "brier_score": 0.022835028757727752,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.7472779369627508,
+          "physical_threshold_precision": 0.7864897466827503,
+          "physical_threshold_recall": 0.7117903930131004,
+          "predicted_failure_prevalence": 0.059968171296296294,
+          "recall_at_true_prevalence": 0.7641921397379913
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.86229192459942,
+          "brier_score": 0.02117613808195702,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.7552766685681688,
+          "physical_threshold_precision": 0.7909199522102748,
+          "physical_threshold_recall": 0.722707423580786,
+          "predicted_failure_prevalence": 0.060546875,
+          "recall_at_true_prevalence": 0.769650655021834
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8446379542466641,
+          "brier_score": 0.02312403965470277,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.7547974413646056,
+          "physical_threshold_precision": 0.7375,
+          "physical_threshold_recall": 0.7729257641921398,
+          "predicted_failure_prevalence": 0.06944444444444445,
+          "recall_at_true_prevalence": 0.7510917030567685
+        },
+        "random_continuation": {
+          "average_precision": 0.8139906842096918,
+          "brier_score": 0.025060904372806562,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.689908256880734,
+          "physical_threshold_precision": 0.7844228094575799,
+          "physical_threshold_recall": 0.6157205240174672,
+          "predicted_failure_prevalence": 0.05201099537037037,
+          "recall_at_true_prevalence": 0.7281659388646288
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 365500000,
+      "repeat": 11
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0692475534710568,
+        "normal_stress_path_scale": 0.8610583290237209,
+        "pressure_amplitude_scale": 0.967782948672573,
+        "shear_relaxation_fraction": 0.35611148657918706,
+        "shear_stress_path_scale": 0.9603664415943983,
+        "stress_transition_scale": 0.9083534868515337,
+        "stress_transition_width_mpa": 1.3806479650409178
+      },
+      "instance_seed": 2110011,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8636905390601229,
+          "brier_score": 0.0208196611830843,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.7643742953776775,
+          "physical_threshold_precision": 0.7902097902097902,
+          "physical_threshold_recall": 0.740174672489083,
+          "predicted_failure_prevalence": 0.062065972222222224,
+          "recall_at_true_prevalence": 0.7707423580786026
+        },
+        "factor_sur": {
+          "average_precision": 0.8645170888586606,
+          "brier_score": 0.021075328205439562,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.7769703745108998,
+          "physical_threshold_precision": 0.7961053837342497,
+          "physical_threshold_recall": 0.7587336244541485,
+          "predicted_failure_prevalence": 0.06315104166666667,
+          "recall_at_true_prevalence": 0.7794759825327511
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9195695279073146,
+          "brier_score": 0.015794873143014847,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.8270925110132158,
+          "physical_threshold_precision": 0.8344444444444444,
+          "physical_threshold_recall": 0.8198689956331878,
+          "predicted_failure_prevalence": 0.06510416666666667,
+          "recall_at_true_prevalence": 0.8275109170305677
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9046995766627939,
+          "brier_score": 0.017248920430791834,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.8234031132581856,
+          "physical_threshold_precision": 0.8099260823653643,
+          "physical_threshold_recall": 0.8373362445414847,
+          "predicted_failure_prevalence": 0.06850405092592593,
+          "recall_at_true_prevalence": 0.8198689956331878
+        },
+        "random_continuation": {
+          "average_precision": 0.854275833332265,
+          "brier_score": 0.021900370243146453,
+          "failure_prevalence": 0.06626157407407407,
+          "physical_threshold_f1": 0.7628415300546447,
+          "physical_threshold_precision": 0.7636761487964989,
+          "physical_threshold_recall": 0.7620087336244541,
+          "predicted_failure_prevalence": 0.06611689814814815,
+          "recall_at_true_prevalence": 0.7620087336244541
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 365500000,
+      "repeat": 11
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.998701738523611,
+        "normal_stress_path_scale": 1.0148811218423144,
+        "pressure_amplitude_scale": 1.099066462227019,
+        "shear_relaxation_fraction": 0.43795153025501365,
+        "shear_stress_path_scale": 0.805896578655729,
+        "stress_transition_scale": 0.9547951234838338,
+        "stress_transition_width_mpa": 1.3273728804586162
+      },
+      "instance_seed": 2110012,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8358800373450277,
+          "brier_score": 0.02410442382798818,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.729490022172949,
+          "physical_threshold_precision": 0.7842669845053635,
+          "physical_threshold_recall": 0.6818652849740933,
+          "predicted_failure_prevalence": 0.06069155092592592,
+          "recall_at_true_prevalence": 0.7492227979274612
+        },
+        "factor_sur": {
+          "average_precision": 0.8287580517514082,
+          "brier_score": 0.025329114076297638,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.7209175314036046,
+          "physical_threshold_precision": 0.7621247113163973,
+          "physical_threshold_recall": 0.6839378238341969,
+          "predicted_failure_prevalence": 0.06264467592592593,
+          "recall_at_true_prevalence": 0.738860103626943
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8735477418800823,
+          "brier_score": 0.021061528329540977,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.7794432548179872,
+          "physical_threshold_precision": 0.8062015503875969,
+          "physical_threshold_recall": 0.7544041450777202,
+          "predicted_failure_prevalence": 0.06532118055555555,
+          "recall_at_true_prevalence": 0.7844559585492228
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8493505686934694,
+          "brier_score": 0.023866249294176602,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.7618069815195071,
+          "physical_threshold_precision": 0.7548321464903357,
+          "physical_threshold_recall": 0.7689119170984456,
+          "predicted_failure_prevalence": 0.07110821759259259,
+          "recall_at_true_prevalence": 0.7616580310880829
+        },
+        "random_continuation": {
+          "average_precision": 0.8302547367802584,
+          "brier_score": 0.024708706105372482,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.729967069154775,
+          "physical_threshold_precision": 0.7759626604434072,
+          "physical_threshold_recall": 0.689119170984456,
+          "predicted_failure_prevalence": 0.06199363425925926,
+          "recall_at_true_prevalence": 0.7471502590673575
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 366000000,
+      "repeat": 12
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.998701738523611,
+        "normal_stress_path_scale": 1.0148811218423144,
+        "pressure_amplitude_scale": 1.099066462227019,
+        "shear_relaxation_fraction": 0.43795153025501365,
+        "shear_stress_path_scale": 0.805896578655729,
+        "stress_transition_scale": 0.9547951234838338,
+        "stress_transition_width_mpa": 1.3273728804586162
+      },
+      "instance_seed": 2110012,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8531372532807092,
+          "brier_score": 0.023052749629781884,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.7416481069042317,
+          "physical_threshold_precision": 0.8014440433212996,
+          "physical_threshold_recall": 0.6901554404145078,
+          "predicted_failure_prevalence": 0.060112847222222224,
+          "recall_at_true_prevalence": 0.7606217616580311
+        },
+        "factor_sur": {
+          "average_precision": 0.8832472895397423,
+          "brier_score": 0.019780300468214572,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.7895855472901169,
+          "physical_threshold_precision": 0.8102508178844057,
+          "physical_threshold_recall": 0.7699481865284974,
+          "predicted_failure_prevalence": 0.06633391203703703,
+          "recall_at_true_prevalence": 0.7937823834196891
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9243333374554141,
+          "brier_score": 0.016286194265685713,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.8237769594950027,
+          "physical_threshold_precision": 0.8365384615384616,
+          "physical_threshold_recall": 0.81139896373057,
+          "predicted_failure_prevalence": 0.06770833333333333,
+          "recall_at_true_prevalence": 0.8269430051813471
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8977728728010801,
+          "brier_score": 0.019172481843855536,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.811789038262668,
+          "physical_threshold_precision": 0.8101135190918473,
+          "physical_threshold_recall": 0.8134715025906736,
+          "predicted_failure_prevalence": 0.0700954861111111,
+          "recall_at_true_prevalence": 0.8103626943005181
+        },
+        "random_continuation": {
+          "average_precision": 0.8370140032711291,
+          "brier_score": 0.024328886080119426,
+          "failure_prevalence": 0.06980613425925926,
+          "physical_threshold_f1": 0.751463544438531,
+          "physical_threshold_precision": 0.7724288840262582,
+          "physical_threshold_recall": 0.7316062176165803,
+          "predicted_failure_prevalence": 0.06611689814814815,
+          "recall_at_true_prevalence": 0.7544041450777202
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 366000000,
+      "repeat": 12
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.1476705205667725,
+        "normal_stress_path_scale": 0.919001716444968,
+        "pressure_amplitude_scale": 1.0376861551317393,
+        "shear_relaxation_fraction": 0.44849661904411803,
+        "shear_stress_path_scale": 0.985311246168563,
+        "stress_transition_scale": 0.932965417266238,
+        "stress_transition_width_mpa": 1.462304177084252
+      },
+      "instance_seed": 2110013,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8388329724834056,
+          "brier_score": 0.024355459009062427,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.7238204833141543,
+          "physical_threshold_precision": 0.8168831168831169,
+          "physical_threshold_recall": 0.6497933884297521,
+          "predicted_failure_prevalence": 0.05570023148148148,
+          "recall_at_true_prevalence": 0.7603305785123967
+        },
+        "factor_sur": {
+          "average_precision": 0.8512191882186028,
+          "brier_score": 0.022577736794521592,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.7711229946524065,
+          "physical_threshold_precision": 0.7993348115299335,
+          "physical_threshold_recall": 0.7448347107438017,
+          "predicted_failure_prevalence": 0.06524884259259259,
+          "recall_at_true_prevalence": 0.7727272727272727
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.865111832189979,
+          "brier_score": 0.02267844290415114,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.7780548628428928,
+          "physical_threshold_precision": 0.7521697203471552,
+          "physical_threshold_recall": 0.8057851239669421,
+          "predicted_failure_prevalence": 0.07501446759259259,
+          "recall_at_true_prevalence": 0.7706611570247934
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8737386462976982,
+          "brier_score": 0.02144102262970167,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.7898218829516539,
+          "physical_threshold_precision": 0.7783350050150452,
+          "physical_threshold_recall": 0.8016528925619835,
+          "predicted_failure_prevalence": 0.07212094907407407,
+          "recall_at_true_prevalence": 0.7851239669421488
+        },
+        "random_continuation": {
+          "average_precision": 0.8628049824741628,
+          "brier_score": 0.022279621532296883,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.7576099210822999,
+          "physical_threshold_precision": 0.8337468982630273,
+          "physical_threshold_recall": 0.6942148760330579,
+          "predicted_failure_prevalence": 0.05830439814814815,
+          "recall_at_true_prevalence": 0.7737603305785123
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 366500000,
+      "repeat": 13
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.1476705205667725,
+        "normal_stress_path_scale": 0.919001716444968,
+        "pressure_amplitude_scale": 1.0376861551317393,
+        "shear_relaxation_fraction": 0.44849661904411803,
+        "shear_stress_path_scale": 0.985311246168563,
+        "stress_transition_scale": 0.932965417266238,
+        "stress_transition_width_mpa": 1.462304177084252
+      },
+      "instance_seed": 2110013,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8606582836360847,
+          "brier_score": 0.023053804546442166,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.7372685185185186,
+          "physical_threshold_precision": 0.8381578947368421,
+          "physical_threshold_recall": 0.6580578512396694,
+          "predicted_failure_prevalence": 0.05497685185185185,
+          "recall_at_true_prevalence": 0.7665289256198347
+        },
+        "factor_sur": {
+          "average_precision": 0.8760955435264868,
+          "brier_score": 0.020930763535823134,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.7754886423666139,
+          "physical_threshold_precision": 0.7935135135135135,
+          "physical_threshold_recall": 0.7582644628099173,
+          "predicted_failure_prevalence": 0.06691261574074074,
+          "recall_at_true_prevalence": 0.7861570247933884
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9284105464473758,
+          "brier_score": 0.01570755761831012,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.8430962343096233,
+          "physical_threshold_precision": 0.8538135593220338,
+          "physical_threshold_recall": 0.8326446280991735,
+          "predicted_failure_prevalence": 0.06828703703703703,
+          "recall_at_true_prevalence": 0.8429752066115702
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9244678702597815,
+          "brier_score": 0.015849729185535896,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.8380755302638386,
+          "physical_threshold_precision": 0.8393782383419689,
+          "physical_threshold_recall": 0.8367768595041323,
+          "predicted_failure_prevalence": 0.06980613425925926,
+          "recall_at_true_prevalence": 0.8367768595041323
+        },
+        "random_continuation": {
+          "average_precision": 0.8962712359612217,
+          "brier_score": 0.01891059849416676,
+          "failure_prevalence": 0.07002314814814815,
+          "physical_threshold_f1": 0.8044397463002113,
+          "physical_threshold_precision": 0.8235930735930735,
+          "physical_threshold_recall": 0.7861570247933884,
+          "predicted_failure_prevalence": 0.06684027777777778,
+          "recall_at_true_prevalence": 0.8119834710743802
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 366500000,
+      "repeat": 13
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.043257835435214,
+        "normal_stress_path_scale": 1.0526267611058682,
+        "pressure_amplitude_scale": 1.068864688646351,
+        "shear_relaxation_fraction": 0.5935251935367785,
+        "shear_stress_path_scale": 1.0112751048786275,
+        "stress_transition_scale": 1.061509828953214,
+        "stress_transition_width_mpa": 1.4509066162235902
+      },
+      "instance_seed": 2110014,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8149377292091863,
+          "brier_score": 0.027908330851474723,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.6875712656784493,
+          "physical_threshold_precision": 0.8115746971736204,
+          "physical_threshold_recall": 0.5964391691394659,
+          "predicted_failure_prevalence": 0.05374710648148148,
+          "recall_at_true_prevalence": 0.7250247279920871
+        },
+        "factor_sur": {
+          "average_precision": 0.8712619920220926,
+          "brier_score": 0.02206851310297588,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.7776628748707342,
+          "physical_threshold_precision": 0.8147345612134345,
+          "physical_threshold_recall": 0.7438180019782393,
+          "predicted_failure_prevalence": 0.06676793981481481,
+          "recall_at_true_prevalence": 0.7883283877349159
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8872644165139828,
+          "brier_score": 0.020163121229731344,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.7970557308096741,
+          "physical_threshold_precision": 0.8507295173961841,
+          "physical_threshold_recall": 0.7497527200791295,
+          "predicted_failure_prevalence": 0.064453125,
+          "recall_at_true_prevalence": 0.8140454995054401
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8822735066399582,
+          "brier_score": 0.020915804758745125,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.7840670859538784,
+          "physical_threshold_precision": 0.8338907469342252,
+          "physical_threshold_recall": 0.7398615232443125,
+          "predicted_failure_prevalence": 0.06488715277777778,
+          "recall_at_true_prevalence": 0.7962413452027696
+        },
+        "random_continuation": {
+          "average_precision": 0.8608051216155062,
+          "brier_score": 0.0233998633318123,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.7737801872843766,
+          "physical_threshold_precision": 0.7711198428290766,
+          "physical_threshold_recall": 0.7764589515331355,
+          "predicted_failure_prevalence": 0.0736400462962963,
+          "recall_at_true_prevalence": 0.7744807121661721
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 367000000,
+      "repeat": 14
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.043257835435214,
+        "normal_stress_path_scale": 1.0526267611058682,
+        "pressure_amplitude_scale": 1.068864688646351,
+        "shear_relaxation_fraction": 0.5935251935367785,
+        "shear_stress_path_scale": 1.0112751048786275,
+        "stress_transition_scale": 1.061509828953214,
+        "stress_transition_width_mpa": 1.4509066162235902
+      },
+      "instance_seed": 2110014,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8651061266331876,
+          "brier_score": 0.023309815456253182,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.7467672413793103,
+          "physical_threshold_precision": 0.8201183431952662,
+          "physical_threshold_recall": 0.685459940652819,
+          "predicted_failure_prevalence": 0.061125578703703706,
+          "recall_at_true_prevalence": 0.7744807121661721
+        },
+        "factor_sur": {
+          "average_precision": 0.8794554244722161,
+          "brier_score": 0.021157666744843536,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.7919876733436056,
+          "physical_threshold_precision": 0.8237179487179487,
+          "physical_threshold_recall": 0.7626112759643917,
+          "predicted_failure_prevalence": 0.06770833333333333,
+          "recall_at_true_prevalence": 0.798219584569733
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9056910643069568,
+          "brier_score": 0.018964511106230875,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.8099260823653642,
+          "physical_threshold_precision": 0.8686296715741789,
+          "physical_threshold_recall": 0.7586547972304649,
+          "predicted_failure_prevalence": 0.0638744212962963,
+          "recall_at_true_prevalence": 0.8249258160237388
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9115171814468316,
+          "brier_score": 0.01830954688964059,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.8225238813474107,
+          "physical_threshold_precision": 0.83640081799591,
+          "physical_threshold_recall": 0.8090999010880316,
+          "predicted_failure_prevalence": 0.07074652777777778,
+          "recall_at_true_prevalence": 0.8259149357072205
+        },
+        "random_continuation": {
+          "average_precision": 0.8583298570276146,
+          "brier_score": 0.024081404315676742,
+          "failure_prevalence": 0.07313368055555555,
+          "physical_threshold_f1": 0.7762470308788598,
+          "physical_threshold_precision": 0.746800731261426,
+          "physical_threshold_recall": 0.80811078140455,
+          "predicted_failure_prevalence": 0.07913773148148148,
+          "recall_at_true_prevalence": 0.7774480712166172
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 367000000,
+      "repeat": 14
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8987553420770107,
+        "normal_stress_path_scale": 0.9075411691527275,
+        "pressure_amplitude_scale": 0.9893328812828139,
+        "shear_relaxation_fraction": 0.5842404932696305,
+        "shear_stress_path_scale": 0.9683362345060251,
+        "stress_transition_scale": 0.9224002327620014,
+        "stress_transition_width_mpa": 0.7915666248928185
+      },
+      "instance_seed": 2110015,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8277334322641702,
+          "brier_score": 0.02454176003710448,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.743013698630137,
+          "physical_threshold_precision": 0.7838150289017342,
+          "physical_threshold_recall": 0.70625,
+          "predicted_failure_prevalence": 0.06257233796296297,
+          "recall_at_true_prevalence": 0.74375
+        },
+        "factor_sur": {
+          "average_precision": 0.842855437967624,
+          "brier_score": 0.02366343041109171,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.7279029462738301,
+          "physical_threshold_precision": 0.8171206225680934,
+          "physical_threshold_recall": 0.65625,
+          "predicted_failure_prevalence": 0.05577256944444445,
+          "recall_at_true_prevalence": 0.7614583333333333
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8534441586594899,
+          "brier_score": 0.022831571659953347,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.7527593818984549,
+          "physical_threshold_precision": 0.8004694835680751,
+          "physical_threshold_recall": 0.7104166666666667,
+          "predicted_failure_prevalence": 0.06163194444444445,
+          "recall_at_true_prevalence": 0.765625
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8678911188675547,
+          "brier_score": 0.021449764918519236,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.7699836867862969,
+          "physical_threshold_precision": 0.8054607508532423,
+          "physical_threshold_recall": 0.7375,
+          "predicted_failure_prevalence": 0.06358506944444445,
+          "recall_at_true_prevalence": 0.7802083333333333
+        },
+        "random_continuation": {
+          "average_precision": 0.8032387522177987,
+          "brier_score": 0.02712764346729807,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.6897374701670643,
+          "physical_threshold_precision": 0.8072625698324022,
+          "physical_threshold_recall": 0.6020833333333333,
+          "predicted_failure_prevalence": 0.05179398148148148,
+          "recall_at_true_prevalence": 0.7322916666666667
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 367500000,
+      "repeat": 15
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8987553420770107,
+        "normal_stress_path_scale": 0.9075411691527275,
+        "pressure_amplitude_scale": 0.9893328812828139,
+        "shear_relaxation_fraction": 0.5842404932696305,
+        "shear_stress_path_scale": 0.9683362345060251,
+        "stress_transition_scale": 0.9224002327620014,
+        "stress_transition_width_mpa": 0.7915666248928185
+      },
+      "instance_seed": 2110015,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8731867570039876,
+          "brier_score": 0.021206402565369875,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.7865168539325842,
+          "physical_threshold_precision": 0.8085808580858086,
+          "physical_threshold_recall": 0.765625,
+          "predicted_failure_prevalence": 0.06575520833333333,
+          "recall_at_true_prevalence": 0.7822916666666667
+        },
+        "factor_sur": {
+          "average_precision": 0.9015026736020874,
+          "brier_score": 0.01843144044852422,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.8129910948140389,
+          "physical_threshold_precision": 0.8177028451001054,
+          "physical_threshold_recall": 0.8083333333333333,
+          "predicted_failure_prevalence": 0.06864872685185185,
+          "recall_at_true_prevalence": 0.8145833333333333
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9197825535994194,
+          "brier_score": 0.01630127848440459,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.8344791115811739,
+          "physical_threshold_precision": 0.8474758324382384,
+          "physical_threshold_recall": 0.821875,
+          "predicted_failure_prevalence": 0.06734664351851852,
+          "recall_at_true_prevalence": 0.8364583333333333
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9083922695474788,
+          "brier_score": 0.018127280747480715,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.8129994672349493,
+          "physical_threshold_precision": 0.8320610687022901,
+          "physical_threshold_recall": 0.7947916666666667,
+          "predicted_failure_prevalence": 0.06633391203703703,
+          "recall_at_true_prevalence": 0.8177083333333334
+        },
+        "random_continuation": {
+          "average_precision": 0.8593629020477503,
+          "brier_score": 0.02231345905914271,
+          "failure_prevalence": 0.06944444444444445,
+          "physical_threshold_f1": 0.758845944474687,
+          "physical_threshold_precision": 0.7947548460661346,
+          "physical_threshold_recall": 0.7260416666666667,
+          "predicted_failure_prevalence": 0.06344039351851852,
+          "recall_at_true_prevalence": 0.7677083333333333
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 367500000,
+      "repeat": 15
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0761615998690148,
+        "normal_stress_path_scale": 1.1165680985551745,
+        "pressure_amplitude_scale": 0.9162097427661979,
+        "shear_relaxation_fraction": 0.5952395739498223,
+        "shear_stress_path_scale": 1.0553574388168898,
+        "stress_transition_scale": 0.9627771497747714,
+        "stress_transition_width_mpa": 1.031815883451141
+      },
+      "instance_seed": 2110016,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.7721811567425619,
+          "brier_score": 0.028212322993278968,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.599568655643422,
+          "physical_threshold_precision": 0.8290258449304175,
+          "physical_threshold_recall": 0.46959459459459457,
+          "predicted_failure_prevalence": 0.03638599537037037,
+          "recall_at_true_prevalence": 0.704954954954955
+        },
+        "factor_sur": {
+          "average_precision": 0.8161288572961203,
+          "brier_score": 0.024718469649543776,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.6753755715218812,
+          "physical_threshold_precision": 0.8040435458786936,
+          "physical_threshold_recall": 0.5822072072072072,
+          "predicted_failure_prevalence": 0.04651331018518518,
+          "recall_at_true_prevalence": 0.7286036036036037
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.866853956948451,
+          "brier_score": 0.019950381039368668,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.784045584045584,
+          "physical_threshold_precision": 0.7935409457900807,
+          "physical_threshold_recall": 0.7747747747747747,
+          "predicted_failure_prevalence": 0.0627170138888889,
+          "recall_at_true_prevalence": 0.786036036036036
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8278925981980415,
+          "brier_score": 0.02322340822862356,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.7450312322544009,
+          "physical_threshold_precision": 0.7514318442153494,
+          "physical_threshold_recall": 0.7387387387387387,
+          "predicted_failure_prevalence": 0.06315104166666667,
+          "recall_at_true_prevalence": 0.7488738738738738
+        },
+        "random_continuation": {
+          "average_precision": 0.824416446313651,
+          "brier_score": 0.02315763787914555,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.725925925925926,
+          "physical_threshold_precision": 0.8032786885245902,
+          "physical_threshold_recall": 0.6621621621621622,
+          "predicted_failure_prevalence": 0.05295138888888889,
+          "recall_at_true_prevalence": 0.7398648648648649
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 368000000,
+      "repeat": 16
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0761615998690148,
+        "normal_stress_path_scale": 1.1165680985551745,
+        "pressure_amplitude_scale": 0.9162097427661979,
+        "shear_relaxation_fraction": 0.5952395739498223,
+        "shear_stress_path_scale": 1.0553574388168898,
+        "stress_transition_scale": 0.9627771497747714,
+        "stress_transition_width_mpa": 1.031815883451141
+      },
+      "instance_seed": 2110016,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8537877251097564,
+          "brier_score": 0.021252498191315895,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.7462863933452168,
+          "physical_threshold_precision": 0.789937106918239,
+          "physical_threshold_recall": 0.7072072072072072,
+          "predicted_failure_prevalence": 0.05750868055555555,
+          "recall_at_true_prevalence": 0.7545045045045045
+        },
+        "factor_sur": {
+          "average_precision": 0.8608987944727468,
+          "brier_score": 0.021839084164781548,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.7275047862156988,
+          "physical_threshold_precision": 0.8394698085419735,
+          "physical_threshold_recall": 0.6418918918918919,
+          "predicted_failure_prevalence": 0.04911747685185185,
+          "recall_at_true_prevalence": 0.7680180180180181
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9143457589848235,
+          "brier_score": 0.015796621049355575,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.8360022087244617,
+          "physical_threshold_precision": 0.8201516793066089,
+          "physical_threshold_recall": 0.8524774774774775,
+          "predicted_failure_prevalence": 0.06676793981481481,
+          "recall_at_true_prevalence": 0.8378378378378378
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8984853121378805,
+          "brier_score": 0.01750203223840665,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.8161434977578474,
+          "physical_threshold_precision": 0.8125,
+          "physical_threshold_recall": 0.8198198198198198,
+          "predicted_failure_prevalence": 0.06481481481481481,
+          "recall_at_true_prevalence": 0.8186936936936937
+        },
+        "random_continuation": {
+          "average_precision": 0.8731009109030161,
+          "brier_score": 0.019366402062457617,
+          "failure_prevalence": 0.0642361111111111,
+          "physical_threshold_f1": 0.7732079905992949,
+          "physical_threshold_precision": 0.8083538083538083,
+          "physical_threshold_recall": 0.740990990990991,
+          "predicted_failure_prevalence": 0.05888310185185185,
+          "recall_at_true_prevalence": 0.7792792792792793
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 368000000,
+      "repeat": 16
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0407111405617817,
+        "normal_stress_path_scale": 0.8631863885419528,
+        "pressure_amplitude_scale": 1.0812660677151025,
+        "shear_relaxation_fraction": 0.4760257150510713,
+        "shear_stress_path_scale": 1.1939984546877263,
+        "stress_transition_scale": 0.94640510205622,
+        "stress_transition_width_mpa": 0.89853440093899
+      },
+      "instance_seed": 2110017,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8250401757988345,
+          "brier_score": 0.027732620374851358,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.745318352059925,
+          "physical_threshold_precision": 0.7418452935694315,
+          "physical_threshold_recall": 0.748824082784572,
+          "predicted_failure_prevalence": 0.07761863425925926,
+          "recall_at_true_prevalence": 0.7441204139228599
+        },
+        "factor_sur": {
+          "average_precision": 0.845811154618486,
+          "brier_score": 0.026568189173013228,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.7495446265938068,
+          "physical_threshold_precision": 0.7263901147396293,
+          "physical_threshold_recall": 0.7742238946378175,
+          "predicted_failure_prevalence": 0.08195891203703703,
+          "recall_at_true_prevalence": 0.753527751646284
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8825280426426749,
+          "brier_score": 0.02235680362489699,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.7862669245647969,
+          "physical_threshold_precision": 0.808955223880597,
+          "physical_threshold_recall": 0.7648165569143932,
+          "predicted_failure_prevalence": 0.07269965277777778,
+          "recall_at_true_prevalence": 0.7911571025399812
+        },
+        "minimal_active_u": {
+          "average_precision": 0.861460279476972,
+          "brier_score": 0.026370756843680798,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.773071778867588,
+          "physical_threshold_precision": 0.7347457627118644,
+          "physical_threshold_recall": 0.8156161806208843,
+          "predicted_failure_prevalence": 0.0853587962962963,
+          "recall_at_true_prevalence": 0.7676387582314205
+        },
+        "random_continuation": {
+          "average_precision": 0.8311128394199194,
+          "brier_score": 0.026540977345980953,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.7445255474452553,
+          "physical_threshold_precision": 0.7711693548387096,
+          "physical_threshold_recall": 0.7196613358419567,
+          "predicted_failure_prevalence": 0.07175925925925926,
+          "recall_at_true_prevalence": 0.7497648165569144
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 368500000,
+      "repeat": 17
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0407111405617817,
+        "normal_stress_path_scale": 0.8631863885419528,
+        "pressure_amplitude_scale": 1.0812660677151025,
+        "shear_relaxation_fraction": 0.4760257150510713,
+        "shear_stress_path_scale": 1.1939984546877263,
+        "stress_transition_scale": 0.94640510205622,
+        "stress_transition_width_mpa": 0.89853440093899
+      },
+      "instance_seed": 2110017,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.866478504280187,
+          "brier_score": 0.024474393191285918,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.7671627460393664,
+          "physical_threshold_precision": 0.7833333333333333,
+          "physical_threshold_recall": 0.7516462841015993,
+          "predicted_failure_prevalence": 0.07378472222222222,
+          "recall_at_true_prevalence": 0.768579492003763
+        },
+        "factor_sur": {
+          "average_precision": 0.8816640968228033,
+          "brier_score": 0.022471384145532187,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.7782217782217782,
+          "physical_threshold_precision": 0.8296059637912673,
+          "physical_threshold_recall": 0.7328316086547507,
+          "predicted_failure_prevalence": 0.06792534722222222,
+          "recall_at_true_prevalence": 0.7920978363123237
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9058621006134601,
+          "brier_score": 0.020242534033891094,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.8194247996228194,
+          "physical_threshold_precision": 0.8213610586011342,
+          "physical_threshold_recall": 0.8174976481655691,
+          "predicted_failure_prevalence": 0.07653356481481481,
+          "recall_at_true_prevalence": 0.8212605832549389
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9130528219209139,
+          "brier_score": 0.019249281560459627,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.8221268478779209,
+          "physical_threshold_precision": 0.8336557059961315,
+          "physical_threshold_recall": 0.8109125117591721,
+          "predicted_failure_prevalence": 0.0747974537037037,
+          "recall_at_true_prevalence": 0.8222013170272813
+        },
+        "random_continuation": {
+          "average_precision": 0.8713801749263465,
+          "brier_score": 0.023547541810502073,
+          "failure_prevalence": 0.07689525462962964,
+          "physical_threshold_f1": 0.7712355212355212,
+          "physical_threshold_precision": 0.7918731417244796,
+          "physical_threshold_recall": 0.7516462841015993,
+          "predicted_failure_prevalence": 0.07298900462962964,
+          "recall_at_true_prevalence": 0.779868297271872
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 368500000,
+      "repeat": 17
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.01967678925838,
+        "normal_stress_path_scale": 0.9016687314720317,
+        "pressure_amplitude_scale": 1.0986624847211368,
+        "shear_relaxation_fraction": 0.7033778073149561,
+        "shear_stress_path_scale": 0.9017585116810319,
+        "stress_transition_scale": 1.0364894460991187,
+        "stress_transition_width_mpa": 1.3369151706947722
+      },
+      "instance_seed": 2110018,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8574622670533285,
+          "brier_score": 0.02492969847320919,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.750121300339641,
+          "physical_threshold_precision": 0.7831813576494427,
+          "physical_threshold_recall": 0.7197392923649907,
+          "predicted_failure_prevalence": 0.07139756944444445,
+          "recall_at_true_prevalence": 0.7597765363128491
+        },
+        "factor_sur": {
+          "average_precision": 0.8769228397376837,
+          "brier_score": 0.02250551331687396,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.7939365229748934,
+          "physical_threshold_precision": 0.8081002892960463,
+          "physical_threshold_recall": 0.7802607076350093,
+          "predicted_failure_prevalence": 0.07501446759259259,
+          "recall_at_true_prevalence": 0.8016759776536313
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8706775515244891,
+          "brier_score": 0.02347433652913054,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.7714285714285715,
+          "physical_threshold_precision": 0.8190376569037657,
+          "physical_threshold_recall": 0.729050279329609,
+          "predicted_failure_prevalence": 0.06915509259259259,
+          "recall_at_true_prevalence": 0.7914338919925512
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8563267673064524,
+          "brier_score": 0.02440256736358526,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.7782546494992847,
+          "physical_threshold_precision": 0.7976539589442815,
+          "physical_threshold_recall": 0.7597765363128491,
+          "predicted_failure_prevalence": 0.0740017361111111,
+          "recall_at_true_prevalence": 0.7774674115456238
+        },
+        "random_continuation": {
+          "average_precision": 0.85878626745632,
+          "brier_score": 0.025077763896580653,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.7596972563859982,
+          "physical_threshold_precision": 0.7721153846153846,
+          "physical_threshold_recall": 0.7476722532588455,
+          "predicted_failure_prevalence": 0.07523148148148148,
+          "recall_at_true_prevalence": 0.7672253258845437
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 369000000,
+      "repeat": 18
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.01967678925838,
+        "normal_stress_path_scale": 0.9016687314720317,
+        "pressure_amplitude_scale": 1.0986624847211368,
+        "shear_relaxation_fraction": 0.7033778073149561,
+        "shear_stress_path_scale": 0.9017585116810319,
+        "stress_transition_scale": 1.0364894460991187,
+        "stress_transition_width_mpa": 1.3369151706947722
+      },
+      "instance_seed": 2110018,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8865221988236928,
+          "brier_score": 0.022081215538572584,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.7874251497005987,
+          "physical_threshold_precision": 0.8483870967741935,
+          "physical_threshold_recall": 0.7346368715083799,
+          "predicted_failure_prevalence": 0.06727430555555555,
+          "recall_at_true_prevalence": 0.7988826815642458
+        },
+        "factor_sur": {
+          "average_precision": 0.8920525296786884,
+          "brier_score": 0.021498621029095548,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.8001935171746491,
+          "physical_threshold_precision": 0.8328298086606244,
+          "physical_threshold_recall": 0.7700186219739292,
+          "predicted_failure_prevalence": 0.07183159722222222,
+          "recall_at_true_prevalence": 0.8072625698324022
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.930014663617759,
+          "brier_score": 0.017056733670091376,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.8474737845567206,
+          "physical_threshold_precision": 0.8681640625,
+          "physical_threshold_recall": 0.8277467411545624,
+          "predicted_failure_prevalence": 0.07407407407407407,
+          "recall_at_true_prevalence": 0.8482309124767226
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9279235350380687,
+          "brier_score": 0.017428152674855896,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.8434535104364327,
+          "physical_threshold_precision": 0.8597678916827853,
+          "physical_threshold_recall": 0.8277467411545624,
+          "predicted_failure_prevalence": 0.0747974537037037,
+          "recall_at_true_prevalence": 0.8445065176908753
+        },
+        "random_continuation": {
+          "average_precision": 0.88305584237954,
+          "brier_score": 0.022933841385638323,
+          "failure_prevalence": 0.07769097222222222,
+          "physical_threshold_f1": 0.7923471768548764,
+          "physical_threshold_precision": 0.794200187090739,
+          "physical_threshold_recall": 0.7905027932960894,
+          "predicted_failure_prevalence": 0.07732928240740741,
+          "recall_at_true_prevalence": 0.792364990689013
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 369000000,
+      "repeat": 18
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.997113676160232,
+        "normal_stress_path_scale": 1.1141229819393237,
+        "pressure_amplitude_scale": 0.9275249901180436,
+        "shear_relaxation_fraction": 0.6583605059980484,
+        "shear_stress_path_scale": 0.9877201101680367,
+        "stress_transition_scale": 1.0486583700701386,
+        "stress_transition_width_mpa": 1.4004925552968122
+      },
+      "instance_seed": 2110019,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8358527907722338,
+          "brier_score": 0.022818457548478346,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7203441917639828,
+          "physical_threshold_precision": 0.8027397260273973,
+          "physical_threshold_recall": 0.653288740245262,
+          "predicted_failure_prevalence": 0.052806712962962965,
+          "recall_at_true_prevalence": 0.7491638795986622
+        },
+        "factor_sur": {
+          "average_precision": 0.8299958112648312,
+          "brier_score": 0.02317200937124075,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7296650717703349,
+          "physical_threshold_precision": 0.7870967741935484,
+          "physical_threshold_recall": 0.6800445930880713,
+          "predicted_failure_prevalence": 0.056061921296296294,
+          "recall_at_true_prevalence": 0.7447045707915273
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.8540788096543206,
+          "brier_score": 0.021640494344603942,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7758904109589041,
+          "physical_threshold_precision": 0.7629310344827587,
+          "physical_threshold_recall": 0.7892976588628763,
+          "predicted_failure_prevalence": 0.06712962962962964,
+          "recall_at_true_prevalence": 0.7748049052396878
+        },
+        "minimal_active_u": {
+          "average_precision": 0.8546232783419133,
+          "brier_score": 0.02114848404938751,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7644341801385681,
+          "physical_threshold_precision": 0.792814371257485,
+          "physical_threshold_recall": 0.738015607580825,
+          "predicted_failure_prevalence": 0.06040219907407408,
+          "recall_at_true_prevalence": 0.7748049052396878
+        },
+        "random_continuation": {
+          "average_precision": 0.8264308535856387,
+          "brier_score": 0.02329574938601045,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7440785673021375,
+          "physical_threshold_precision": 0.7721822541966427,
+          "physical_threshold_recall": 0.717948717948718,
+          "predicted_failure_prevalence": 0.06032986111111111,
+          "recall_at_true_prevalence": 0.750278706800446
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 369500000,
+      "repeat": 19
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "candidate_count": 3456,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.997113676160232,
+        "normal_stress_path_scale": 1.1141229819393237,
+        "pressure_amplitude_scale": 0.9275249901180436,
+        "shear_relaxation_fraction": 0.6583605059980484,
+        "shear_stress_path_scale": 0.9877201101680367,
+        "stress_transition_scale": 1.0486583700701386,
+        "stress_transition_width_mpa": 1.4004925552968122
+      },
+      "instance_seed": 2110019,
+      "methods": {
+        "balanced_qmc": {
+          "average_precision": 0.8546283055860165,
+          "brier_score": 0.021380990380915635,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7610099823840281,
+          "physical_threshold_precision": 0.8039702233250621,
+          "physical_threshold_recall": 0.7224080267558528,
+          "predicted_failure_prevalence": 0.05830439814814815,
+          "recall_at_true_prevalence": 0.7658862876254181
+        },
+        "factor_sur": {
+          "average_precision": 0.8873042622066882,
+          "brier_score": 0.018451373135885272,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7999999999999999,
+          "physical_threshold_precision": 0.8359659781287971,
+          "physical_threshold_recall": 0.7670011148272018,
+          "predicted_failure_prevalence": 0.05953414351851852,
+          "recall_at_true_prevalence": 0.7993311036789298
+        },
+        "lvgp_active_u": {
+          "average_precision": 0.9231834197793067,
+          "brier_score": 0.015662844428416197,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.8358208955223881,
+          "physical_threshold_precision": 0.8289473684210527,
+          "physical_threshold_recall": 0.842809364548495,
+          "predicted_failure_prevalence": 0.06597222222222222,
+          "recall_at_true_prevalence": 0.8361204013377926
+        },
+        "minimal_active_u": {
+          "average_precision": 0.9216505445342575,
+          "brier_score": 0.015671298316116564,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.8325096101043383,
+          "physical_threshold_precision": 0.8203463203463204,
+          "physical_threshold_recall": 0.8450390189520625,
+          "predicted_failure_prevalence": 0.06684027777777778,
+          "recall_at_true_prevalence": 0.8361204013377926
+        },
+        "random_continuation": {
+          "average_precision": 0.8432191408832249,
+          "brier_score": 0.022647030624671896,
+          "failure_prevalence": 0.06488715277777778,
+          "physical_threshold_f1": 0.7425014148273911,
+          "physical_threshold_precision": 0.7540229885057471,
+          "physical_threshold_recall": 0.7313266443701226,
+          "predicted_failure_prevalence": 0.06293402777777778,
+          "recall_at_true_prevalence": 0.7491638795986622
+        }
+      },
+      "oracle_count": 13824,
+      "pool_skip": 369500000,
+      "repeat": 19
+    }
+  ],
+  "registry": {
+    "analysis": {
+      "bootstrap_resamples": 50000,
+      "bootstrap_seed": 20262801,
+      "holm_family": "eight minimal_active_u_minus_comparator average-precision contrasts",
+      "primary_budget": 150,
+      "primary_contrast": "minimal_active_u_minus_factor_sur_average_precision",
+      "sign_flip_permutations": 200000,
+      "test_seed": 20262802
+    },
+    "batch_size": 20,
+    "benchmarks": [
+      {
+        "hyperprior": "m1_hyperprior.yaml",
+        "instance_seed_base": 2100000,
+        "name": "M1"
+      },
+      {
+        "hyperprior": "m2_hyperprior.yaml",
+        "instance_seed_base": 2110000,
+        "name": "M2"
+      }
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "candidate_per_configuration": 64,
+    "configuration_count": 54,
+    "implementation_files": [
+      "experiments/threshold_independent_campaign_v2_tuning50.yaml",
+      "experiments/run_threshold_independent_campaign.py",
+      "experiments/merge_threshold_independent_campaign.py",
+      "experiments/registry_lock.py",
+      "experiments/m1_hyperprior.yaml",
+      "experiments/m2_hyperprior.yaml",
+      "experiments/run_pilot.py",
+      "experiments/run_factorial_ablation.py",
+      "src/paper1/acquisition.py",
+      "src/paper1/benchmark_instances.py",
+      "src/paper1/config_io.py",
+      "src/paper1/gmb.py",
+      "src/paper1/latent_gp.py",
+      "src/paper1/metrics.py",
+      "src/paper1/mixed_gp.py",
+      "src/paper1/qmc.py",
+      "src/paper1/reduced_model.py",
+      "src/paper1/scenario_generator.py",
+      "tests/test_threshold_independent_metrics.py"
+    ],
+    "initial_design_size": 90,
+    "instances_per_benchmark": 20,
+    "interpretation": {
+      "comparison_to_v1": "descriptive only; different instances, no pooling",
+      "motivating_results": [
+        "outputs/decorative_tuning_campaign_v1_results.json",
+        "outputs/minimal_method_campaign_v2_tuning50_results.json"
+      ],
+      "new_post_review_campaign": true,
+      "no_geological_validation_claim": true,
+      "scores_archived": true,
+      "tuning_replication_of": "experiments/threshold_independent_campaign_v1.yaml"
+    },
+    "likelihood_evaluation_budget": 50,
+    "methods": [
+      "minimal_active_u",
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "metrics": [
+      "average_precision",
+      "recall_at_true_prevalence",
+      "physical_threshold_recall",
+      "physical_threshold_precision",
+      "physical_threshold_f1",
+      "brier_score"
+    ],
+    "oracle_per_configuration": 256,
+    "pool_skip_base": 350000000,
+    "pool_stride": 500000,
+    "random_seed_base": 20262800,
+    "schema_version": "1.0.0",
+    "scope": "Threshold-independent validation of the harmonized minimal method -- replication with a 50-evaluation marginal-likelihood allowance for every GP on new instances",
+    "score_definition": "posterior failure probability Phi(-mu_g/sigma_g)",
+    "status": "frozen_tuning50_replication_before_execution",
+    "strict_initial_margin_epsilon_mpa": 1e-12,
+    "sur_validation_size": 128
+  },
+  "score_archive": {
+    "array_count": 840,
+    "path": "threshold_independent_campaign_v2_t50_m2_scores.npz",
+    "sha256": "55cbce6ca228064a96b735f436d34c34448c166c3c8f866df3b1843046956aae"
+  },
+  "status": "complete_threshold_independent_shard"
+}

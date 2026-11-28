@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_tuning50_replication_before_execution",
+  "scope": "N3 structural-coverage and GMB misspecification experiment -- replication with a 50-evaluation allowance on new instances",
+  "configuration_count": 54,
+  "benchmarks": [
+    {
+      "name": "M1",
+      "hyperprior": "m1_hyperprior.yaml",
+      "instance_seed_base": 2160000
+    },
+    {
+      "name": "M2",
+      "hyperprior": "m2_hyperprior.yaml",
+      "instance_seed_base": 2170000
+    }
+  ],
+  "instances_per_benchmark": 20,
+  "budgets": [
+    150,
+    300
+  ],
+  "initial_design_size": 90,
+  "batch_size": 20,
+  "candidate_per_configuration": 64,
+  "oracle_per_configuration": 256,
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "likelihood_evaluation_budget": 50,
+  "hidden_factor_index": 2,
+  "hidden_factor_name": "structural_continuity",
+  "decorative_factor_levels": 3,
+  "decorative_seed_base": 20263200,
+  "single_structure_identifier": "intermediate__proximal__single_planar__normal",
+  "arms": [
+    "complete_gmb",
+    "continuity_omitted",
+    "decorative_factor"
+  ],
+  "pool_skip_base": 410000000,
+  "pool_stride": 500000,
+  "analysis": {
+    "primary_budget": 150,
+    "primary_contrast": "complete_gmb_minus_continuity_omitted_recall",
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20263201,
+    "sign_flip_permutations": 200000,
+    "test_seed": 20263202
+  },
+  "interpretation": {
+    "single_structure_is_coverage_ceiling_not_budget_matched_gp": true,
+    "decorative_state_is_independent_of_forward_model": true,
+    "geological_validation_claim": false,
+    "tuning_replication_of": "experiments/gmb_necessity_campaign_v1.yaml",
+    "motivating_results": [
+      "outputs/decorative_tuning_campaign_v1_results.json",
+      "outputs/minimal_method_campaign_v2_tuning50_results.json"
+    ],
+    "comparison_to_v1": "descriptive only; different instances, no pooling"
+  },
+  "implementation_files": [
+    "experiments/gmb_necessity_campaign_v2_tuning50.yaml",
+    "experiments/run_gmb_necessity_campaign.py",
+    "experiments/merge_gmb_necessity_campaign.py",
+    "experiments/run_pilot.py",
+    "experiments/registry_lock.py",
+    "experiments/m1_hyperprior.yaml",
+    "experiments/m2_hyperprior.yaml",
+    "src/paper1/acquisition.py",
+    "src/paper1/benchmark_instances.py",
+    "src/paper1/config_io.py",
+    "src/paper1/gmb.py",
+    "src/paper1/metrics.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/qmc.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/scenario_generator.py"
+  ]
+}

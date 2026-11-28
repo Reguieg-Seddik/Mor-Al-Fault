@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_before_execution",
+  "scope": "Six-case OGS HYDRO_MECHANICS_WITH_LIE sentinel campaign over a reduced two-year horizon, compared with the reduced M0 benchmark at the same injection intensity",
+  "cases": [
+    "S1-007",
+    "S1-008",
+    "S1-025",
+    "S1-026",
+    "S1-043",
+    "S1-044"
+  ],
+  "case_selection_rule": "pre-existing frozen sentinel: one S1 consequence-blind case per hydraulic-architecture by stress-regime cell, restricted to proximal single-planar configurations; no reduced-model output used in selection",
+  "levels": {
+    "nominal": "manifest injection intensity",
+    "upper": "upper bound of the declared control range"
+  },
+  "upper_injection_mpa": 18.0,
+  "mesh_scale": 0.75,
+  "mesh_note": "production mesh scale of the 25-year S1-025 audit",
+  "ramp_seconds": 31557600.0,
+  "output_times_s": [
+    86400.0,
+    604800.0,
+    2592000.0,
+    7776000.0,
+    15552000.0,
+    31557600.0,
+    63115200.0
+  ],
+  "stage_repeats": [
+    16,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "time_grid_note": "first seven stages of the fine 25-year grid (twice the coarse grid that passed the development time-convergence probe after day one)",
+  "heterogeneous_materials": true,
+  "comparison": {
+    "ogs_quantity": "minimum Coulomb margin on the fault at the final output time (2 years)",
+    "reduced_quantity": "M0 scenario-level margin at the same injection intensity",
+    "reported": [
+      "sign agreement (reactivated versus stable) over the 12 runs",
+      "Spearman rank correlation of margins",
+      "OGS minus M0 margin per run",
+      "maximum fault pressure increase OGS versus M0"
+    ],
+    "time_grid_reference_check": "S1-025 nominal at 1 and 2 years versus the existing 168-step production-mesh 25-year run at the same times"
+  },
+  "interpretation": {
+    "role": "numerical consistency check of the reduced benchmark physics on six single-planar configurations; not geological validation, not multi-geometry transfer, not a test of M1/M2 regimes",
+    "acceptance_thresholds": "none; descriptive comparison"
+  },
+  "implementation_files": [
+    "experiments/ogs_sentinel_campaign_v1.yaml",
+    "experiments/run_ogs_sentinel_campaign.py",
+    "experiments/build_ogs_sentinel_dryrun.py",
+    "experiments/analyze_ogs_long_horizon.py",
+    "experiments/analyze_ogs_sentinel_dryrun.py",
+    "experiments/analyze_ogs_stress_projection.py",
+    "experiments/registry_lock.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/gmb.py",
+    "src/paper1/config_io.py",
+    "numerical_gate/ogs_sentinel_manifest.csv",
+    "numerical_gate/ogs_sentinel_baseline_v0.json"
+  ]
+}

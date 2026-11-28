@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_low_prevalence_before_execution",
+  "scope": "Harmonized five-method comparison (50 evaluations) with the stricter failure event g <= -2.0 MPa (pronounced reactivation), giving failure prevalence of about 2% on the strict domain",
+  "configuration_count": 54,
+  "benchmarks": [
+    {
+      "name": "M1",
+      "hyperprior": "m1_hyperprior.yaml",
+      "instance_seed_base": 2220000
+    },
+    {
+      "name": "M2",
+      "hyperprior": "m2_hyperprior.yaml",
+      "instance_seed_base": 2230000
+    }
+  ],
+  "instances_per_benchmark": 20,
+  "budgets": [
+    150,
+    300
+  ],
+  "initial_design": "common_configuration_balanced_qmc",
+  "initial_design_size": 90,
+  "batch_size": 20,
+  "candidate_per_configuration": 64,
+  "oracle_per_configuration": 256,
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "likelihood_evaluation_budget": 50,
+  "sur_validation_size": 128,
+  "methods": [
+    "minimal_active_u",
+    "balanced_qmc",
+    "random_continuation",
+    "factor_sur",
+    "lvgp_active_u"
+  ],
+  "pool_skip_base": 470000000,
+  "pool_stride": 500000,
+  "random_seed_base": 20263600,
+  "primary_analysis": {
+    "budget": 150,
+    "endpoint": "recall",
+    "contrast": "minimal_active_u_minus_balanced_qmc",
+    "benchmark_weighting": "equal_instances_M1_M2",
+    "test": "one_sided_paired_sign_flip",
+    "permutations": 200000,
+    "test_seed": 20263601,
+    "alpha": 0.05,
+    "minimum_practical_mean_difference": 0.05,
+    "confidence_interval": "paired_percentile_bootstrap_95",
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20263602
+  },
+  "secondary_analysis": {
+    "contrasts": [
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "endpoint": "recall",
+    "bootstrap_resamples": 50000,
+    "sign_flip_permutations": 200000,
+    "holm_family": "all_eight_method_by_budget_contrasts"
+  },
+  "interpretation": {
+    "role": "locked robustness check at lower failure prevalence; secondary to the reference comparison",
+    "threshold_choice": "delta values chosen on development instances (seeds 9800000-9800003) to give about 2% and 1% prevalence; no active-learning output used",
+    "geological_validation_claim": false
+  },
+  "implementation_files": [
+    "experiments/low_prevalence_delta2_tuning50.yaml",
+    "experiments/run_minimal_method_campaign.py",
+    "experiments/merge_minimal_method_campaign.py",
+    "experiments/run_pilot.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/run_confirmatory_study.py",
+    "experiments/analyze_factorial_ablation.py",
+    "experiments/m1_hyperprior.yaml",
+    "experiments/m2_hyperprior.yaml",
+    "src/paper1/acquisition.py",
+    "src/paper1/benchmark_instances.py",
+    "src/paper1/config_io.py",
+    "src/paper1/gmb.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/metrics.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/qmc.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/scenario_generator.py",
+    "experiments/run_minimal_method_campaign_shifted.py",
+    "experiments/registry_lock.py"
+  ],
+  "failure_margin_shift_mpa": 2.0
+}

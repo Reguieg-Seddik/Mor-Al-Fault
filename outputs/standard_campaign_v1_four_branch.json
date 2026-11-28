@@ -1,0 +1,4485 @@
+{
+  "raw_runs": [
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07275390625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.36418685121107264,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.006103515625,
+          "precision": 0.3806509945750452,
+          "predicted_failure_prevalence": 0.0675048828125,
+          "recall": 0.3490878938640133
+        },
+        "factor_sur": {
+          "discovered_failures": 10,
+          "f1": 0.6785714285714286,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.031005859375,
+          "precision": 0.9255014326647565,
+          "predicted_failure_prevalence": 0.0426025390625,
+          "recall": 0.5356550580431177
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.7354776764282285,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02008056640625,
+          "precision": 0.8734321550741163,
+          "predicted_failure_prevalence": 0.05352783203125,
+          "recall": 0.6351575456053068
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.4156107450582869,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02679443359375,
+          "precision": 0.5345501955671447,
+          "predicted_failure_prevalence": 0.04681396484375,
+          "recall": 0.33996683250414594
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 620000000,
+      "repeat": 0
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07275390625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.3994589720468891,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0118408203125,
+          "precision": 0.43774703557312256,
+          "predicted_failure_prevalence": 0.061767578125,
+          "recall": 0.3673300165837479
+        },
+        "factor_sur": {
+          "discovered_failures": 17,
+          "f1": 0.8897925986173241,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00286865234375,
+          "precision": 0.8731045490822027,
+          "predicted_failure_prevalence": 0.07647705078125,
+          "recall": 0.9071310116086235
+        },
+        "minimal_active_u": {
+          "discovered_failures": 35,
+          "f1": 0.9819706498951782,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00164794921875,
+          "precision": 0.993214588634436,
+          "predicted_failure_prevalence": 0.07196044921875,
+          "recall": 0.9709784411276948
+        },
+        "random_continuation": {
+          "discovered_failures": 5,
+          "f1": 0.6389658356417359,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0150146484375,
+          "precision": 0.7208333333333333,
+          "predicted_failure_prevalence": 0.05859375,
+          "recall": 0.5737976782752903
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 620000000,
+      "repeat": 0
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.26473429951690824,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.020751953125,
+          "precision": 0.31676300578034683,
+          "predicted_failure_prevalence": 0.05279541015625,
+          "recall": 0.22738589211618257
+        },
+        "factor_sur": {
+          "discovered_failures": 5,
+          "f1": 0.7637603507062836,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02178955078125,
+          "precision": 0.9245283018867925,
+          "predicted_failure_prevalence": 0.0517578125,
+          "recall": 0.6506224066390042
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.9091670154876518,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00128173828125,
+          "precision": 0.9172297297297297,
+          "predicted_failure_prevalence": 0.072265625,
+          "recall": 0.9012448132780083
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.6391354689309147,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01104736328125,
+          "precision": 0.5974025974025974,
+          "predicted_failure_prevalence": 0.0845947265625,
+          "recall": 0.6871369294605809
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 620500000,
+      "repeat": 1
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5147744945567652,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0098876953125,
+          "precision": 0.4842721287490856,
+          "predicted_failure_prevalence": 0.08343505859375,
+          "recall": 0.5493775933609959
+        },
+        "factor_sur": {
+          "discovered_failures": 18,
+          "f1": 0.909787234042553,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.003662109375,
+          "precision": 0.9336244541484716,
+          "predicted_failure_prevalence": 0.06988525390625,
+          "recall": 0.8871369294605809
+        },
+        "minimal_active_u": {
+          "discovered_failures": 35,
+          "f1": 0.9798488664987406,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.001708984375,
+          "precision": 0.9915038232795242,
+          "predicted_failure_prevalence": 0.07183837890625,
+          "recall": 0.9684647302904564
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.612198795180723,
+          "failure_prevalence": 0.07354736328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0150146484375,
+          "precision": 0.5603032391454169,
+          "predicted_failure_prevalence": 0.08856201171875,
+          "recall": 0.674688796680498
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 620500000,
+      "repeat": 1
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0712890625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.34663234663234666,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00628662109375,
+          "precision": 0.362657091561939,
+          "predicted_failure_prevalence": 0.0679931640625,
+          "recall": 0.3319638455217749
+        },
+        "factor_sur": {
+          "discovered_failures": 5,
+          "f1": 0.7189967487227125,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01715087890625,
+          "precision": 0.8269230769230769,
+          "predicted_failure_prevalence": 0.05712890625,
+          "recall": 0.6359901396877568
+        },
+        "minimal_active_u": {
+          "discovered_failures": 10,
+          "f1": 0.7955854126679462,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0213623046875,
+          "precision": 0.9561707035755479,
+          "predicted_failure_prevalence": 0.05291748046875,
+          "recall": 0.6811832374691865
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.2657751776013373,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00250244140625,
+          "precision": 0.27040816326530615,
+          "predicted_failure_prevalence": 0.07177734375,
+          "recall": 0.2612982744453574
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 621000000,
+      "repeat": 2
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0712890625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.47410172655156324,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01776123046875,
+          "precision": 0.5485961123110151,
+          "predicted_failure_prevalence": 0.0565185546875,
+          "recall": 0.41741988496302385
+        },
+        "factor_sur": {
+          "discovered_failures": 7,
+          "f1": 0.7566063977746871,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01690673828125,
+          "precision": 0.8680851063829788,
+          "predicted_failure_prevalence": 0.057373046875,
+          "recall": 0.6705012325390304
+        },
+        "minimal_active_u": {
+          "discovered_failures": 35,
+          "f1": 0.9803921568627452,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00225830078125,
+          "precision": 0.9957627118644068,
+          "predicted_failure_prevalence": 0.072021484375,
+          "recall": 0.9654889071487264
+        },
+        "random_continuation": {
+          "discovered_failures": 7,
+          "f1": 0.7770800627943485,
+          "failure_prevalence": 0.07427978515625,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0069580078125,
+          "precision": 0.743801652892562,
+          "predicted_failure_prevalence": 0.08123779296875,
+          "recall": 0.8134757600657354
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 621000000,
+      "repeat": 2
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07177734375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5416234887737479,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.02801513671875,
+          "precision": 0.46750149075730474,
+          "predicted_failure_prevalence": 0.10235595703125,
+          "recall": 0.6436781609195402
+        },
+        "factor_sur": {
+          "discovered_failures": 8,
+          "f1": 0.7790849673202614,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.00860595703125,
+          "precision": 0.83008356545961,
+          "predicted_failure_prevalence": 0.06573486328125,
+          "recall": 0.7339901477832512
+        },
+        "minimal_active_u": {
+          "discovered_failures": 10,
+          "f1": 0.8295165394402035,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0047607421875,
+          "precision": 0.8578947368421053,
+          "predicted_failure_prevalence": 0.069580078125,
+          "recall": 0.8029556650246306
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5176110260336907,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0107421875,
+          "precision": 0.48493543758967,
+          "predicted_failure_prevalence": 0.0850830078125,
+          "recall": 0.555008210180624
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 621500000,
+      "repeat": 3
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07177734375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 7,
+          "f1": 0.6655697243932538,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.00030517578125,
+          "precision": 0.6669414674361088,
+          "predicted_failure_prevalence": 0.07403564453125,
+          "recall": 0.6642036124794746
+        },
+        "factor_sur": {
+          "discovered_failures": 17,
+          "f1": 0.9433198380566802,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0020751953125,
+          "precision": 0.9305111821086262,
+          "predicted_failure_prevalence": 0.076416015625,
+          "recall": 0.9564860426929392
+        },
+        "minimal_active_u": {
+          "discovered_failures": 27,
+          "f1": 0.9801652892561984,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0009765625,
+          "precision": 0.9866888519134775,
+          "predicted_failure_prevalence": 0.0733642578125,
+          "recall": 0.9737274220032841
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.5187214611872146,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0150146484375,
+          "precision": 0.5843621399176955,
+          "predicted_failure_prevalence": 0.059326171875,
+          "recall": 0.4663382594417077
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 621500000,
+      "repeat": 3
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.6286427976686095,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.003173828125,
+          "precision": 0.6425531914893617,
+          "predicted_failure_prevalence": 0.07171630859375,
+          "recall": 0.615321923390383
+        },
+        "factor_sur": {
+          "discovered_failures": 11,
+          "f1": 0.8217270194986073,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.018310546875,
+          "precision": 0.9546925566343042,
+          "predicted_failure_prevalence": 0.05657958984375,
+          "recall": 0.7212713936430318
+        },
+        "minimal_active_u": {
+          "discovered_failures": 14,
+          "f1": 0.8566402814423922,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.010986328125,
+          "precision": 0.9302769818529131,
+          "predicted_failure_prevalence": 0.06390380859375,
+          "recall": 0.7938060309698451
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.46177526936890717,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03082275390625,
+          "precision": 0.6232686980609419,
+          "predicted_failure_prevalence": 0.0440673828125,
+          "recall": 0.36674816625916873
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 622000000,
+      "repeat": 4
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.517998244073749,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0107421875,
+          "precision": 0.5613701236917221,
+          "predicted_failure_prevalence": 0.06414794921875,
+          "recall": 0.4808475957620212
+        },
+        "factor_sur": {
+          "discovered_failures": 17,
+          "f1": 0.8554964539007093,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0120849609375,
+          "precision": 0.9378036929057337,
+          "predicted_failure_prevalence": 0.06280517578125,
+          "recall": 0.7864710676446618
+        },
+        "minimal_active_u": {
+          "discovered_failures": 32,
+          "f1": 0.9872794419368075,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00103759765625,
+          "precision": 0.9942148760330578,
+          "predicted_failure_prevalence": 0.0738525390625,
+          "recall": 0.980440097799511
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.5629984051036682,
+          "failure_prevalence": 0.07489013671875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0032958984375,
+          "precision": 0.5511319281811085,
+          "predicted_failure_prevalence": 0.07818603515625,
+          "recall": 0.5753871230643847
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 622000000,
+      "repeat": 4
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5503453289712832,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01995849609375,
+          "precision": 0.4918778427550357,
+          "predicted_failure_prevalence": 0.09393310546875,
+          "recall": 0.6245874587458746
+        },
+        "factor_sur": {
+          "discovered_failures": 9,
+          "f1": 0.7352056168505515,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0262451171875,
+          "precision": 0.9373401534526854,
+          "predicted_failure_prevalence": 0.0477294921875,
+          "recall": 0.6047854785478548
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.6378845116028062,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03485107421875,
+          "precision": 0.921996879875195,
+          "predicted_failure_prevalence": 0.03912353515625,
+          "recall": 0.4876237623762376
+        },
+        "random_continuation": {
+          "discovered_failures": 0,
+          "f1": 0.3981395348837209,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0167236328125,
+          "precision": 0.4562899786780384,
+          "predicted_failure_prevalence": 0.0572509765625,
+          "recall": 0.35313531353135313
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 622500000,
+      "repeat": 5
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 6,
+          "f1": 0.5746585021196421,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01837158203125,
+          "precision": 0.6695938529088913,
+          "predicted_failure_prevalence": 0.05560302734375,
+          "recall": 0.5033003300330033
+        },
+        "factor_sur": {
+          "discovered_failures": 23,
+          "f1": 0.8681468056184866,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01324462890625,
+          "precision": 0.9628140703517588,
+          "predicted_failure_prevalence": 0.06072998046875,
+          "recall": 0.7904290429042904
+        },
+        "minimal_active_u": {
+          "discovered_failures": 39,
+          "f1": 0.9778520685332219,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00189208984375,
+          "precision": 0.9906858594411516,
+          "predicted_failure_prevalence": 0.07208251953125,
+          "recall": 0.9653465346534653
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.5366084081247048,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01873779296875,
+          "precision": 0.6276243093922652,
+          "predicted_failure_prevalence": 0.05523681640625,
+          "recall": 0.46864686468646866
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 622500000,
+      "repeat": 5
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.33261894556365196,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00567626953125,
+          "precision": 0.3464285714285714,
+          "predicted_failure_prevalence": 0.068359375,
+          "recall": 0.31986809563066776
+        },
+        "factor_sur": {
+          "discovered_failures": 5,
+          "f1": 0.7713105520090124,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01446533203125,
+          "precision": 0.7082758620689655,
+          "predicted_failure_prevalence": 0.0885009765625,
+          "recall": 0.8466611706512778
+        },
+        "minimal_active_u": {
+          "discovered_failures": 8,
+          "f1": 0.7785547785547785,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01715087890625,
+          "precision": 0.8959227467811158,
+          "predicted_failure_prevalence": 0.056884765625,
+          "recall": 0.6883759274525969
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.43183817062445035,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00927734375,
+          "precision": 0.46277097078228085,
+          "predicted_failure_prevalence": 0.06475830078125,
+          "recall": 0.4047815333882935
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 623000000,
+      "repeat": 6
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.634268956849602,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00238037109375,
+          "precision": 0.6448040885860307,
+          "predicted_failure_prevalence": 0.0716552734375,
+          "recall": 0.6240725474031328
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.8784648187633263,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00494384765625,
+          "precision": 0.9098939929328622,
+          "predicted_failure_prevalence": 0.069091796875,
+          "recall": 0.8491343775762572
+        },
+        "minimal_active_u": {
+          "discovered_failures": 26,
+          "f1": 0.9522212908633697,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00244140625,
+          "precision": 0.96845694799659,
+          "predicted_failure_prevalence": 0.07159423828125,
+          "recall": 0.9365210222588624
+        },
+        "random_continuation": {
+          "discovered_failures": 6,
+          "f1": 0.47673469387755096,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00146484375,
+          "precision": 0.4721099434114794,
+          "predicted_failure_prevalence": 0.07550048828125,
+          "recall": 0.4814509480626546
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 623000000,
+      "repeat": 6
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.21996958945767864,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02752685546875,
+          "precision": 0.2851511169513798,
+          "predicted_failure_prevalence": 0.04644775390625,
+          "recall": 0.17904290429042904
+        },
+        "factor_sur": {
+          "discovered_failures": 7,
+          "f1": 0.8196721311475411,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01763916015625,
+          "precision": 0.9479956663055255,
+          "predicted_failure_prevalence": 0.05633544921875,
+          "recall": 0.721947194719472
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.6412982652490206,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03887939453125,
+          "precision": 0.9965217391304347,
+          "predicted_failure_prevalence": 0.03509521484375,
+          "recall": 0.47277227722772275
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.35380455774430286,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01007080078125,
+          "precision": 0.33260711692084244,
+          "predicted_failure_prevalence": 0.08404541015625,
+          "recall": 0.3778877887788779
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 623500000,
+      "repeat": 7
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.5313968389577104,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00506591796875,
+          "precision": 0.5509300265721878,
+          "predicted_failure_prevalence": 0.06890869140625,
+          "recall": 0.5132013201320133
+        },
+        "factor_sur": {
+          "discovered_failures": 18,
+          "f1": 0.8506787330316742,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0130615234375,
+          "precision": 0.9418837675350702,
+          "predicted_failure_prevalence": 0.0609130859375,
+          "recall": 0.7755775577557755
+        },
+        "minimal_active_u": {
+          "discovered_failures": 33,
+          "f1": 0.9733777038269552,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.001220703125,
+          "precision": 0.9815436241610739,
+          "predicted_failure_prevalence": 0.07275390625,
+          "recall": 0.9653465346534653
+        },
+        "random_continuation": {
+          "discovered_failures": 6,
+          "f1": 0.6468500443655723,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0103759765625,
+          "precision": 0.699616122840691,
+          "predicted_failure_prevalence": 0.0635986328125,
+          "recall": 0.6014851485148515
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 623500000,
+      "repeat": 7
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 0,
+          "f1": 0.3575674439871971,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01605224609375,
+          "precision": 0.40644490644490644,
+          "predicted_failure_prevalence": 0.0587158203125,
+          "recall": 0.31918367346938775
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.8402585410895661,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.017333984375,
+          "precision": 0.9670563230605739,
+          "predicted_failure_prevalence": 0.05743408203125,
+          "recall": 0.7428571428571429
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.6390270867882808,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03912353515625,
+          "precision": 0.9897260273972602,
+          "predicted_failure_prevalence": 0.03564453125,
+          "recall": 0.47183673469387755
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5084427767354597,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0194091796875,
+          "precision": 0.597574421168688,
+          "predicted_failure_prevalence": 0.05535888671875,
+          "recall": 0.4424489795918367
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 624000000,
+      "repeat": 8
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.5819236346060899,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02325439453125,
+          "precision": 0.7132701421800948,
+          "predicted_failure_prevalence": 0.051513671875,
+          "recall": 0.49142857142857144
+        },
+        "factor_sur": {
+          "discovered_failures": 24,
+          "f1": 0.8845995893223819,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00091552734375,
+          "precision": 0.8900826446280992,
+          "predicted_failure_prevalence": 0.0738525390625,
+          "recall": 0.8791836734693877
+        },
+        "minimal_active_u": {
+          "discovered_failures": 35,
+          "f1": 0.9670421360033375,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00323486328125,
+          "precision": 0.9889078498293515,
+          "predicted_failure_prevalence": 0.071533203125,
+          "recall": 0.9461224489795919
+        },
+        "random_continuation": {
+          "discovered_failures": 5,
+          "f1": 0.5988880063542494,
+          "failure_prevalence": 0.07476806640625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.004150390625,
+          "precision": 0.5831399845320959,
+          "predicted_failure_prevalence": 0.07891845703125,
+          "recall": 0.6155102040816327
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 624000000,
+      "repeat": 8
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.5833333333333334,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0103759765625,
+          "precision": 0.6308724832214765,
+          "predicted_failure_prevalence": 0.06365966796875,
+          "recall": 0.5424567188788129
+        },
+        "factor_sur": {
+          "discovered_failures": 6,
+          "f1": 0.7789783889980353,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0238037109375,
+          "precision": 0.9635479951397327,
+          "predicted_failure_prevalence": 0.05023193359375,
+          "recall": 0.6537510305028854
+        },
+        "minimal_active_u": {
+          "discovered_failures": 10,
+          "f1": 0.7206560738083033,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02899169921875,
+          "precision": 0.9525745257452575,
+          "predicted_failure_prevalence": 0.0450439453125,
+          "recall": 0.5795548227535037
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.4580486471713583,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.07525634765625,
+          "precision": 0.3426001635322976,
+          "predicted_failure_prevalence": 0.1492919921875,
+          "recall": 0.6908491343775762
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 624500000,
+      "repeat": 9
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.4039087947882736,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03564453125,
+          "precision": 0.5914149443561209,
+          "predicted_failure_prevalence": 0.03839111328125,
+          "recall": 0.30667765869744434
+        },
+        "factor_sur": {
+          "discovered_failures": 19,
+          "f1": 0.953757225433526,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.000244140625,
+          "precision": 0.9553349875930521,
+          "predicted_failure_prevalence": 0.07379150390625,
+          "recall": 0.9521846661170651
+        },
+        "minimal_active_u": {
+          "discovered_failures": 37,
+          "f1": 0.9855072463768116,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00067138671875,
+          "precision": 0.9900166389351082,
+          "predicted_failure_prevalence": 0.0733642578125,
+          "recall": 0.9810387469084914
+        },
+        "random_continuation": {
+          "discovered_failures": 5,
+          "f1": 0.6767857142857142,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0113525390625,
+          "precision": 0.7380720545277507,
+          "predicted_failure_prevalence": 0.06268310546875,
+          "recall": 0.6248969497114591
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 624500000,
+      "repeat": 9
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5708872750236818,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.04510498046875,
+          "precision": 0.46287762416794676,
+          "predicted_failure_prevalence": 0.11920166015625,
+          "recall": 0.7446457990115322
+        },
+        "factor_sur": {
+          "discovered_failures": 10,
+          "f1": 0.7639902676399027,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02276611328125,
+          "precision": 0.9334126040428062,
+          "predicted_failure_prevalence": 0.05133056640625,
+          "recall": 0.6466227347611203
+        },
+        "minimal_active_u": {
+          "discovered_failures": 7,
+          "f1": 0.6210242587601078,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03497314453125,
+          "precision": 0.8985959438377535,
+          "predicted_failure_prevalence": 0.03912353515625,
+          "recall": 0.4744645799011532
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.5861538461538461,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.010498046875,
+          "precision": 0.5497835497835498,
+          "predicted_failure_prevalence": 0.0845947265625,
+          "recall": 0.627677100494234
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 625000000,
+      "repeat": 10
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 7,
+          "f1": 0.559518693596906,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00616455078125,
+          "precision": 0.5849056603773585,
+          "predicted_failure_prevalence": 0.06793212890625,
+          "recall": 0.5362438220757826
+        },
+        "factor_sur": {
+          "discovered_failures": 19,
+          "f1": 0.843944099378882,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.009033203125,
+          "precision": 0.7980910425844346,
+          "predicted_failure_prevalence": 0.0831298828125,
+          "recall": 0.8953871499176277
+        },
+        "minimal_active_u": {
+          "discovered_failures": 30,
+          "f1": 0.9652029826014913,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0008544921875,
+          "precision": 0.9708333333333333,
+          "predicted_failure_prevalence": 0.0732421875,
+          "recall": 0.9596375617792422
+        },
+        "random_continuation": {
+          "discovered_failures": 6,
+          "f1": 0.5543307086614173,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0068359375,
+          "precision": 0.530920060331825,
+          "predicted_failure_prevalence": 0.0809326171875,
+          "recall": 0.5799011532125206
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 625000000,
+      "repeat": 10
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.42539682539682533,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01324462890625,
+          "precision": 0.47183098591549294,
+          "predicted_failure_prevalence": 0.0606689453125,
+          "recall": 0.3872832369942196
+        },
+        "factor_sur": {
+          "discovered_failures": 7,
+          "f1": 0.7302521008403361,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0025634765625,
+          "precision": 0.7433704020530368,
+          "predicted_failure_prevalence": 0.07135009765625,
+          "recall": 0.717588769611891
+        },
+        "minimal_active_u": {
+          "discovered_failures": 9,
+          "f1": 0.6592489568845619,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01617431640625,
+          "precision": 0.7515856236786469,
+          "predicted_failure_prevalence": 0.0577392578125,
+          "recall": 0.5871180842279108
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.2543991955756662,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02642822265625,
+          "precision": 0.32519280205655526,
+          "predicted_failure_prevalence": 0.0474853515625,
+          "recall": 0.20891824938067713
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 625500000,
+      "repeat": 11
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5538623226484498,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03167724609375,
+          "precision": 0.7615606936416185,
+          "predicted_failure_prevalence": 0.042236328125,
+          "recall": 0.435177539223782
+        },
+        "factor_sur": {
+          "discovered_failures": 17,
+          "f1": 0.886021505376344,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00592041015625,
+          "precision": 0.9245960502692998,
+          "predicted_failure_prevalence": 0.0679931640625,
+          "recall": 0.8505367464905037
+        },
+        "minimal_active_u": {
+          "discovered_failures": 27,
+          "f1": 0.9009497964721845,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01287841796875,
+          "precision": 0.996,
+          "predicted_failure_prevalence": 0.06103515625,
+          "recall": 0.8224607762180016
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.5631741140215717,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0106201171875,
+          "precision": 0.527797833935018,
+          "predicted_failure_prevalence": 0.08453369140625,
+          "recall": 0.6036333608587944
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 625500000,
+      "repeat": 11
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07275390625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.41650671785028787,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.020263671875,
+          "precision": 0.4954337899543379,
+          "predicted_failure_prevalence": 0.053466796875,
+          "recall": 0.35927152317880795
+        },
+        "factor_sur": {
+          "discovered_failures": 8,
+          "f1": 0.7749654855039118,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01483154296875,
+          "precision": 0.8725388601036269,
+          "predicted_failure_prevalence": 0.05889892578125,
+          "recall": 0.6970198675496688
+        },
+        "minimal_active_u": {
+          "discovered_failures": 10,
+          "f1": 0.7652823145123658,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01666259765625,
+          "precision": 0.8770053475935828,
+          "predicted_failure_prevalence": 0.05706787109375,
+          "recall": 0.6788079470198676
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.24745497259201252,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0084228515625,
+          "precision": 0.23476968796433878,
+          "predicted_failure_prevalence": 0.0821533203125,
+          "recall": 0.26158940397350994
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 626000000,
+      "repeat": 12
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07275390625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 7,
+          "f1": 0.6659490491567993,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02264404296875,
+          "precision": 0.5877137428752375,
+          "predicted_failure_prevalence": 0.09637451171875,
+          "recall": 0.7682119205298014
+        },
+        "factor_sur": {
+          "discovered_failures": 21,
+          "f1": 0.9008158007728638,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00531005859375,
+          "precision": 0.935771632471008,
+          "predicted_failure_prevalence": 0.06842041015625,
+          "recall": 0.8683774834437086
+        },
+        "minimal_active_u": {
+          "discovered_failures": 31,
+          "f1": 0.981636060100167,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.001220703125,
+          "precision": 0.98989898989899,
+          "predicted_failure_prevalence": 0.072509765625,
+          "recall": 0.9735099337748344
+        },
+        "random_continuation": {
+          "discovered_failures": 7,
+          "f1": 0.6635394456289978,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00433349609375,
+          "precision": 0.6842568161829375,
+          "predicted_failure_prevalence": 0.06939697265625,
+          "recall": 0.6440397350993378
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 626000000,
+      "repeat": 12
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07568359375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.509115014915479,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03546142578125,
+          "precision": 0.42690383546414673,
+          "predicted_failure_prevalence": 0.10980224609375,
+          "recall": 0.6305418719211823
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.7154724818276221,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0311279296875,
+          "precision": 0.9731638418079096,
+          "predicted_failure_prevalence": 0.043212890625,
+          "recall": 0.5656814449917899
+        },
+        "minimal_active_u": {
+          "discovered_failures": 15,
+          "f1": 0.8043478260869565,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01953125,
+          "precision": 0.9476614699331849,
+          "predicted_failure_prevalence": 0.0548095703125,
+          "recall": 0.6986863711001642
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.49477351916376305,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.008544921875,
+          "precision": 0.5269016697588126,
+          "predicted_failure_prevalence": 0.0657958984375,
+          "recall": 0.4663382594417077
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 626500000,
+      "repeat": 13
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07568359375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 6,
+          "f1": 0.6724693745970342,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0406494140625,
+          "precision": 0.5536093418259024,
+          "predicted_failure_prevalence": 0.114990234375,
+          "recall": 0.8563218390804598
+        },
+        "factor_sur": {
+          "discovered_failures": 18,
+          "f1": 0.878691503861881,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01434326171875,
+          "precision": 0.9837232960325534,
+          "predicted_failure_prevalence": 0.05999755859375,
+          "recall": 0.7939244663382594
+        },
+        "minimal_active_u": {
+          "discovered_failures": 40,
+          "f1": 0.980817347789825,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0023193359375,
+          "precision": 0.9966101694915255,
+          "predicted_failure_prevalence": 0.072021484375,
+          "recall": 0.9655172413793104
+        },
+        "random_continuation": {
+          "discovered_failures": 7,
+          "f1": 0.5903508771929825,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.009521484375,
+          "precision": 0.6337099811676082,
+          "predicted_failure_prevalence": 0.0648193359375,
+          "recall": 0.5525451559934319
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 626500000,
+      "repeat": 13
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.5924989464812473,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00360107421875,
+          "precision": 0.6076058772687987,
+          "predicted_failure_prevalence": 0.07061767578125,
+          "recall": 0.578125
+        },
+        "factor_sur": {
+          "discovered_failures": 8,
+          "f1": 0.72790813779331,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02618408203125,
+          "precision": 0.9263024142312579,
+          "predicted_failure_prevalence": 0.04803466796875,
+          "recall": 0.5995065789473685
+        },
+        "minimal_active_u": {
+          "discovered_failures": 9,
+          "f1": 0.7338501291989665,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03033447265625,
+          "precision": 0.9874826147426982,
+          "predicted_failure_prevalence": 0.04388427734375,
+          "recall": 0.5838815789473685
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.5150789851603638,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02093505859375,
+          "precision": 0.6162657502863689,
+          "predicted_failure_prevalence": 0.05328369140625,
+          "recall": 0.44243421052631576
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 627000000,
+      "repeat": 14
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.4166666666666667,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.037109375,
+          "precision": 0.625,
+          "predicted_failure_prevalence": 0.037109375,
+          "recall": 0.3125
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.862144420131291,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00897216796875,
+          "precision": 0.921421889616464,
+          "predicted_failure_prevalence": 0.06524658203125,
+          "recall": 0.8100328947368421
+        },
+        "minimal_active_u": {
+          "discovered_failures": 32,
+          "f1": 0.9654300168634066,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.003662109375,
+          "precision": 0.990484429065744,
+          "predicted_failure_prevalence": 0.070556640625,
+          "recall": 0.9416118421052632
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5648385443362378,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02935791015625,
+          "precision": 0.7496598639455783,
+          "predicted_failure_prevalence": 0.04486083984375,
+          "recall": 0.453125
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 627000000,
+      "repeat": 14
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.4694265096847703,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01226806640625,
+          "precision": 0.4361326746647848,
+          "predicted_failure_prevalence": 0.08648681640625,
+          "recall": 0.5082236842105263
+        },
+        "factor_sur": {
+          "discovered_failures": 5,
+          "f1": 0.8049509176269739,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00543212890625,
+          "precision": 0.8367346938775511,
+          "predicted_failure_prevalence": 0.06878662109375,
+          "recall": 0.7754934210526315
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.7951469902006532,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01763916015625,
+          "precision": 0.919093851132686,
+          "predicted_failure_prevalence": 0.05657958984375,
+          "recall": 0.7006578947368421
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.5384615384615384,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0008544921875,
+          "precision": 0.5415973377703827,
+          "predicted_failure_prevalence": 0.0733642578125,
+          "recall": 0.5353618421052632
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 627500000,
+      "repeat": 15
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 6,
+          "f1": 0.6246509772636617,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00457763671875,
+          "precision": 0.6065065840433772,
+          "predicted_failure_prevalence": 0.07879638671875,
+          "recall": 0.6439144736842105
+        },
+        "factor_sur": {
+          "discovered_failures": 17,
+          "f1": 0.8190709046454768,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0013427734375,
+          "precision": 0.8117932148626817,
+          "predicted_failure_prevalence": 0.0755615234375,
+          "recall": 0.8264802631578947
+        },
+        "minimal_active_u": {
+          "discovered_failures": 34,
+          "f1": 0.9672818791946308,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0029296875,
+          "precision": 0.9871575342465754,
+          "predicted_failure_prevalence": 0.0712890625,
+          "recall": 0.9481907894736842
+        },
+        "random_continuation": {
+          "discovered_failures": 7,
+          "f1": 0.6274165202108963,
+          "failure_prevalence": 0.07421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.009521484375,
+          "precision": 0.6735849056603773,
+          "predicted_failure_prevalence": 0.064697265625,
+          "recall": 0.587171052631579
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 627500000,
+      "repeat": 15
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 0,
+          "f1": 0.5155633494081543,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00994873046875,
+          "precision": 0.5552407932011332,
+          "predicted_failure_prevalence": 0.06463623046875,
+          "recall": 0.48117839607201307
+        },
+        "factor_sur": {
+          "discovered_failures": 9,
+          "f1": 0.6351063829787235,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.034423828125,
+          "precision": 0.9072948328267477,
+          "predicted_failure_prevalence": 0.0401611328125,
+          "recall": 0.4885433715220949
+        },
+        "minimal_active_u": {
+          "discovered_failures": 12,
+          "f1": 0.4654956085319949,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0518798828125,
+          "precision": 0.9973118279569892,
+          "predicted_failure_prevalence": 0.022705078125,
+          "recall": 0.30360065466448444
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.3826086956521739,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01580810546875,
+          "precision": 0.43406022845275183,
+          "predicted_failure_prevalence": 0.05877685546875,
+          "recall": 0.34206219312602293
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 628000000,
+      "repeat": 16
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.32566371681415923,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.04571533203125,
+          "precision": 0.5835095137420718,
+          "predicted_failure_prevalence": 0.02886962890625,
+          "recall": 0.22585924713584288
+        },
+        "factor_sur": {
+          "discovered_failures": 22,
+          "f1": 0.9007243289305497,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00592041015625,
+          "precision": 0.9395555555555556,
+          "predicted_failure_prevalence": 0.06866455078125,
+          "recall": 0.8649754500818331
+        },
+        "minimal_active_u": {
+          "discovered_failures": 37,
+          "f1": 0.9535577332765233,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00592041015625,
+          "precision": 0.9946666666666667,
+          "predicted_failure_prevalence": 0.06866455078125,
+          "recall": 0.9157119476268413
+        },
+        "random_continuation": {
+          "discovered_failures": 5,
+          "f1": 0.6297977713578209,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00128173828125,
+          "precision": 0.6353039134054954,
+          "predicted_failure_prevalence": 0.07330322265625,
+          "recall": 0.6243862520458265
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 628000000,
+      "repeat": 16
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5141623954680334,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.07806396484375,
+          "precision": 0.3822703569995989,
+          "predicted_failure_prevalence": 0.15216064453125,
+          "recall": 0.78500823723229
+        },
+        "factor_sur": {
+          "discovered_failures": 5,
+          "f1": 0.809724170172978,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01763916015625,
+          "precision": 0.9362162162162162,
+          "predicted_failure_prevalence": 0.05645751953125,
+          "recall": 0.71334431630972
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.7486734201640134,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02166748046875,
+          "precision": 0.9033760186263097,
+          "predicted_failure_prevalence": 0.05242919921875,
+          "recall": 0.6392092257001647
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.35113636363636364,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.040771484375,
+          "precision": 0.5659340659340659,
+          "predicted_failure_prevalence": 0.0333251953125,
+          "recall": 0.2545304777594728
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 628500000,
+      "repeat": 17
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 5,
+          "f1": 0.5130208333333334,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.007568359375,
+          "precision": 0.5422018348623853,
+          "predicted_failure_prevalence": 0.0665283203125,
+          "recall": 0.4868204283360791
+        },
+        "factor_sur": {
+          "discovered_failures": 12,
+          "f1": 0.7827502034174124,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0018310546875,
+          "precision": 0.7733118971061094,
+          "predicted_failure_prevalence": 0.075927734375,
+          "recall": 0.7924217462932455
+        },
+        "minimal_active_u": {
+          "discovered_failures": 28,
+          "f1": 0.9783873649210308,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0013427734375,
+          "precision": 0.9874161073825504,
+          "predicted_failure_prevalence": 0.07275390625,
+          "recall": 0.9695222405271828
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.5820224719101124,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0147705078125,
+          "precision": 0.5336538461538461,
+          "predicted_failure_prevalence": 0.0888671875,
+          "recall": 0.6400329489291599
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 628500000,
+      "repeat": 17
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.072265625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.3912037037037037,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.009033203125,
+          "precision": 0.3700729927007299,
+          "predicted_failure_prevalence": 0.0836181640625,
+          "recall": 0.4148936170212766
+        },
+        "factor_sur": {
+          "discovered_failures": 9,
+          "f1": 0.7986381322957199,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.023681640625,
+          "precision": 0.9844124700239808,
+          "predicted_failure_prevalence": 0.0509033203125,
+          "recall": 0.6718494271685761
+        },
+        "minimal_active_u": {
+          "discovered_failures": 15,
+          "f1": 0.7071240105540897,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03350830078125,
+          "precision": 0.9955423476968797,
+          "predicted_failure_prevalence": 0.04107666015625,
+          "recall": 0.5482815057283142
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.5488157134604275,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0621337890625,
+          "precision": 0.42410714285714285,
+          "predicted_failure_prevalence": 0.13671875,
+          "recall": 0.7774140752864157
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 629000000,
+      "repeat": 18
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.072265625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.6598586017282011,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0062255859375,
+          "precision": 0.6344410876132931,
+          "predicted_failure_prevalence": 0.080810546875,
+          "recall": 0.6873977086743044
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.8330645161290323,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.002197265625,
+          "precision": 0.8211446740858506,
+          "predicted_failure_prevalence": 0.0767822265625,
+          "recall": 0.8453355155482815
+        },
+        "minimal_active_u": {
+          "discovered_failures": 36,
+          "f1": 0.979760429574556,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00140380859375,
+          "precision": 0.9891576313594662,
+          "predicted_failure_prevalence": 0.07318115234375,
+          "recall": 0.9705400981996727
+        },
+        "random_continuation": {
+          "discovered_failures": 7,
+          "f1": 0.5614690320572674,
+          "failure_prevalence": 0.0745849609375,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.04693603515625,
+          "precision": 0.4530386740331492,
+          "predicted_failure_prevalence": 0.12152099609375,
+          "recall": 0.7381342062193126
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 629000000,
+      "repeat": 18
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 0,
+          "f1": 0.5037523452157598,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.018798828125,
+          "precision": 0.5888157894736842,
+          "predicted_failure_prevalence": 0.0556640625,
+          "recall": 0.44016393442622953
+        },
+        "factor_sur": {
+          "discovered_failures": 10,
+          "f1": 0.7677543186180422,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.021728515625,
+          "precision": 0.9259259259259259,
+          "predicted_failure_prevalence": 0.052734375,
+          "recall": 0.6557377049180327
+        },
+        "minimal_active_u": {
+          "discovered_failures": 15,
+          "f1": 0.6508810572687225,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0380859375,
+          "precision": 0.9916107382550335,
+          "predicted_failure_prevalence": 0.036376953125,
+          "recall": 0.48442622950819675
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.397547266223812,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02947998046875,
+          "precision": 0.5278154681139756,
+          "predicted_failure_prevalence": 0.04498291015625,
+          "recall": 0.3188524590163934
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 629500000,
+      "repeat": 19
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.6121457489878542,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0018310546875,
+          "precision": 0.6048,
+          "predicted_failure_prevalence": 0.0762939453125,
+          "recall": 0.6196721311475409
+        },
+        "factor_sur": {
+          "discovered_failures": 16,
+          "f1": 0.8805194805194805,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0079345703125,
+          "precision": 0.9330275229357798,
+          "predicted_failure_prevalence": 0.0665283203125,
+          "recall": 0.8336065573770491
+        },
+        "minimal_active_u": {
+          "discovered_failures": 38,
+          "f1": 0.977338277709106,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00079345703125,
+          "precision": 0.9826014913007457,
+          "predicted_failure_prevalence": 0.07366943359375,
+          "recall": 0.9721311475409836
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.3652561247216035,
+          "failure_prevalence": 0.074462890625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.039306640625,
+          "precision": 0.5694444444444444,
+          "predicted_failure_prevalence": 0.03515625,
+          "recall": 0.26885245901639343
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 629500000,
+      "repeat": 19
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.49162011173184356,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0169677734375,
+          "precision": 0.5647058823529412,
+          "predicted_failure_prevalence": 0.05706787109375,
+          "recall": 0.43528441879637264
+        },
+        "factor_sur": {
+          "discovered_failures": 2,
+          "f1": 0.7113531629660661,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.00238037109375,
+          "precision": 0.7231686541737649,
+          "predicted_failure_prevalence": 0.0716552734375,
+          "recall": 0.6999175597691674
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.7552447552447552,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.02587890625,
+          "precision": 0.9581749049429658,
+          "predicted_failure_prevalence": 0.04815673828125,
+          "recall": 0.6232481450948063
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.5636182902584493,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.0252685546875,
+          "precision": 0.7096370463078848,
+          "predicted_failure_prevalence": 0.04876708984375,
+          "recall": 0.4674361088211047
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 630000000,
+      "repeat": 20
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 5,
+          "f1": 0.5991274842462433,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.02215576171875,
+          "precision": 0.7270588235294118,
+          "predicted_failure_prevalence": 0.0518798828125,
+          "recall": 0.5094806265457543
+        },
+        "factor_sur": {
+          "discovered_failures": 10,
+          "f1": 0.7202696196437169,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.02130126953125,
+          "precision": 0.8657407407407407,
+          "predicted_failure_prevalence": 0.052734375,
+          "recall": 0.6166529266281946
+        },
+        "minimal_active_u": {
+          "discovered_failures": 33,
+          "f1": 0.9803100125680771,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.00238037109375,
+          "precision": 0.9965928449744463,
+          "predicted_failure_prevalence": 0.0716552734375,
+          "recall": 0.964550700741962
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.35134168157423973,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.02252197265625,
+          "precision": 0.31036662452591657,
+          "predicted_failure_prevalence": 0.0965576171875,
+          "recall": 0.4047815333882935
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 630000000,
+      "repeat": 20
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.5237191650853891,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01263427734375,
+          "precision": 0.48557353976073186,
+          "predicted_failure_prevalence": 0.08673095703125,
+          "recall": 0.5683690280065898
+        },
+        "factor_sur": {
+          "discovered_failures": 10,
+          "f1": 0.7313274336283186,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02423095703125,
+          "precision": 0.6412166356300435,
+          "predicted_failure_prevalence": 0.09832763671875,
+          "recall": 0.8509060955518946
+        },
+        "minimal_active_u": {
+          "discovered_failures": 12,
+          "f1": 0.7855466916940403,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01812744140625,
+          "precision": 0.9127589967284624,
+          "predicted_failure_prevalence": 0.05596923828125,
+          "recall": 0.6894563426688632
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.4429657794676806,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.019775390625,
+          "precision": 0.5235955056179775,
+          "predicted_failure_prevalence": 0.0543212890625,
+          "recall": 0.38385502471169686
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 630500000,
+      "repeat": 21
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.646779074794639,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00701904296875,
+          "precision": 0.6806187443130118,
+          "predicted_failure_prevalence": 0.06707763671875,
+          "recall": 0.6161449752883031
+        },
+        "factor_sur": {
+          "discovered_failures": 24,
+          "f1": 0.9289617486338798,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00299072265625,
+          "precision": 0.9484978540772532,
+          "predicted_failure_prevalence": 0.07110595703125,
+          "recall": 0.9102141680395387
+        },
+        "minimal_active_u": {
+          "discovered_failures": 33,
+          "f1": 0.979253112033195,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0010986328125,
+          "precision": 0.9866220735785953,
+          "predicted_failure_prevalence": 0.072998046875,
+          "recall": 0.9719934102141681
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.7048494983277591,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.002197265625,
+          "precision": 0.7156196943972836,
+          "predicted_failure_prevalence": 0.0718994140625,
+          "recall": 0.6943986820428336
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 630500000,
+      "repeat": 21
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.44329183955739976,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.029052734375,
+          "precision": 0.3806413301662708,
+          "predicted_failure_prevalence": 0.102783203125,
+          "recall": 0.5306291390728477
+        },
+        "factor_sur": {
+          "discovered_failures": 9,
+          "f1": 0.5745856353591159,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.02593994140625,
+          "precision": 0.7305236270753512,
+          "predicted_failure_prevalence": 0.04779052734375,
+          "recall": 0.4735099337748344
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.8414634146341463,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.017333984375,
+          "precision": 0.9707792207792207,
+          "predicted_failure_prevalence": 0.056396484375,
+          "recall": 0.7425496688741722
+        },
+        "random_continuation": {
+          "discovered_failures": 6,
+          "f1": 0.6490478041197048,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.00958251953125,
+          "precision": 0.6117216117216118,
+          "predicted_failure_prevalence": 0.08331298828125,
+          "recall": 0.6912251655629139
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 631000000,
+      "repeat": 22
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 6,
+          "f1": 0.6400658165364048,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.00091552734375,
+          "precision": 0.6361406377759607,
+          "predicted_failure_prevalence": 0.07464599609375,
+          "recall": 0.6440397350993378
+        },
+        "factor_sur": {
+          "discovered_failures": 16,
+          "f1": 0.7995520716685329,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.01605224609375,
+          "precision": 0.7280761386811693,
+          "predicted_failure_prevalence": 0.08978271484375,
+          "recall": 0.8865894039735099
+        },
+        "minimal_active_u": {
+          "discovered_failures": 31,
+          "f1": 0.9785984053713805,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.00201416015625,
+          "precision": 0.9923404255319149,
+          "predicted_failure_prevalence": 0.07171630859375,
+          "recall": 0.9652317880794702
+        },
+        "random_continuation": {
+          "discovered_failures": 7,
+          "f1": 0.5694087403598971,
+          "failure_prevalence": 0.07373046875,
+          "initial_failures": 2,
+          "pf_absolute_error": 0.04248046875,
+          "precision": 0.4653361344537815,
+          "predicted_failure_prevalence": 0.1162109375,
+          "recall": 0.7334437086092715
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 631000000,
+      "repeat": 22
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.36291038154392197,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.010498046875,
+          "precision": 0.3928914505283381,
+          "predicted_failure_prevalence": 0.06353759765625,
+          "recall": 0.3371805441055235
+        },
+        "factor_sur": {
+          "discovered_failures": 11,
+          "f1": 0.759,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0260009765625,
+          "precision": 0.9644218551461246,
+          "predicted_failure_prevalence": 0.04803466796875,
+          "recall": 0.6257213520197856
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.7176113360323887,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0274658203125,
+          "precision": 0.9292267365661862,
+          "predicted_failure_prevalence": 0.04656982421875,
+          "recall": 0.5845012366034625
+        },
+        "random_continuation": {
+          "discovered_failures": 5,
+          "f1": 0.7031408308004053,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.027587890625,
+          "precision": 0.911957950065703,
+          "predicted_failure_prevalence": 0.04644775390625,
+          "recall": 0.5721352019785655
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 631500000,
+      "repeat": 23
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 5,
+          "f1": 0.5462068965517242,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01531982421875,
+          "precision": 0.6174636174636174,
+          "predicted_failure_prevalence": 0.0587158203125,
+          "recall": 0.4896949711459192
+        },
+        "factor_sur": {
+          "discovered_failures": 17,
+          "f1": 0.8651502843216898,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.002197265625,
+          "precision": 0.8526821457165733,
+          "predicted_failure_prevalence": 0.07623291015625,
+          "recall": 0.8779884583676835
+        },
+        "minimal_active_u": {
+          "discovered_failures": 28,
+          "f1": 0.9801488833746899,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00048828125,
+          "precision": 0.983402489626556,
+          "predicted_failure_prevalence": 0.07354736328125,
+          "recall": 0.9769167353668591
+        },
+        "random_continuation": {
+          "discovered_failures": 5,
+          "f1": 0.5876651982378855,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.009521484375,
+          "precision": 0.631031220435194,
+          "predicted_failure_prevalence": 0.06451416015625,
+          "recall": 0.549876339653751
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 631500000,
+      "repeat": 23
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.46489361702127663,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0330810546875,
+          "precision": 0.6532137518684604,
+          "predicted_failure_prevalence": 0.04083251953125,
+          "recall": 0.36085879438480595
+        },
+        "factor_sur": {
+          "discovered_failures": 15,
+          "f1": 0.8579662412515439,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00042724609375,
+          "precision": 0.8555008210180624,
+          "predicted_failure_prevalence": 0.0743408203125,
+          "recall": 0.8604459124690339
+        },
+        "minimal_active_u": {
+          "discovered_failures": 14,
+          "f1": 0.6487964989059081,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0362548828125,
+          "precision": 0.9611021069692058,
+          "predicted_failure_prevalence": 0.03765869140625,
+          "recall": 0.48967795210569776
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.37996688741721857,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0003662109375,
+          "precision": 0.3809128630705394,
+          "predicted_failure_prevalence": 0.07354736328125,
+          "recall": 0.3790255986787779
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 632000000,
+      "repeat": 24
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5691056910569106,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00982666015625,
+          "precision": 0.5357142857142857,
+          "predicted_failure_prevalence": 0.083740234375,
+          "recall": 0.6069364161849711
+        },
+        "factor_sur": {
+          "discovered_failures": 21,
+          "f1": 0.860206817311375,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01153564453125,
+          "precision": 0.8021428571428572,
+          "predicted_failure_prevalence": 0.08544921875,
+          "recall": 0.9273327828241124
+        },
+        "minimal_active_u": {
+          "discovered_failures": 39,
+          "f1": 0.9820309235269536,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00177001953125,
+          "precision": 0.994077834179357,
+          "predicted_failure_prevalence": 0.0721435546875,
+          "recall": 0.9702725020644096
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.37830687830687837,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0093994140625,
+          "precision": 0.40586565752128667,
+          "predicted_failure_prevalence": 0.06451416015625,
+          "recall": 0.3542526837324525
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 632000000,
+      "repeat": 24
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.4471575734452499,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01226806640625,
+          "precision": 0.4153082919914954,
+          "predicted_failure_prevalence": 0.08612060546875,
+          "recall": 0.484297520661157
+        },
+        "factor_sur": {
+          "discovered_failures": 3,
+          "f1": 0.6196447230929989,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0308837890625,
+          "precision": 0.8423295454545454,
+          "predicted_failure_prevalence": 0.04296875,
+          "recall": 0.4900826446280992
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.8539724811362628,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01019287109375,
+          "precision": 0.9223394055608821,
+          "predicted_failure_prevalence": 0.06365966796875,
+          "recall": 0.7950413223140496
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.30687361419068737,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01007080078125,
+          "precision": 0.3311004784688995,
+          "predicted_failure_prevalence": 0.06378173828125,
+          "recall": 0.2859504132231405
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 632500000,
+      "repeat": 25
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.25231368728689724,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02239990234375,
+          "precision": 0.30723606168446027,
+          "predicted_failure_prevalence": 0.05145263671875,
+          "recall": 0.2140495867768595
+        },
+        "factor_sur": {
+          "discovered_failures": 16,
+          "f1": 0.9155672823218999,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0089111328125,
+          "precision": 0.9783834586466166,
+          "predicted_failure_prevalence": 0.06494140625,
+          "recall": 0.8603305785123967
+        },
+        "minimal_active_u": {
+          "discovered_failures": 26,
+          "f1": 0.9743589743589745,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00250244140625,
+          "precision": 0.9914456800684346,
+          "predicted_failure_prevalence": 0.07135009765625,
+          "recall": 0.9578512396694215
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.47271235125153876,
+          "failure_prevalence": 0.0738525390625,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00103759765625,
+          "precision": 0.46943765281173594,
+          "predicted_failure_prevalence": 0.07489013671875,
+          "recall": 0.47603305785123967
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 632500000,
+      "repeat": 25
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 0,
+          "f1": 0.5442526625045905,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01788330078125,
+          "precision": 0.49137931034482757,
+          "predicted_failure_prevalence": 0.092041015625,
+          "recall": 0.6098765432098765
+        },
+        "factor_sur": {
+          "discovered_failures": 9,
+          "f1": 0.6764069264069263,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0355224609375,
+          "precision": 0.9873617693522907,
+          "predicted_failure_prevalence": 0.03863525390625,
+          "recall": 0.51440329218107
+        },
+        "minimal_active_u": {
+          "discovered_failures": 10,
+          "f1": 0.6637362637362637,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0372314453125,
+          "precision": 0.9983471074380166,
+          "predicted_failure_prevalence": 0.03692626953125,
+          "recall": 0.497119341563786
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5506883604505632,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00201416015625,
+          "precision": 0.5583756345177665,
+          "predicted_failure_prevalence": 0.0721435546875,
+          "recall": 0.5432098765432098
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 633000000,
+      "repeat": 26
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 5,
+          "f1": 0.6391478029294274,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01080322265625,
+          "precision": 0.6936416184971098,
+          "predicted_failure_prevalence": 0.0633544921875,
+          "recall": 0.5925925925925926
+        },
+        "factor_sur": {
+          "discovered_failures": 18,
+          "f1": 0.9013605442176871,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0047607421875,
+          "precision": 0.9322779243623571,
+          "predicted_failure_prevalence": 0.06939697265625,
+          "recall": 0.8724279835390947
+        },
+        "minimal_active_u": {
+          "discovered_failures": 32,
+          "f1": 0.9809286898839138,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0010986328125,
+          "precision": 0.9883040935672515,
+          "predicted_failure_prevalence": 0.07305908203125,
+          "recall": 0.9736625514403292
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5567928730512249,
+          "failure_prevalence": 0.07415771484375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01129150390625,
+          "precision": 0.6067961165048543,
+          "predicted_failure_prevalence": 0.0628662109375,
+          "recall": 0.51440329218107
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 633000000,
+      "repeat": 26
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07275390625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.38495794161306285,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02471923828125,
+          "precision": 0.4814356435643564,
+          "predicted_failure_prevalence": 0.04931640625,
+          "recall": 0.32069249793899424
+        },
+        "factor_sur": {
+          "discovered_failures": 6,
+          "f1": 0.6691891891891892,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03515625,
+          "precision": 0.9717425431711146,
+          "predicted_failure_prevalence": 0.03887939453125,
+          "recall": 0.5103050288540808
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.852367688022284,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0166015625,
+          "precision": 0.975557917109458,
+          "predicted_failure_prevalence": 0.05743408203125,
+          "recall": 0.7568013190436933
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.3869082407948568,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.04364013671875,
+          "precision": 0.6646586345381527,
+          "predicted_failure_prevalence": 0.0303955078125,
+          "recall": 0.27287716405605933
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 633500000,
+      "repeat": 27
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07275390625,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5065195586760282,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0263671875,
+          "precision": 0.646606914212548,
+          "predicted_failure_prevalence": 0.04766845703125,
+          "recall": 0.416323165704864
+        },
+        "factor_sur": {
+          "discovered_failures": 9,
+          "f1": 0.8966419537723506,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00811767578125,
+          "precision": 0.9518518518518518,
+          "predicted_failure_prevalence": 0.06591796875,
+          "recall": 0.8474855729596042
+        },
+        "minimal_active_u": {
+          "discovered_failures": 37,
+          "f1": 0.9834983498349834,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0001220703125,
+          "precision": 0.9843104872006606,
+          "predicted_failure_prevalence": 0.07391357421875,
+          "recall": 0.9826875515251443
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.6516746411483253,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0205078125,
+          "precision": 0.7765108323831242,
+          "predicted_failure_prevalence": 0.05352783203125,
+          "recall": 0.5614179719703215
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 633500000,
+      "repeat": 27
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07177734375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.15930232558139534,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.043701171875,
+          "precision": 0.2729083665338645,
+          "predicted_failure_prevalence": 0.0306396484375,
+          "recall": 0.11247947454844007
+        },
+        "factor_sur": {
+          "discovered_failures": 5,
+          "f1": 0.5951795376291197,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.02459716796875,
+          "precision": 0.7423312883435583,
+          "predicted_failure_prevalence": 0.04974365234375,
+          "recall": 0.4967159277504105
+        },
+        "minimal_active_u": {
+          "discovered_failures": 9,
+          "f1": 0.7285936689154124,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03106689453125,
+          "precision": 0.9901269393511989,
+          "predicted_failure_prevalence": 0.04327392578125,
+          "recall": 0.5763546798029556
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5866108786610879,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0028076171875,
+          "precision": 0.5981228668941979,
+          "predicted_failure_prevalence": 0.071533203125,
+          "recall": 0.5755336617405583
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 634000000,
+      "repeat": 28
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07177734375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.6241352805534205,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0101318359375,
+          "precision": 0.5867052023121387,
+          "predicted_failure_prevalence": 0.08447265625,
+          "recall": 0.6666666666666666
+        },
+        "factor_sur": {
+          "discovered_failures": 14,
+          "f1": 0.8488471391972673,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0057373046875,
+          "precision": 0.8843416370106761,
+          "predicted_failure_prevalence": 0.068603515625,
+          "recall": 0.8160919540229885
+        },
+        "minimal_active_u": {
+          "discovered_failures": 30,
+          "f1": 0.9761805265357292,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00262451171875,
+          "precision": 0.9940425531914894,
+          "predicted_failure_prevalence": 0.07171630859375,
+          "recall": 0.9589490968801314
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.5143361270401412,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01031494140625,
+          "precision": 0.555767397521449,
+          "predicted_failure_prevalence": 0.06402587890625,
+          "recall": 0.47865353037766833
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 634000000,
+      "repeat": 28
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.5945241199478487,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00823974609375,
+          "precision": 0.631578947368421,
+          "predicted_failure_prevalence": 0.06610107421875,
+          "recall": 0.5615763546798029
+        },
+        "factor_sur": {
+          "discovered_failures": 5,
+          "f1": 0.6909272183449651,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0262451171875,
+          "precision": 0.8794416243654822,
+          "predicted_failure_prevalence": 0.048095703125,
+          "recall": 0.5689655172413793
+        },
+        "minimal_active_u": {
+          "discovered_failures": 10,
+          "f1": 0.7246742328709542,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00347900390625,
+          "precision": 0.7424633936261843,
+          "predicted_failure_prevalence": 0.07086181640625,
+          "recall": 0.7077175697865353
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.687519747235387,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.04449462890625,
+          "precision": 0.5588084232152029,
+          "predicted_failure_prevalence": 0.11883544921875,
+          "recall": 0.8932676518883416
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 634500000,
+      "repeat": 29
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5073457394711067,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0240478515625,
+          "precision": 0.6286407766990292,
+          "predicted_failure_prevalence": 0.05029296875,
+          "recall": 0.42528735632183906
+        },
+        "factor_sur": {
+          "discovered_failures": 14,
+          "f1": 0.8886032562125108,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0062255859375,
+          "precision": 0.9292114695340502,
+          "predicted_failure_prevalence": 0.068115234375,
+          "recall": 0.8513957307060755
+        },
+        "minimal_active_u": {
+          "discovered_failures": 28,
+          "f1": 0.9687630154102458,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00213623046875,
+          "precision": 0.9830938292476754,
+          "predicted_failure_prevalence": 0.07220458984375,
+          "recall": 0.9548440065681445
+        },
+        "random_continuation": {
+          "discovered_failures": 7,
+          "f1": 0.6395256916996047,
+          "failure_prevalence": 0.0743408203125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0057373046875,
+          "precision": 0.6166158536585366,
+          "predicted_failure_prevalence": 0.080078125,
+          "recall": 0.6642036124794746
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 634500000,
+      "repeat": 29
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.580171358629131,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00030517578125,
+          "precision": 0.5789902280130294,
+          "predicted_failure_prevalence": 0.074951171875,
+          "recall": 0.5813573180703189
+        },
+        "factor_sur": {
+          "discovered_failures": 6,
+          "f1": 0.7290059010440308,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01483154296875,
+          "precision": 0.8193877551020409,
+          "predicted_failure_prevalence": 0.059814453125,
+          "recall": 0.6565821749795585
+        },
+        "minimal_active_u": {
+          "discovered_failures": 7,
+          "f1": 0.7917641553579785,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01885986328125,
+          "precision": 0.925601750547046,
+          "predicted_failure_prevalence": 0.0557861328125,
+          "recall": 0.6917416189697465
+        },
+        "random_continuation": {
+          "discovered_failures": 0,
+          "f1": 0.45729478231970755,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03436279296875,
+          "precision": 0.38521836506159013,
+          "predicted_failure_prevalence": 0.1090087890625,
+          "recall": 0.562551103843009
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 635000000,
+      "repeat": 30
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 6,
+          "f1": 0.5936,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0032958984375,
+          "precision": 0.5810493343774471,
+          "predicted_failure_prevalence": 0.07794189453125,
+          "recall": 0.60670482420278
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.899738448125545,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00927734375,
+          "precision": 0.9635854341736695,
+          "predicted_failure_prevalence": 0.06536865234375,
+          "recall": 0.8438266557645135
+        },
+        "minimal_active_u": {
+          "discovered_failures": 25,
+          "f1": 0.9780538302277433,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00189208984375,
+          "precision": 0.9907718120805369,
+          "predicted_failure_prevalence": 0.07275390625,
+          "recall": 0.9656582174979559
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.4584290307762976,
+          "failure_prevalence": 0.07464599609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01641845703125,
+          "precision": 0.5230607966457023,
+          "predicted_failure_prevalence": 0.0582275390625,
+          "recall": 0.4080130825838103
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 635000000,
+      "repeat": 30
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0771484375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 4,
+          "f1": 0.5157933853586028,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01617431640625,
+          "precision": 0.469553450608931,
+          "predicted_failure_prevalence": 0.0902099609375,
+          "recall": 0.5721352019785655
+        },
+        "factor_sur": {
+          "discovered_failures": 11,
+          "f1": 0.6979222163026105,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03350830078125,
+          "precision": 0.9864457831325302,
+          "predicted_failure_prevalence": 0.04052734375,
+          "recall": 0.5399835119538334
+        },
+        "minimal_active_u": {
+          "discovered_failures": 16,
+          "f1": 0.8195077484047403,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01416015625,
+          "precision": 0.9164118246687054,
+          "predicted_failure_prevalence": 0.05987548828125,
+          "recall": 0.7411376751854906
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.4813929668828952,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.03070068359375,
+          "precision": 0.41083916083916083,
+          "predicted_failure_prevalence": 0.104736328125,
+          "recall": 0.5812036273701566
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 635500000,
+      "repeat": 31
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0771484375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 7,
+          "f1": 0.641566265060241,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0140380859375,
+          "precision": 0.5904365904365905,
+          "predicted_failure_prevalence": 0.08807373046875,
+          "recall": 0.7023907666941468
+        },
+        "factor_sur": {
+          "discovered_failures": 18,
+          "f1": 0.8719539211342491,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01031494140625,
+          "precision": 0.9425287356321839,
+          "predicted_failure_prevalence": 0.063720703125,
+          "recall": 0.8112118713932399
+        },
+        "minimal_active_u": {
+          "discovered_failures": 33,
+          "f1": 0.9846153846153847,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00128173828125,
+          "precision": 0.9932885906040269,
+          "predicted_failure_prevalence": 0.07275390625,
+          "recall": 0.9760923330585326
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.4452187379016647,
+          "failure_prevalence": 0.07403564453125,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00958251953125,
+          "precision": 0.4197080291970803,
+          "predicted_failure_prevalence": 0.0836181640625,
+          "recall": 0.4740313272877164
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 635500000,
+      "repeat": 31
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.5959982971477225,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00384521484375,
+          "precision": 0.6124234470691163,
+          "predicted_failure_prevalence": 0.06976318359375,
+          "recall": 0.5804311774461028
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.8089995213020584,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01971435546875,
+          "precision": 0.956964892412231,
+          "predicted_failure_prevalence": 0.05389404296875,
+          "recall": 0.7006633499170812
+        },
+        "minimal_active_u": {
+          "discovered_failures": 13,
+          "f1": 0.6976495726495727,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.032958984375,
+          "precision": 0.9804804804804805,
+          "predicted_failure_prevalence": 0.0406494140625,
+          "recall": 0.5414593698175788
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.4116485686080948,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0235595703125,
+          "precision": 0.5085365853658537,
+          "predicted_failure_prevalence": 0.050048828125,
+          "recall": 0.34577114427860695
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 636000000,
+      "repeat": 32
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07373046875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 5,
+          "f1": 0.6825071691929536,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00177001953125,
+          "precision": 0.674493927125506,
+          "predicted_failure_prevalence": 0.07537841796875,
+          "recall": 0.6907131011608624
+        },
+        "factor_sur": {
+          "discovered_failures": 21,
+          "f1": 0.893339138006095,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00701904296875,
+          "precision": 0.9404216315307058,
+          "predicted_failure_prevalence": 0.06658935546875,
+          "recall": 0.8507462686567164
+        },
+        "minimal_active_u": {
+          "discovered_failures": 37,
+          "f1": 0.9795064826432456,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00128173828125,
+          "precision": 0.9881856540084388,
+          "predicted_failure_prevalence": 0.07232666015625,
+          "recall": 0.9709784411276948
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.6215384615384616,
+          "failure_prevalence": 0.0736083984375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0281982421875,
+          "precision": 0.8145161290322581,
+          "predicted_failure_prevalence": 0.04541015625,
+          "recall": 0.5024875621890548
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 636000000,
+      "repeat": 32
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.5383678440925701,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00213623046875,
+          "precision": 0.5308246597277823,
+          "predicted_failure_prevalence": 0.07623291015625,
+          "recall": 0.5461285008237232
+        },
+        "factor_sur": {
+          "discovered_failures": 9,
+          "f1": 0.76328125,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.008056640625,
+          "precision": 0.725854383358098,
+          "predicted_failure_prevalence": 0.0821533203125,
+          "recall": 0.8047775947281713
+        },
+        "minimal_active_u": {
+          "discovered_failures": 9,
+          "f1": 0.7145038167938932,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01171875,
+          "precision": 0.6657183499288762,
+          "predicted_failure_prevalence": 0.0858154296875,
+          "recall": 0.771004942339374
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5394059405940593,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00592041015625,
+          "precision": 0.5194508009153318,
+          "predicted_failure_prevalence": 0.08001708984375,
+          "recall": 0.5609555189456342
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 636500000,
+      "repeat": 33
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.076171875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.5580204778156996,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.005126953125,
+          "precision": 0.5787610619469027,
+          "predicted_failure_prevalence": 0.0689697265625,
+          "recall": 0.5387149917627677
+        },
+        "factor_sur": {
+          "discovered_failures": 17,
+          "f1": 0.9191080017490161,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00860595703125,
+          "precision": 0.9794967381174278,
+          "predicted_failure_prevalence": 0.06549072265625,
+          "recall": 0.8657331136738056
+        },
+        "minimal_active_u": {
+          "discovered_failures": 31,
+          "f1": 0.9632079371641173,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00054931640625,
+          "precision": 0.966804979253112,
+          "predicted_failure_prevalence": 0.07354736328125,
+          "recall": 0.9596375617792422
+        },
+        "random_continuation": {
+          "discovered_failures": 6,
+          "f1": 0.52541567695962,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01971435546875,
+          "precision": 0.6206509539842873,
+          "predicted_failure_prevalence": 0.05438232421875,
+          "recall": 0.45551894563426687
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 636500000,
+      "repeat": 33
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 0,
+          "f1": 0.18654434250764526,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0269775390625,
+          "precision": 0.24078947368421053,
+          "predicted_failure_prevalence": 0.04638671875,
+          "recall": 0.15224625623960067
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.8216414488766621,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01361083984375,
+          "precision": 0.9152196118488254,
+          "predicted_failure_prevalence": 0.05975341796875,
+          "recall": 0.7454242928452579
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.6352941176470588,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03778076171875,
+          "precision": 0.9725557461406518,
+          "predicted_failure_prevalence": 0.03558349609375,
+          "recall": 0.4717138103161398
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.33583738400353513,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00860595703125,
+          "precision": 0.3581526861451461,
+          "predicted_failure_prevalence": 0.06475830078125,
+          "recall": 0.3161397670549085
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 637000000,
+      "repeat": 34
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.6342756183745583,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.008544921875,
+          "precision": 0.6760828625235404,
+          "predicted_failure_prevalence": 0.0648193359375,
+          "recall": 0.5973377703826955
+        },
+        "factor_sur": {
+          "discovered_failures": 21,
+          "f1": 0.8587206626783249,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01409912109375,
+          "precision": 0.96086508753862,
+          "predicted_failure_prevalence": 0.05926513671875,
+          "recall": 0.7762063227953411
+        },
+        "minimal_active_u": {
+          "discovered_failures": 31,
+          "f1": 0.9281914893617021,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.009033203125,
+          "precision": 0.9933586337760911,
+          "predicted_failure_prevalence": 0.0643310546875,
+          "recall": 0.8710482529118136
+        },
+        "random_continuation": {
+          "discovered_failures": 3,
+          "f1": 0.5025817555938038,
+          "failure_prevalence": 0.0733642578125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0048828125,
+          "precision": 0.5204991087344029,
+          "predicted_failure_prevalence": 0.0684814453125,
+          "recall": 0.4858569051580699
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 637000000,
+      "repeat": 34
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07177734375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.4782293178519593,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.020263671875,
+          "precision": 0.4268134715025907,
+          "predicted_failure_prevalence": 0.09423828125,
+          "recall": 0.5437293729372937
+        },
+        "factor_sur": {
+          "discovered_failures": 8,
+          "f1": 0.7408163265306121,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0283203125,
+          "precision": 0.9705882352941176,
+          "predicted_failure_prevalence": 0.045654296875,
+          "recall": 0.599009900990099
+        },
+        "minimal_active_u": {
+          "discovered_failures": 10,
+          "f1": 0.6716981132075471,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0185546875,
+          "precision": 0.7841409691629956,
+          "predicted_failure_prevalence": 0.055419921875,
+          "recall": 0.5874587458745875
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.3588132635253054,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02691650390625,
+          "precision": 0.31094978826376285,
+          "predicted_failure_prevalence": 0.10089111328125,
+          "recall": 0.4240924092409241
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 637500000,
+      "repeat": 35
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07177734375,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 6,
+          "f1": 0.6367204535542957,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00799560546875,
+          "precision": 0.6753006475485661,
+          "predicted_failure_prevalence": 0.06597900390625,
+          "recall": 0.6023102310231023
+        },
+        "factor_sur": {
+          "discovered_failures": 20,
+          "f1": 0.921875,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00732421875,
+          "precision": 0.9725274725274725,
+          "predicted_failure_prevalence": 0.066650390625,
+          "recall": 0.8762376237623762
+        },
+        "minimal_active_u": {
+          "discovered_failures": 23,
+          "f1": 0.9393051485977397,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00213623046875,
+          "precision": 0.9532710280373832,
+          "predicted_failure_prevalence": 0.07183837890625,
+          "recall": 0.9257425742574258
+        },
+        "random_continuation": {
+          "discovered_failures": 5,
+          "f1": 0.7417027417027418,
+          "failure_prevalence": 0.073974609375,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.021240234375,
+          "precision": 0.658974358974359,
+          "predicted_failure_prevalence": 0.09521484375,
+          "recall": 0.8481848184818482
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 637500000,
+      "repeat": 35
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.548520302821748,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.029541015625,
+          "precision": 0.4702064896755162,
+          "predicted_failure_prevalence": 0.10345458984375,
+          "recall": 0.6581337737407101
+        },
+        "factor_sur": {
+          "discovered_failures": 11,
+          "f1": 0.8202676864244742,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0201416015625,
+          "precision": 0.9738933030646992,
+          "predicted_failure_prevalence": 0.05377197265625,
+          "recall": 0.708505367464905
+        },
+        "minimal_active_u": {
+          "discovered_failures": 15,
+          "f1": 0.8370403994552883,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01336669921875,
+          "precision": 0.9294354838709677,
+          "predicted_failure_prevalence": 0.060546875,
+          "recall": 0.7613542526837325
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.5566343042071198,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03466796875,
+          "precision": 0.80248833592535,
+          "predicted_failure_prevalence": 0.03924560546875,
+          "recall": 0.42609413707679605
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 638000000,
+      "repeat": 36
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0751953125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 2,
+          "f1": 0.48839458413926495,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0216064453125,
+          "precision": 0.5892648774795799,
+          "predicted_failure_prevalence": 0.05230712890625,
+          "recall": 0.41701073492981006
+        },
+        "factor_sur": {
+          "discovered_failures": 22,
+          "f1": 0.9126136812969553,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00653076171875,
+          "precision": 0.8755690440060698,
+          "predicted_failure_prevalence": 0.0804443359375,
+          "recall": 0.9529314616019818
+        },
+        "minimal_active_u": {
+          "discovered_failures": 33,
+          "f1": 0.9771309771309771,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00103759765625,
+          "precision": 0.9840871021775545,
+          "predicted_failure_prevalence": 0.0728759765625,
+          "recall": 0.9702725020644096
+        },
+        "random_continuation": {
+          "discovered_failures": 4,
+          "f1": 0.5628959276018098,
+          "failure_prevalence": 0.07391357421875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.012939453125,
+          "precision": 0.6226226226226226,
+          "predicted_failure_prevalence": 0.06097412109375,
+          "recall": 0.5136251032204789
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 638000000,
+      "repeat": 36
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.44294799850355404,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01617431640625,
+          "precision": 0.4029952348536419,
+          "predicted_failure_prevalence": 0.08966064453125,
+          "recall": 0.49169435215946844
+        },
+        "factor_sur": {
+          "discovered_failures": 7,
+          "f1": 0.7285646612979629,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01812744140625,
+          "precision": 0.8478500551267916,
+          "predicted_failure_prevalence": 0.05535888671875,
+          "recall": 0.6387043189368771
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.8322981366459627,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01922607421875,
+          "precision": 0.9797525309336333,
+          "predicted_failure_prevalence": 0.05426025390625,
+          "recall": 0.723421926910299
+        },
+        "random_continuation": {
+          "discovered_failures": 0,
+          "f1": 0.496559633027523,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.04052734375,
+          "precision": 0.8018518518518518,
+          "predicted_failure_prevalence": 0.032958984375,
+          "recall": 0.3596345514950166
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 638500000,
+      "repeat": 37
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 5,
+          "f1": 0.5899280575539568,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03118896484375,
+          "precision": 0.5020408163265306,
+          "predicted_failure_prevalence": 0.10467529296875,
+          "recall": 0.7151162790697675
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.8216303470540758,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0042724609375,
+          "precision": 0.7990580847723705,
+          "predicted_failure_prevalence": 0.0777587890625,
+          "recall": 0.845514950166113
+        },
+        "minimal_active_u": {
+          "discovered_failures": 30,
+          "f1": 0.9853617733166039,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00103759765625,
+          "precision": 0.9924178601516428,
+          "predicted_failure_prevalence": 0.07244873046875,
+          "recall": 0.978405315614618
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.6477772349780166,
+          "failure_prevalence": 0.073486328125,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.02203369140625,
+          "precision": 0.7864768683274022,
+          "predicted_failure_prevalence": 0.05145263671875,
+          "recall": 0.5506644518272426
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 638500000,
+      "repeat": 37
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 1,
+          "f1": 0.42723492723492723,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03076171875,
+          "precision": 0.5788732394366197,
+          "predicted_failure_prevalence": 0.0433349609375,
+          "recall": 0.3385502471169687
+        },
+        "factor_sur": {
+          "discovered_failures": 4,
+          "f1": 0.7391304347826086,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0162353515625,
+          "precision": 0.8428270042194093,
+          "predicted_failure_prevalence": 0.057861328125,
+          "recall": 0.658154859967051
+        },
+        "minimal_active_u": {
+          "discovered_failures": 11,
+          "f1": 0.8376824413976116,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.01019287109375,
+          "precision": 0.9044890162368673,
+          "predicted_failure_prevalence": 0.06390380859375,
+          "recall": 0.7800658978583196
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.4838709677419355,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.0157470703125,
+          "precision": 0.549163179916318,
+          "predicted_failure_prevalence": 0.058349609375,
+          "recall": 0.43245469522240526
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 639000000,
+      "repeat": 38
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.07470703125,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 5,
+          "f1": 0.4512411347517731,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.010498046875,
+          "precision": 0.4884836852207294,
+          "predicted_failure_prevalence": 0.0635986328125,
+          "recall": 0.41927512355848434
+        },
+        "factor_sur": {
+          "discovered_failures": 15,
+          "f1": 0.918112141992739,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00311279296875,
+          "precision": 0.899604743083004,
+          "predicted_failure_prevalence": 0.07720947265625,
+          "recall": 0.9373970345963756
+        },
+        "minimal_active_u": {
+          "discovered_failures": 29,
+          "f1": 0.979760429574556,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.00042724609375,
+          "precision": 0.9826014913007457,
+          "predicted_failure_prevalence": 0.07366943359375,
+          "recall": 0.9769357495881383
+        },
+        "random_continuation": {
+          "discovered_failures": 2,
+          "f1": 0.4263852242744063,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 0,
+          "pf_absolute_error": 0.03253173828125,
+          "precision": 0.593245227606461,
+          "predicted_failure_prevalence": 0.04156494140625,
+          "recall": 0.33278418451400327
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 639000000,
+      "repeat": 38
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 30,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 3,
+          "f1": 0.3339587242026266,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.01806640625,
+          "precision": 0.3877995642701525,
+          "predicted_failure_prevalence": 0.0560302734375,
+          "recall": 0.2932454695222405
+        },
+        "factor_sur": {
+          "discovered_failures": 13,
+          "f1": 0.7228915662650602,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0341796875,
+          "precision": 0.608793686583991,
+          "predicted_failure_prevalence": 0.1082763671875,
+          "recall": 0.8896210873146623
+        },
+        "minimal_active_u": {
+          "discovered_failures": 8,
+          "f1": 0.7833400080096116,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00421142578125,
+          "precision": 0.7622759158222915,
+          "predicted_failure_prevalence": 0.07830810546875,
+          "recall": 0.8056013179571664
+        },
+        "random_continuation": {
+          "discovered_failures": 1,
+          "f1": 0.3834931221342226,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00177001953125,
+          "precision": 0.3881856540084388,
+          "predicted_failure_prevalence": 0.07232666015625,
+          "recall": 0.37891268533772654
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 639500000,
+      "repeat": 39
+    },
+    {
+      "benchmark": "four_branch",
+      "budget": 60,
+      "candidate_count": 2048,
+      "candidate_prevalence": 0.0732421875,
+      "initial_design_sha256": "700a4498438a801b5781533040bce85a20ae4bfe08866f7552ff33e172923b0a",
+      "methods": {
+        "balanced_qmc": {
+          "discovered_failures": 7,
+          "f1": 0.6757369614512473,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.0133056640625,
+          "precision": 0.6243016759776536,
+          "predicted_failure_prevalence": 0.08740234375,
+          "recall": 0.7364085667215815
+        },
+        "factor_sur": {
+          "discovered_failures": 25,
+          "f1": 0.8436058700209644,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.00262451171875,
+          "precision": 0.8590947907771136,
+          "predicted_failure_prevalence": 0.07147216796875,
+          "recall": 0.828665568369028
+        },
+        "minimal_active_u": {
+          "discovered_failures": 24,
+          "f1": 0.9775747508305648,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.001220703125,
+          "precision": 0.9857621440536013,
+          "predicted_failure_prevalence": 0.0728759765625,
+          "recall": 0.9695222405271828
+        },
+        "random_continuation": {
+          "discovered_failures": 6,
+          "f1": 0.6451367781155015,
+          "failure_prevalence": 0.0740966796875,
+          "initial_failures": 1,
+          "pf_absolute_error": 0.012451171875,
+          "precision": 0.5987306064880112,
+          "predicted_failure_prevalence": 0.0865478515625,
+          "recall": 0.699341021416804
+        }
+      },
+      "oracle_count": 16384,
+      "pool_skip": 639500000,
+      "repeat": 39
+    }
+  ],
+  "registry": {
+    "benchmarks": [
+      {
+        "batch_size": 4,
+        "budgets": [
+          30,
+          60
+        ],
+        "candidate_per_configuration": 2048,
+        "initial_design_size": 12,
+        "input_sd": 1.5,
+        "k": 6.0,
+        "methods": [
+          "minimal_active_u",
+          "balanced_qmc",
+          "random_continuation",
+          "factor_sur"
+        ],
+        "name": "four_branch",
+        "note": "Single configuration: the categorical LVGP arm is not defined. Initial size 12 follows AK-MCS.",
+        "oracle_per_configuration": 16384,
+        "pool_skip_base": 620000000,
+        "pool_stride": 500000,
+        "random_seed_base": 20265400
+      },
+      {
+        "batch_size": 3,
+        "budgets": [
+          36,
+          54
+        ],
+        "candidate_per_configuration": 256,
+        "critical_flow": 190.155,
+        "critical_flow_definition": "0.92 quantile of the flow on a reference QMC sample (9 x 20000 points, Halton skip 900000000), computed before execution without any active-learning output",
+        "initial_design_size": 18,
+        "methods": [
+          "minimal_active_u",
+          "balanced_qmc",
+          "random_continuation",
+          "factor_sur",
+          "lvgp_active_u"
+        ],
+        "name": "borehole_mixed",
+        "oracle_per_configuration": 2048,
+        "pool_skip_base": 650000000,
+        "pool_stride": 500000,
+        "random_seed_base": 20266400
+      }
+    ],
+    "development_note": "Before locking, the borehole budgets (initially 90/180 with 36 initial points) were reduced to 36/54 with 18 initial points because three development pools (skip 640000000 + r x 500000, r = 0..2) gave recall near 1 for every method; one four-branch development pool (skip 610000000) was run for timing. Campaign pools are disjoint from all development pools.",
+    "implementation_files": [
+      "experiments/standard_benchmark_campaign_v1.yaml",
+      "experiments/run_standard_benchmark_campaign.py",
+      "src/paper1/standard_benchmarks.py",
+      "experiments/run_pilot.py",
+      "experiments/run_factorial_ablation.py",
+      "experiments/registry_lock.py",
+      "src/paper1/acquisition.py",
+      "src/paper1/config_io.py",
+      "src/paper1/latent_gp.py",
+      "src/paper1/metrics.py",
+      "src/paper1/mixed_gp.py",
+      "src/paper1/qmc.py"
+    ],
+    "instances_per_benchmark": 40,
+    "interpretation": {
+      "geological_validation_claim": false,
+      "role": "external reference: standard functions on which other active-learning reliability methods are usually reported"
+    },
+    "likelihood_evaluation_budget": 50,
+    "methods": [
+      "minimal_active_u",
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "primary_analysis": {
+      "alpha": 0.05,
+      "bootstrap_resamples": 50000,
+      "bootstrap_seed": 20265402,
+      "budget": "larger budget of each benchmark",
+      "confidence_interval": "paired_percentile_bootstrap_95",
+      "contrast": "minimal_active_u_minus_balanced_qmc",
+      "endpoint": "recall",
+      "holm_over_benchmarks": true,
+      "minimum_practical_mean_difference": 0.05,
+      "permutations": 200000,
+      "test": "one_sided_paired_sign_flip",
+      "test_seed": 20265401
+    },
+    "schema_version": "1.0.0",
+    "scope": "Five-method comparison on standard external test functions with the same selection rules, surrogates, tuning allowance and metrics: four-branch series system (Echard et al. 2011; k = 6, inputs N(0, 1.5^2)) and borehole function (Harper and Gupta 1983; Morris et al. 1993) with rw and L as three-level categorical factors. Instances are disjoint QMC pool pairs.",
+    "secondary_analysis": {
+      "budgets": "both",
+      "contrasts": [
+        "balanced_qmc",
+        "random_continuation",
+        "factor_sur",
+        "lvgp_active_u"
+      ],
+      "endpoint": "recall"
+    },
+    "status": "frozen_standard_benchmarks_before_execution",
+    "sur_validation_size": 128
+  },
+  "status": "complete_standard_benchmark_shard",
+  "summary": {
+    "30": {
+      "balanced_qmc": {
+        "discovered_failures": {
+          "maximum": 4.0,
+          "mean": 1.9,
+          "minimum": 0.0,
+          "std": 1.1277388313766943
+        },
+        "f1": {
+          "maximum": 0.6286427976686095,
+          "mean": 0.45406409361615596,
+          "minimum": 0.15930232558139534,
+          "std": 0.11638343400379784
+        },
+        "precision": {
+          "maximum": 0.6532137518684604,
+          "mean": 0.464924779702433,
+          "minimum": 0.24078947368421053,
+          "std": 0.10764229473571256
+        },
+        "recall": {
+          "maximum": 0.78500823723229,
+          "mean": 0.4640201963083637,
+          "minimum": 0.11247947454844007,
+          "std": 0.15950318326086216
+        }
+      },
+      "factor_sur": {
+        "discovered_failures": {
+          "maximum": 15.0,
+          "mean": 8.325,
+          "minimum": 2.0,
+          "std": 3.1328491169770034
+        },
+        "f1": {
+          "maximum": 0.8579662412515439,
+          "mean": 0.7423607305226462,
+          "minimum": 0.5745856353591159,
+          "std": 0.06579001461652743
+        },
+        "precision": {
+          "maximum": 0.9873617693522907,
+          "mean": 0.875279506714454,
+          "minimum": 0.608793686583991,
+          "std": 0.10229624592716922
+        },
+        "recall": {
+          "maximum": 0.8896210873146623,
+          "mean": 0.6602829630811236,
+          "minimum": 0.4735099337748344,
+          "std": 0.10887854260469494
+        }
+      },
+      "minimal_active_u": {
+        "discovered_failures": {
+          "maximum": 16.0,
+          "mean": 11.4,
+          "minimum": 7.0,
+          "std": 2.3071794301867645
+        },
+        "f1": {
+          "maximum": 0.9091670154876518,
+          "mean": 0.7421916938598432,
+          "minimum": 0.4654956085319949,
+          "std": 0.0888693535942753
+        },
+        "precision": {
+          "maximum": 0.9983471074380166,
+          "mean": 0.9185687701580434,
+          "minimum": 0.6657183499288762,
+          "std": 0.07888547175454938
+        },
+        "recall": {
+          "maximum": 0.9012448132780083,
+          "mean": 0.638776800603896,
+          "minimum": 0.30360065466448444,
+          "std": 0.1279596093879397
+        }
+      },
+      "random_continuation": {
+        "discovered_failures": {
+          "maximum": 6.0,
+          "mean": 2.05,
+          "minimum": 0.0,
+          "std": 1.280024038235821
+        },
+        "f1": {
+          "maximum": 0.7031408308004053,
+          "mean": 0.46322257091682084,
+          "minimum": 0.24745497259201252,
+          "std": 0.11382487451007908
+        },
+        "precision": {
+          "maximum": 0.911957950065703,
+          "mean": 0.5083140717164123,
+          "minimum": 0.23476968796433878,
+          "std": 0.1488612447463407
+        },
+        "recall": {
+          "maximum": 0.8932676518883416,
+          "mean": 0.45416912351743444,
+          "minimum": 0.20891824938067713,
+          "std": 0.15613509815829027
+        }
+      }
+    },
+    "60": {
+      "balanced_qmc": {
+        "discovered_failures": {
+          "maximum": 7.0,
+          "mean": 4.3,
+          "minimum": 1.0,
+          "std": 1.66717940830829
+        },
+        "f1": {
+          "maximum": 0.6825071691929536,
+          "mean": 0.5596150906933348,
+          "minimum": 0.25231368728689724,
+          "std": 0.09997595205366745
+        },
+        "precision": {
+          "maximum": 0.7615606936416185,
+          "mean": 0.5998307635627561,
+          "minimum": 0.30723606168446027,
+          "std": 0.08340528568703715
+        },
+        "recall": {
+          "maximum": 0.8563218390804598,
+          "mean": 0.5424294180641084,
+          "minimum": 0.2140495867768595,
+          "std": 0.14522802609731206
+        }
+      },
+      "factor_sur": {
+        "discovered_failures": {
+          "maximum": 25.0,
+          "mean": 17.125,
+          "minimum": 7.0,
+          "std": 4.164486609169097
+        },
+        "f1": {
+          "maximum": 0.953757225433526,
+          "mean": 0.8716063596770859,
+          "minimum": 0.7202696196437169,
+          "std": 0.04857222619736809
+        },
+        "precision": {
+          "maximum": 0.9837232960325534,
+          "mean": 0.9027883265777845,
+          "minimum": 0.7280761386811693,
+          "std": 0.06353342480100234
+        },
+        "recall": {
+          "maximum": 0.9564860426929392,
+          "mean": 0.8472573576376637,
+          "minimum": 0.6166529266281946,
+          "std": 0.06763812437519139
+        }
+      },
+      "minimal_active_u": {
+        "discovered_failures": {
+          "maximum": 40.0,
+          "mean": 32.0,
+          "minimum": 23.0,
+          "std": 4.3794391398313985
+        },
+        "f1": {
+          "maximum": 0.9872794419368075,
+          "mean": 0.9723199458729266,
+          "minimum": 0.9009497964721845,
+          "std": 0.01691098531660807
+        },
+        "precision": {
+          "maximum": 0.9966101694915255,
+          "mean": 0.9872650932860821,
+          "minimum": 0.9532710280373832,
+          "std": 0.008915991469258484
+        },
+        "recall": {
+          "maximum": 0.9826875515251443,
+          "mean": 0.9583390308856405,
+          "minimum": 0.8224607762180016,
+          "std": 0.03017752010393246
+        }
+      },
+      "random_continuation": {
+        "discovered_failures": {
+          "maximum": 7.0,
+          "mean": 4.25,
+          "minimum": 1.0,
+          "std": 1.9447496707934628
+        },
+        "f1": {
+          "maximum": 0.7770800627943485,
+          "mean": 0.5687930571863553,
+          "minimum": 0.35134168157423973,
+          "std": 0.09672133563881617
+        },
+        "precision": {
+          "maximum": 0.8145161290322581,
+          "mean": 0.5996049233315107,
+          "minimum": 0.31036662452591657,
+          "std": 0.1126154189349617
+        },
+        "recall": {
+          "maximum": 0.8481848184818482,
+          "mean": 0.5572367717797678,
+          "minimum": 0.26885245901639343,
+          "std": 0.12468200325077514
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1.0",
+  "policy": "Constraints apply only to coexistence and the pre-operational state; injection-induced slip is never filtered.",
+  "rules": [
+    {
+      "id": "CCA-PRE-001",
+      "type": "pre_operational_physical",
+      "predicate": "initial_coulomb_margin_mpa >= 0.5",
+      "source": "paper1 protocol",
+      "confidence": "provisional",
+      "version": 1
+    },
+    {
+      "id": "CCA-LOG-001",
+      "type": "logical",
+      "predicate": "fault_hydraulic_architecture implies its conditional transmissivity range",
+      "source": "dimension definition",
+      "confidence": "high",
+      "version": 1
+    },
+    {
+      "id": "CCA-LOG-002",
+      "type": "logical",
+      "predicate": "stress_regime implies its conditional dip and stress-ratio ranges",
+      "source": "2D Andersonian prototype definition",
+      "confidence": "high",
+      "version": 1
+    }
+  ]
+}
+

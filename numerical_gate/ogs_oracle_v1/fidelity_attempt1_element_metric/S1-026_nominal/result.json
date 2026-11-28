@@ -1,0 +1,67 @@
+{
+  "case_id": "S1-026",
+  "configuration_id": "intermediate__proximal__single_planar__reverse",
+  "injection_intensity_mpa": 3.4828664284239887,
+  "mesh_scale": 2.0,
+  "horizon_years": 2.0,
+  "runtime_seconds": 17.769286155700684,
+  "returncode": 0,
+  "solver": {
+    "ogs_version": "6.5.9",
+    "completed": true,
+    "accepted_steps": 22,
+    "rejected_steps": 0,
+    "nonlinear_iterations": 3
+  },
+  "ogs_series": [
+    {
+      "time_s": 86400.0,
+      "time_years": 0.0027378507871321013,
+      "maximum_fault_pressure_increase_mpa": 2.0972627054899933e-05,
+      "minimum_coulomb_margin_mpa": 9.618635300144598
+    },
+    {
+      "time_s": 604800.0,
+      "time_years": 0.019164955509924708,
+      "maximum_fault_pressure_increase_mpa": 0.006509360617637634,
+      "minimum_coulomb_margin_mpa": 9.612627903560792
+    },
+    {
+      "time_s": 2592000.0,
+      "time_years": 0.08213552361396304,
+      "maximum_fault_pressure_increase_mpa": 0.09691951678292453,
+      "minimum_coulomb_margin_mpa": 9.54622632513813
+    },
+    {
+      "time_s": 7776000.0,
+      "time_years": 0.2464065708418891,
+      "maximum_fault_pressure_increase_mpa": 0.46350609308030455,
+      "minimum_coulomb_margin_mpa": 9.282628416984616
+    },
+    {
+      "time_s": 15552000.0,
+      "time_years": 0.4928131416837782,
+      "maximum_fault_pressure_increase_mpa": 1.1082588755556009,
+      "minimum_coulomb_margin_mpa": 8.814026137469106
+    },
+    {
+      "time_s": 31557600.0,
+      "time_years": 1.0,
+      "maximum_fault_pressure_increase_mpa": 2.55725858415414,
+      "minimum_coulomb_margin_mpa": 7.74054915864256
+    },
+    {
+      "time_s": 63115200.0,
+      "time_years": 2.0,
+      "maximum_fault_pressure_increase_mpa": 3.005701155825086,
+      "minimum_coulomb_margin_mpa": 7.3689030412671865
+    }
+  ],
+  "ogs_final": {
+    "time_s": 63115200.0,
+    "time_years": 2.0,
+    "maximum_fault_pressure_increase_mpa": 3.005701155825086,
+    "minimum_coulomb_margin_mpa": 7.3689030412671865
+  },
+  "ogs_reactivated": false
+}

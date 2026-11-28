@@ -1,0 +1,74 @@
+{
+  "case_id": "S1-043",
+  "configuration_id": "conductive__proximal__single_planar__normal",
+  "level": "nominal",
+  "injection_intensity_mpa": 0.7519370792578548,
+  "mesh_scale": 0.75,
+  "horizon_years": 2.0,
+  "runtime_seconds": 601.2972962856293,
+  "threads": 1,
+  "solver": {
+    "ogs_version": "6.5.9",
+    "completed": true,
+    "accepted_steps": 88,
+    "rejected_steps": 0,
+    "nonlinear_iterations": 2
+  },
+  "ogs_series": [
+    {
+      "time_s": 86400.0,
+      "time_years": 0.0027378507871321013,
+      "maximum_fault_pressure_increase_mpa": 2.456576079130173e-07,
+      "minimum_coulomb_margin_mpa": 5.802864199109391
+    },
+    {
+      "time_s": 604800.0,
+      "time_years": 0.019164955509924708,
+      "maximum_fault_pressure_increase_mpa": 7.071338944137097e-06,
+      "minimum_coulomb_margin_mpa": 5.802841664928671
+    },
+    {
+      "time_s": 2592000.0,
+      "time_years": 0.08213552361396304,
+      "maximum_fault_pressure_increase_mpa": 0.00019793322756141423,
+      "minimum_coulomb_margin_mpa": 5.802559353783043
+    },
+    {
+      "time_s": 7776000.0,
+      "time_years": 0.2464065708418891,
+      "maximum_fault_pressure_increase_mpa": 0.007470909722618759,
+      "minimum_coulomb_margin_mpa": 5.8008658751221445
+    },
+    {
+      "time_s": 15552000.0,
+      "time_years": 0.4928131416837782,
+      "maximum_fault_pressure_increase_mpa": 0.04199042033022642,
+      "minimum_coulomb_margin_mpa": 5.796765168822044
+    },
+    {
+      "time_s": 31557600.0,
+      "time_years": 1.0,
+      "maximum_fault_pressure_increase_mpa": 0.1727982746453397,
+      "minimum_coulomb_margin_mpa": 5.771008515667318
+    },
+    {
+      "time_s": 63115200.0,
+      "time_years": 2.0,
+      "maximum_fault_pressure_increase_mpa": 0.36888365999767186,
+      "minimum_coulomb_margin_mpa": 5.718721582746329
+    }
+  ],
+  "ogs_final": {
+    "time_s": 63115200.0,
+    "time_years": 2.0,
+    "maximum_fault_pressure_increase_mpa": 0.36888365999767186,
+    "minimum_coulomb_margin_mpa": 5.718721582746329
+  },
+  "ogs_reactivated": false,
+  "reduced_m0": {
+    "margin_mpa": 5.696700607553828,
+    "initial_margin_mpa": 5.802864999395426,
+    "maximum_pressure_increase_mpa": 0.17366578327154356,
+    "failed": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "status": "development_timing_probe_only",
+  "cases": [
+    "S1-025"
+  ],
+  "upper_injection_mpa": 18.0,
+  "mesh_scale": 0.75,
+  "ramp_seconds": 31557600.0,
+  "output_times_s": [
+    86400.0,
+    604800.0
+  ],
+  "stage_repeats": [
+    8,
+    6
+  ],
+  "implementation_files": [
+    "experiments/ogs_dev_probe.yaml",
+    "experiments/run_ogs_sentinel_campaign.py",
+    "experiments/build_ogs_sentinel_dryrun.py"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_standard_benchmarks_before_execution",
+  "scope": "Five-method comparison on standard external test functions with the same selection rules, surrogates, tuning allowance and metrics: four-branch series system (Echard et al. 2011; k = 6, inputs N(0, 1.5^2)) and borehole function (Harper and Gupta 1983; Morris et al. 1993) with rw and L as three-level categorical factors. Instances are disjoint QMC pool pairs.",
+  "instances_per_benchmark": 40,
+  "likelihood_evaluation_budget": 50,
+  "sur_validation_size": 128,
+  "methods": [
+    "minimal_active_u",
+    "balanced_qmc",
+    "random_continuation",
+    "factor_sur",
+    "lvgp_active_u"
+  ],
+  "benchmarks": [
+    {
+      "name": "four_branch",
+      "k": 6.0,
+      "input_sd": 1.5,
+      "budgets": [
+        30,
+        60
+      ],
+      "initial_design_size": 12,
+      "batch_size": 4,
+      "candidate_per_configuration": 2048,
+      "oracle_per_configuration": 16384,
+      "pool_skip_base": 620000000,
+      "pool_stride": 500000,
+      "random_seed_base": 20265400,
+      "methods": [
+        "minimal_active_u",
+        "balanced_qmc",
+        "random_continuation",
+        "factor_sur"
+      ],
+      "note": "Single configuration: the categorical LVGP arm is not defined. Initial size 12 follows AK-MCS."
+    },
+    {
+      "name": "borehole_mixed",
+      "critical_flow": 190.155,
+      "critical_flow_definition": "0.92 quantile of the flow on a reference QMC sample (9 x 20000 points, Halton skip 900000000), computed before execution without any active-learning output",
+      "budgets": [
+        36,
+        54
+      ],
+      "initial_design_size": 18,
+      "batch_size": 3,
+      "candidate_per_configuration": 256,
+      "oracle_per_configuration": 2048,
+      "pool_skip_base": 650000000,
+      "pool_stride": 500000,
+      "random_seed_base": 20266400,
+      "methods": [
+        "minimal_active_u",
+        "balanced_qmc",
+        "random_continuation",
+        "factor_sur",
+        "lvgp_active_u"
+      ]
+    }
+  ],
+  "primary_analysis": {
+    "endpoint": "recall",
+    "contrast": "minimal_active_u_minus_balanced_qmc",
+    "budget": "larger budget of each benchmark",
+    "test": "one_sided_paired_sign_flip",
+    "permutations": 200000,
+    "test_seed": 20265401,
+    "alpha": 0.05,
+    "holm_over_benchmarks": true,
+    "minimum_practical_mean_difference": 0.05,
+    "confidence_interval": "paired_percentile_bootstrap_95",
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20265402
+  },
+  "secondary_analysis": {
+    "contrasts": [
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "budgets": "both",
+    "endpoint": "recall"
+  },
+  "interpretation": {
+    "role": "external reference: standard functions on which other active-learning reliability methods are usually reported",
+    "geological_validation_claim": false
+  },
+  "implementation_files": [
+    "experiments/standard_benchmark_campaign_v1.yaml",
+    "experiments/run_standard_benchmark_campaign.py",
+    "src/paper1/standard_benchmarks.py",
+    "experiments/run_pilot.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/registry_lock.py",
+    "src/paper1/acquisition.py",
+    "src/paper1/config_io.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/metrics.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/qmc.py"
+  ],
+  "development_note": "Before locking, the borehole budgets (initially 90/180 with 36 initial points) were reduced to 36/54 with 18 initial points because three development pools (skip 640000000 + r x 500000, r = 0..2) gave recall near 1 for every method; one four-branch development pool (skip 610000000) was run for timing. Campaign pools are disjoint from all development pools."
+}

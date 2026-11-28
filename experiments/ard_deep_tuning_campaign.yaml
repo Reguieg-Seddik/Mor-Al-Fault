@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_ard_deep_tuning_before_execution",
+  "scope": "Anisotropic (ARD) per-factor kernel and deeper hyperparameter optimisation (200 evaluations) in the harmonized design",
+  "configuration_count": 54,
+  "benchmarks": [
+    {
+      "name": "M1",
+      "hyperprior": "m1_hyperprior.yaml",
+      "instance_seed_base": 2280000
+    },
+    {
+      "name": "M2",
+      "hyperprior": "m2_hyperprior.yaml",
+      "instance_seed_base": 2290000
+    }
+  ],
+  "instances_per_benchmark": 20,
+  "budgets": [
+    150,
+    300
+  ],
+  "initial_design_size": 90,
+  "batch_size": 20,
+  "candidate_per_configuration": 64,
+  "oracle_per_configuration": 256,
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "reference_evaluation_budget": 50,
+  "deep_evaluation_budget": 200,
+  "arms": [
+    "iso50_active_u",
+    "iso200_active_u",
+    "ard200_active_u",
+    "lvgp200_active_u",
+    "qmc_ard200",
+    "random_ard200"
+  ],
+  "pool_skip_base": 530000000,
+  "pool_stride": 500000,
+  "random_seed_base": 20263900,
+  "analysis": {
+    "contrasts": [
+      "ard200_active_u minus qmc_ard200",
+      "ard200_active_u minus random_ard200",
+      "ard200_active_u minus lvgp200_active_u",
+      "ard200_active_u minus iso200_active_u",
+      "iso200_active_u minus iso50_active_u"
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20263901
+  },
+  "interpretation": {
+    "role": "locked kernel and optimisation robustness check; descriptive paired intervals",
+    "geological_validation_claim": false
+  },
+  "implementation_files": [
+    "experiments/ard_deep_tuning_campaign.yaml",
+    "experiments/run_ard_campaign.py",
+    "src/paper1/ard_gp.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/acquisition.py",
+    "src/paper1/metrics.py",
+    "src/paper1/benchmark_instances.py",
+    "src/paper1/scenario_generator.py",
+    "src/paper1/gmb.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/qmc.py",
+    "src/paper1/config_io.py",
+    "experiments/run_pilot.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/m1_hyperprior.yaml",
+    "experiments/m2_hyperprior.yaml",
+    "experiments/registry_lock.py"
+  ]
+}

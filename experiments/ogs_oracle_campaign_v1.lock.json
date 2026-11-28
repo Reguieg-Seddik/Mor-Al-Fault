@@ -1,0 +1,30 @@
+{
+  "registry": "experiments/ogs_oracle_campaign_v1.yaml",
+  "schema_version": "1.0.0",
+  "sha256": {
+    "experiments/analyze_ogs_long_horizon.py": "3210db7f19b1fc549d3528dcfe5b1603a75dac75a5d2696edc36cb59b7283780",
+    "experiments/analyze_ogs_stress_projection.py": "20196e99a35780709974fac88367c3cb88f437d85679901a0954e271d0d2a18e",
+    "experiments/build_ogs_oracle_manifests.py": "36efc1f523a2984a06fff9d3e79a1347e02890fb6c570b6e6bb3153fb79901f3",
+    "experiments/build_ogs_sentinel_dryrun.py": "5830c3c0236045ce994d40e5d1397b81c52a391424fa76d522183dd075fa2ab9",
+    "experiments/fit_recalibrated_model.py": "d988cfdd9a3a610284fb476c9567768df239a04735bf42a1c0f2adb708a3f4f9",
+    "experiments/ogs_case_runner.py": "8ee394dcb49c7ea1d07712aa05106d78d46db17a88df78694b9fd64447cb1c66",
+    "experiments/ogs_oracle_campaign_v1.yaml": "22eff8bfcb9c4d973effed69166711abb4e8f81139c2a391db4533bfbbd64ea5",
+    "experiments/ogs_patch_metric.py": "0255113cf139bd8d6fb23d9e5a24f0279f0e127a830a06224fa246a117f3a26f",
+    "experiments/registry_lock.py": "95815c6e9e4f82b9e3618cc2f516ccae3ad7a4d388bf48d700f12e2117143ade",
+    "experiments/run_ogs_batch.py": "786c6afbf5def6fb8e483f88c93b7e3e68cf2d9a2b3d23f60d0ede898cbe1356",
+    "experiments/run_ogs_oracle_al.py": "9f3919ab4f2e803d1deaa112125cca535e8c3129f944ffb4ae1899415cbb1d89",
+    "experiments/run_ogs_sentinel_campaign.py": "e3ab6e3591368ffa957c05436b94ff58b42da35209381de7a848fc7379626f3a",
+    "experiments/sentinel_patch_metric.py": "69907e9adc532111d014d195ef3a0223842d958e4f972b7dd9baea316d7222ba",
+    "numerical_gate/ogs_sentinel_campaign_v1_patch_metric.json": "ee620d261ab61a9c21c758219197c663cf8e5a5280c0d897d0d3fbf71cb34a53",
+    "numerical_gate/recalibrated_m0r_calibration.json": "63e934321dabc0efdb53e3e11f8656b4654a8166ab4812b4228f63a0e67a07e1",
+    "src/paper1/acquisition.py": "4af04ff07adb12fbc30eea2f5de491a80de1a4dd1e91fe031fd0ad1aaae13fa1",
+    "src/paper1/gmb.py": "135c8d28c96d12ea4bcf34ba56a93588da055c927dcd1457808aa0b7d669ea96",
+    "src/paper1/latent_gp.py": "4a78d1ee974c0a2e1947c18aab666ebbe077f87176bda7529ed4509fa539f424",
+    "src/paper1/metrics.py": "242a38a70de674d4a017206231f2c03bd3b806256689a95b7e7c581f24c60ce0",
+    "src/paper1/mixed_gp.py": "3c025631cb093eb08971b6a2decfab2bb4cb42b5dc106315f0599e686ca70705",
+    "src/paper1/qmc.py": "7b08f637cb52530558059d77334f3126b093d3ed1e9a3928160db6594b2ea2b0",
+    "src/paper1/recalibrated_model.py": "d193e114996d0af698d1978b31d2a53f9c6c01b5655ba48c4116861ed855f0ef",
+    "src/paper1/reduced_model.py": "847641e86a7e14c477d130dea9cd70641a3b039570100c439511c6d838f8db0d",
+    "src/paper1/scenario_generator.py": "057b34bb3dceb78ca687cff227b994125945ddf7f1460751bbb2fdc944a237e6"
+  }
+}

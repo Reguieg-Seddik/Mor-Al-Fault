@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "status": "frozen_tuning_convergence_diagnostic_before_execution",
+  "scope": "Tuning-allowance convergence diagnostic: harmonized five-method comparison with 12 marginal-likelihood evaluations; the five allowance registries share instances, pools and seeds so that curves are paired",
+  "configuration_count": 54,
+  "benchmarks": [
+    {
+      "name": "M1",
+      "hyperprior": "m1_hyperprior.yaml",
+      "instance_seed_base": 2180000
+    },
+    {
+      "name": "M2",
+      "hyperprior": "m2_hyperprior.yaml",
+      "instance_seed_base": 2190000
+    }
+  ],
+  "instances_per_benchmark": 10,
+  "budgets": [
+    150,
+    300
+  ],
+  "initial_design": "common_configuration_balanced_qmc",
+  "initial_design_size": 90,
+  "batch_size": 20,
+  "candidate_per_configuration": 64,
+  "oracle_per_configuration": 256,
+  "strict_initial_margin_epsilon_mpa": 1e-12,
+  "likelihood_evaluation_budget": 12,
+  "sur_validation_size": 128,
+  "methods": [
+    "minimal_active_u",
+    "balanced_qmc",
+    "random_continuation",
+    "factor_sur",
+    "lvgp_active_u"
+  ],
+  "pool_skip_base": 430000000,
+  "pool_stride": 500000,
+  "random_seed_base": 20263300,
+  "primary_analysis": {
+    "budget": 150,
+    "endpoint": "recall",
+    "contrast": "minimal_active_u_minus_balanced_qmc",
+    "benchmark_weighting": "equal_instances_M1_M2",
+    "test": "one_sided_paired_sign_flip",
+    "permutations": 200000,
+    "test_seed": 20263301,
+    "alpha": 0.05,
+    "minimum_practical_mean_difference": 0.05,
+    "confidence_interval": "paired_percentile_bootstrap_95",
+    "bootstrap_resamples": 50000,
+    "bootstrap_seed": 20263302
+  },
+  "secondary_analysis": {
+    "contrasts": [
+      "balanced_qmc",
+      "random_continuation",
+      "factor_sur",
+      "lvgp_active_u"
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "endpoint": "recall",
+    "bootstrap_resamples": 50000,
+    "sign_flip_permutations": 200000,
+    "holm_family": "all_eight_method_by_budget_contrasts"
+  },
+  "interpretation": {
+    "role": "descriptive convergence diagnostic; no confirmatory claim",
+    "allowances": [
+      12,
+      25,
+      50,
+      100,
+      200
+    ],
+    "paired_across_allowances": true,
+    "geological_validation_claim": false
+  },
+  "implementation_files": [
+    "experiments/tuning_convergence_t12.yaml",
+    "experiments/run_minimal_method_campaign.py",
+    "experiments/merge_minimal_method_campaign.py",
+    "experiments/run_pilot.py",
+    "experiments/run_factorial_ablation.py",
+    "experiments/run_confirmatory_study.py",
+    "experiments/analyze_factorial_ablation.py",
+    "experiments/m1_hyperprior.yaml",
+    "experiments/m2_hyperprior.yaml",
+    "src/paper1/acquisition.py",
+    "src/paper1/benchmark_instances.py",
+    "src/paper1/config_io.py",
+    "src/paper1/gmb.py",
+    "src/paper1/latent_gp.py",
+    "src/paper1/metrics.py",
+    "src/paper1/mixed_gp.py",
+    "src/paper1/qmc.py",
+    "src/paper1/reduced_model.py",
+    "src/paper1/scenario_generator.py"
+  ]
+}

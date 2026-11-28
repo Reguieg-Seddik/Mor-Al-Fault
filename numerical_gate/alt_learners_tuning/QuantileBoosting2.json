@@ -1,0 +1,299 @@
+{
+ "learner": "QuantileBoosting2",
+ "results": [
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "max_depth": 1,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.3781374749946527,
+   "recall": 0.5315588904985128,
+   "crps_norm": 0.39873930992091094,
+   "seconds": 60.4891517162323
+  },
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "max_depth": 1,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.3776134642893865,
+   "recall": 0.531337898144922,
+   "crps_norm": 0.3981940481699014,
+   "seconds": 59.32388091087341
+  },
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.38971518746571154,
+   "recall": 0.536750701434378,
+   "crps_norm": 0.35442718480205354,
+   "seconds": 70.42885875701904
+  },
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.38903918969991075,
+   "recall": 0.53582435862755,
+   "crps_norm": 0.3496929950082022,
+   "seconds": 75.58930206298828
+  },
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.2,
+    "max_depth": 1,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.3963196499438466,
+   "recall": 0.5469852517151961,
+   "crps_norm": 0.404064400650869,
+   "seconds": 65.11309027671814
+  },
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.2,
+    "max_depth": 1,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.39378371552132874,
+   "recall": 0.5452728142101045,
+   "crps_norm": 0.4059075728601969,
+   "seconds": 59.63161897659302
+  },
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.2,
+    "max_depth": 2,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.42030498944971817,
+   "recall": 0.5593500679832059,
+   "crps_norm": 0.36593366025326274,
+   "seconds": 73.62036395072937
+  },
+  {
+   "setting": {
+    "n_estimators": 300,
+    "learning_rate": 0.2,
+    "max_depth": 2,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.42061334462399164,
+   "recall": 0.5590272336493649,
+   "crps_norm": 0.3565173273815706,
+   "seconds": 76.7308235168457
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.1,
+    "max_depth": 1,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.3899804121664815,
+   "recall": 0.5418033230769088,
+   "crps_norm": 0.40222433726294976,
+   "seconds": 118.61493849754333
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.1,
+    "max_depth": 1,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.3904831409008356,
+   "recall": 0.5420670627929781,
+   "crps_norm": 0.40174695220714407,
+   "seconds": 113.67213702201843
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.40465070993088653,
+   "recall": 0.5475824001766415,
+   "crps_norm": 0.3582491805914307,
+   "seconds": 139.56570410728455
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.40361915587796393,
+   "recall": 0.5458379510684298,
+   "crps_norm": 0.35170068595074444,
+   "seconds": 141.72568655014038
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.2,
+    "max_depth": 1,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.4082437809689152,
+   "recall": 0.5576030827484248,
+   "crps_norm": 0.4085828400397758,
+   "seconds": 114.81122708320618
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.2,
+    "max_depth": 1,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.4079826822040223,
+   "recall": 0.5576133983581045,
+   "crps_norm": 0.41054830879622767,
+   "seconds": 77.48059010505676
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.2,
+    "max_depth": 2,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.4277452057053525,
+   "recall": 0.5661111259565803,
+   "crps_norm": 0.37138795354622817,
+   "seconds": 96.2981641292572
+  },
+  {
+   "setting": {
+    "n_estimators": 600,
+    "learning_rate": 0.2,
+    "max_depth": 2,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.43076228487000706,
+   "recall": 0.5670772835969905,
+   "crps_norm": 0.35952368991651246,
+   "seconds": 96.59134459495544
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.1,
+    "max_depth": 1,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.39876510905129386,
+   "recall": 0.5492247949518236,
+   "crps_norm": 0.4054421594200906,
+   "seconds": 200.46490454673767
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.1,
+    "max_depth": 1,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.40025889728843433,
+   "recall": 0.5502650766288961,
+   "crps_norm": 0.40522537910443135,
+   "seconds": 136.26678442955017
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.4122894319015151,
+   "recall": 0.5533383026938947,
+   "crps_norm": 0.36171953506800925,
+   "seconds": 172.9168574810028
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.41197612160951363,
+   "recall": 0.551678969439314,
+   "crps_norm": 0.3534849035098153,
+   "seconds": 164.6378207206726
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.2,
+    "max_depth": 1,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.4137669628356579,
+   "recall": 0.564152064607695,
+   "crps_norm": 0.41265430983530155,
+   "seconds": 170.34522676467896
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.2,
+    "max_depth": 1,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.4160436178207803,
+   "recall": 0.5656822957291028,
+   "crps_norm": 0.41431349478665785,
+   "seconds": 201.90261554718018
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.2,
+    "max_depth": 2,
+    "min_samples_leaf": 1
+   },
+   "f1": 0.4309616743701369,
+   "recall": 0.5689754100618211,
+   "crps_norm": 0.3756323969088228,
+   "seconds": 222.12300562858582
+  },
+  {
+   "setting": {
+    "n_estimators": 1000,
+    "learning_rate": 0.2,
+    "max_depth": 2,
+    "min_samples_leaf": 3
+   },
+   "f1": 0.4344337960033943,
+   "recall": 0.5704551481715185,
+   "crps_norm": 0.3619036026969234,
+   "seconds": 251.3351113796234
+  }
+ ],
+ "chosen": {
+  "n_estimators": 600,
+  "learning_rate": 0.2,
+  "max_depth": 2,
+  "min_samples_leaf": 3
+ }
+}

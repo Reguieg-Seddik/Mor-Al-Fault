@@ -1,0 +1,1095 @@
+{
+  "raw_runs": [
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.7763191995153489,
+        "normal_stress_path_scale": 0.860004259179362,
+        "pressure_amplitude_scale": 1.0347507139872232,
+        "shear_relaxation_fraction": 0.7314346303715507,
+        "shear_stress_path_scale": 0.9310167877991133,
+        "stress_transition_scale": 0.9228904527716312,
+        "stress_transition_width_mpa": 0.9904400217671929
+      },
+      "instance_seed": 2290010,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.8011639185257032,
+          "failure_prevalence": 0.07154224537037036,
+          "final_lengthscales": [
+            1.7013226492893072,
+            1.6129745364234946,
+            3.020637577700286,
+            1.6916892950393498,
+            4.033636706317067,
+            1.5119089573449112,
+            0.7847522567938031,
+            1.8731424547206428,
+            3.142706676658341
+          ],
+          "final_negative_log_likelihood": 2.670267579946227,
+          "pf_absolute_error": 0.006076388888888895,
+          "precision": 0.7698042870456664,
+          "predicted_failure_prevalence": 0.07761863425925926,
+          "recall": 0.8351870576339737
+        },
+        "iso200_active_u": {
+          "f1": 0.7570806100217864,
+          "failure_prevalence": 0.07154224537037036,
+          "pf_absolute_error": 0.010271990740740734,
+          "precision": 0.820543093270366,
+          "predicted_failure_prevalence": 0.06127025462962963,
+          "recall": 0.7027300303336703
+        },
+        "iso50_active_u": {
+          "f1": 0.7871362940275651,
+          "failure_prevalence": 0.07154224537037036,
+          "pf_absolute_error": 0.0013744212962962937,
+          "precision": 0.7948453608247422,
+          "predicted_failure_prevalence": 0.07016782407407407,
+          "recall": 0.7795753286147624
+        },
+        "lvgp200_active_u": {
+          "f1": 0.7880228136882129,
+          "failure_prevalence": 0.07154224537037036,
+          "pf_absolute_error": 0.009114583333333343,
+          "precision": 0.7434977578475336,
+          "predicted_failure_prevalence": 0.0806568287037037,
+          "recall": 0.8382204246713852
+        },
+        "qmc_ard200": {
+          "f1": 0.6517533252720676,
+          "failure_prevalence": 0.07154224537037036,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.4876980799267605,
+            2.7539312258825395,
+            1.7659163648676324,
+            4.220540677824855,
+            1.5819652884575799,
+            0.40996750133919285,
+            1.4828426833886266,
+            2.501318336665319
+          ],
+          "final_negative_log_likelihood": 5.413387431257462,
+          "pf_absolute_error": 0.023437499999999993,
+          "precision": 0.8105263157894737,
+          "predicted_failure_prevalence": 0.04810474537037037,
+          "recall": 0.544994944388271
+        },
+        "random_ard200": {
+          "f1": 0.7627118644067796,
+          "failure_prevalence": 0.07154224537037036,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.1941164774888597,
+            2.5456378379442697,
+            1.622977365825415,
+            3.6134628924627843,
+            1.2713566549343454,
+            1.077082963831048,
+            1.9759005963081058,
+            1.5511048408350028
+          ],
+          "final_negative_log_likelihood": 14.253871050605241,
+          "pf_absolute_error": 0.006510416666666657,
+          "precision": 0.8008898776418243,
+          "predicted_failure_prevalence": 0.0650318287037037,
+          "recall": 0.7280080889787665
+        }
+      },
+      "repeat": 10
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.7763191995153489,
+        "normal_stress_path_scale": 0.860004259179362,
+        "pressure_amplitude_scale": 1.0347507139872232,
+        "shear_relaxation_fraction": 0.7314346303715507,
+        "shear_stress_path_scale": 0.9310167877991133,
+        "stress_transition_scale": 0.9228904527716312,
+        "stress_transition_width_mpa": 0.9904400217671929
+      },
+      "instance_seed": 2290010,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.8651348651348651,
+          "failure_prevalence": 0.07154224537037036,
+          "final_lengthscales": [
+            2.0435039920343296,
+            1.208243832872327,
+            3.3131732884473344,
+            0.7814335805343324,
+            4.220540677824855,
+            1.8224364097970596,
+            0.7154627753163314,
+            4.220540677824855,
+            1.009001247303109
+          ],
+          "final_negative_log_likelihood": 13.69219613798441,
+          "pf_absolute_error": 0.0017361111111111188,
+          "precision": 0.8548864758144127,
+          "predicted_failure_prevalence": 0.07327835648148148,
+          "recall": 0.8756319514661274
+        },
+        "iso200_active_u": {
+          "f1": 0.8323993886907793,
+          "failure_prevalence": 0.07154224537037036,
+          "pf_absolute_error": 0.0010850694444444337,
+          "precision": 0.8388090349075975,
+          "predicted_failure_prevalence": 0.07045717592592593,
+          "recall": 0.8260869565217391
+        },
+        "iso50_active_u": {
+          "f1": 0.8327508736894659,
+          "failure_prevalence": 0.07154224537037036,
+          "pf_absolute_error": 0.0018084490740740838,
+          "precision": 0.8224852071005917,
+          "predicted_failure_prevalence": 0.07335069444444445,
+          "recall": 0.8432760364004045
+        },
+        "lvgp200_active_u": {
+          "f1": 0.8418991678903573,
+          "failure_prevalence": 0.07154224537037036,
+          "pf_absolute_error": 0.004701967592592601,
+          "precision": 0.8159392789373814,
+          "predicted_failure_prevalence": 0.07624421296296297,
+          "recall": 0.8695652173913043
+        },
+        "qmc_ard200": {
+          "f1": 0.7912200102092903,
+          "failure_prevalence": 0.07154224537037036,
+          "final_lengthscales": [
+            1.5819652884575799,
+            1.7559172633299711,
+            2.617220279543775,
+            0.9652910929050316,
+            3.1055768450917594,
+            1.6645995143003554,
+            0.75,
+            1.4824151451047327,
+            2.501318336665319
+          ],
+          "final_negative_log_likelihood": -44.33770965583642,
+          "pf_absolute_error": 0.0013744212962962937,
+          "precision": 0.7989690721649485,
+          "predicted_failure_prevalence": 0.07016782407407407,
+          "recall": 0.7836198179979778
+        },
+        "random_ard200": {
+          "f1": 0.775974025974026,
+          "failure_prevalence": 0.07154224537037036,
+          "final_lengthscales": [
+            1.4504992282890912,
+            1.154737519783073,
+            1.3672789713821158,
+            1.2713566549343454,
+            4.220540677824855,
+            1.8736826813320782,
+            1.0331485430743275,
+            4.220540677824855,
+            1.1484059812082867
+          ],
+          "final_negative_log_likelihood": 0.32913482440437747,
+          "pf_absolute_error": 0.009403935185185182,
+          "precision": 0.8346915017462165,
+          "predicted_failure_prevalence": 0.06213831018518518,
+          "recall": 0.7249747219413549
+        }
+      },
+      "repeat": 10
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8590862085752071,
+        "normal_stress_path_scale": 1.103967366102031,
+        "pressure_amplitude_scale": 1.0503247645053606,
+        "shear_relaxation_fraction": 0.4888730473216504,
+        "shear_stress_path_scale": 1.0277690403111346,
+        "stress_transition_scale": 1.0036950241613147,
+        "stress_transition_width_mpa": 1.2406230139894283
+      },
+      "instance_seed": 2290011,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.7786032689450223,
+          "failure_prevalence": 0.07038483796296297,
+          "final_lengthscales": [
+            1.1322112880085218,
+            1.3676733036357758,
+            1.5566325675337773,
+            1.1015622808878593,
+            4.220540677824855,
+            1.2280586173059473,
+            1.077082963831048,
+            4.220540677824855,
+            2.4612636023252796
+          ],
+          "final_negative_log_likelihood": 24.999076678974802,
+          "pf_absolute_error": 0.005280671296296294,
+          "precision": 0.751434034416826,
+          "predicted_failure_prevalence": 0.07566550925925926,
+          "recall": 0.8078108941418294
+        },
+        "iso200_active_u": {
+          "f1": 0.775144813059505,
+          "failure_prevalence": 0.07038483796296297,
+          "pf_absolute_error": 0.0033998842592592587,
+          "precision": 0.7948164146868251,
+          "predicted_failure_prevalence": 0.0669849537037037,
+          "recall": 0.7564234326824255
+        },
+        "iso50_active_u": {
+          "f1": 0.7831578947368422,
+          "failure_prevalence": 0.07038483796296297,
+          "pf_absolute_error": 0.0033275462962962937,
+          "precision": 0.8025889967637541,
+          "predicted_failure_prevalence": 0.06705729166666667,
+          "recall": 0.7646454265159301
+        },
+        "lvgp200_active_u": {
+          "f1": 0.7960354720918101,
+          "failure_prevalence": 0.07038483796296297,
+          "pf_absolute_error": 0.00209780092592593,
+          "precision": 0.8082627118644068,
+          "predicted_failure_prevalence": 0.06828703703703703,
+          "recall": 0.7841726618705036
+        },
+        "qmc_ard200": {
+          "f1": 0.729198184568835,
+          "failure_prevalence": 0.07038483796296297,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.4094054200518213,
+            1.8660884040737038,
+            2.1319378983980077,
+            4.033636706317067,
+            1.3302666721993972,
+            0.8508348734788921,
+            2.191887243049911,
+            1.5691843742901284
+          ],
+          "final_negative_log_likelihood": 12.022947957764032,
+          "pf_absolute_error": 0.0026765046296296224,
+          "precision": 0.7158415841584158,
+          "predicted_failure_prevalence": 0.07306134259259259,
+          "recall": 0.7430626927029804
+        },
+        "random_ard200": {
+          "f1": 0.7801635991820041,
+          "failure_prevalence": 0.07038483796296297,
+          "final_lengthscales": [
+            1.5511048408350028,
+            1.139127852046855,
+            2.501318336665319,
+            1.641894638733,
+            1.790191527170866,
+            1.5698309329588953,
+            0.9057136591000571,
+            4.220540677824855,
+            1.378812922019238
+          ],
+          "final_negative_log_likelihood": 30.68230461561849,
+          "pf_absolute_error": 0.0007233796296296224,
+          "precision": 0.7761953204476093,
+          "predicted_failure_prevalence": 0.07110821759259259,
+          "recall": 0.7841726618705036
+        }
+      },
+      "repeat": 11
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8590862085752071,
+        "normal_stress_path_scale": 1.103967366102031,
+        "pressure_amplitude_scale": 1.0503247645053606,
+        "shear_relaxation_fraction": 0.4888730473216504,
+        "shear_stress_path_scale": 1.0277690403111346,
+        "stress_transition_scale": 1.0036950241613147,
+        "stress_transition_width_mpa": 1.2406230139894283
+      },
+      "instance_seed": 2290011,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.8600405679513184,
+          "failure_prevalence": 0.07038483796296297,
+          "final_lengthscales": [
+            2.8153388083302766,
+            1.2642294328050045,
+            2.516145237046193,
+            0.7204443731283793,
+            4.220540677824855,
+            1.3415457280400185,
+            0.8226342626073415,
+            2.9457913113018144,
+            1.0889962795439192
+          ],
+          "final_negative_log_likelihood": 16.562444697079172,
+          "pf_absolute_error": 0.001880787037037035,
+          "precision": 0.8488488488488488,
+          "predicted_failure_prevalence": 0.072265625,
+          "recall": 0.8715313463514902
+        },
+        "iso200_active_u": {
+          "f1": 0.8402670775552132,
+          "failure_prevalence": 0.07038483796296297,
+          "pf_absolute_error": 7.233796296296502e-05,
+          "precision": 0.839835728952772,
+          "predicted_failure_prevalence": 0.07045717592592593,
+          "recall": 0.8406988694758479
+        },
+        "iso50_active_u": {
+          "f1": 0.8508002065049045,
+          "failure_prevalence": 0.07038483796296297,
+          "pf_absolute_error": 0.0006510416666666713,
+          "precision": 0.8547717842323651,
+          "predicted_failure_prevalence": 0.0697337962962963,
+          "recall": 0.8468653648509764
+        },
+        "lvgp200_active_u": {
+          "f1": 0.8583247156153051,
+          "failure_prevalence": 0.07038483796296297,
+          "pf_absolute_error": 0.0008680555555555525,
+          "precision": 0.8636836628511967,
+          "predicted_failure_prevalence": 0.06951678240740741,
+          "recall": 0.8530318602261048
+        },
+        "qmc_ard200": {
+          "f1": 0.769396551724138,
+          "failure_prevalence": 0.07038483796296297,
+          "final_lengthscales": [
+            2.669291930168066,
+            1.3252570326730595,
+            2.6319751253096553,
+            0.9652910929050316,
+            1.5691843742901284,
+            1.7907078301888808,
+            0.8001347544378928,
+            2.0429148019606473,
+            1.1015622808878593
+          ],
+          "final_negative_log_likelihood": -19.4782413519369,
+          "pf_absolute_error": 0.006510416666666671,
+          "precision": 0.8086070215175538,
+          "predicted_failure_prevalence": 0.0638744212962963,
+          "recall": 0.7338129496402878
+        },
+        "random_ard200": {
+          "f1": 0.8147345612134346,
+          "failure_prevalence": 0.07038483796296297,
+          "final_lengthscales": [
+            1.697324592973768,
+            1.2469149710294083,
+            2.9922229195924,
+            1.01188817176223,
+            4.220540677824855,
+            1.9104100933042558,
+            0.9606673570394458,
+            2.3445910105690895,
+            1.1919108702272625
+          ],
+          "final_negative_log_likelihood": -8.43411903783175,
+          "pf_absolute_error": 0.007233796296296294,
+          "precision": 0.861397479954181,
+          "predicted_failure_prevalence": 0.06315104166666667,
+          "recall": 0.7728674203494348
+        }
+      },
+      "repeat": 11
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8114476204229135,
+        "normal_stress_path_scale": 0.9252083046292394,
+        "pressure_amplitude_scale": 0.9424815299103385,
+        "shear_relaxation_fraction": 0.5496166214147726,
+        "shear_stress_path_scale": 0.8591571417859941,
+        "stress_transition_scale": 1.0387347387653134,
+        "stress_transition_width_mpa": 1.0061473756599122
+      },
+      "instance_seed": 2290012,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.7996192289386008,
+          "failure_prevalence": 0.06958912037037036,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.2184882823085605,
+            1.9983551707134577,
+            2.1794761778724254,
+            4.220540677824855,
+            1.9104100933042558,
+            0.8847010192112739,
+            2.4670611206845954,
+            0.9432847572201172
+          ],
+          "final_negative_log_likelihood": 3.1313413661902416,
+          "pf_absolute_error": 0.012803819444444448,
+          "precision": 0.7374890254609306,
+          "predicted_failure_prevalence": 0.08239293981481481,
+          "recall": 0.8731808731808732
+        },
+        "iso200_active_u": {
+          "f1": 0.7950310559006211,
+          "failure_prevalence": 0.06958912037037036,
+          "pf_absolute_error": 0.0005787037037037063,
+          "precision": 0.7917525773195876,
+          "predicted_failure_prevalence": 0.07016782407407407,
+          "recall": 0.7983367983367984
+        },
+        "iso50_active_u": {
+          "f1": 0.7879396984924624,
+          "failure_prevalence": 0.06958912037037036,
+          "pf_absolute_error": 0.004774305555555566,
+          "precision": 0.7626459143968871,
+          "predicted_failure_prevalence": 0.07436342592592593,
+          "recall": 0.814968814968815
+        },
+        "lvgp200_active_u": {
+          "f1": 0.8124031007751938,
+          "failure_prevalence": 0.06958912037037036,
+          "pf_absolute_error": 0.0007957175925926013,
+          "precision": 0.8078108941418294,
+          "predicted_failure_prevalence": 0.07038483796296297,
+          "recall": 0.817047817047817
+        },
+        "qmc_ard200": {
+          "f1": 0.7825641025641026,
+          "failure_prevalence": 0.06958912037037036,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.2423727540889167,
+            1.3919063641947458,
+            1.3672789713821158,
+            4.220540677824855,
+            1.7417309673400965,
+            0.8226342626073415,
+            1.208243832872327,
+            1.5267064873704137
+          ],
+          "final_negative_log_likelihood": 19.361105755014435,
+          "pf_absolute_error": 0.0018807870370370489,
+          "precision": 0.7722672064777328,
+          "predicted_failure_prevalence": 0.07146990740740741,
+          "recall": 0.7931392931392931
+        },
+        "random_ard200": {
+          "f1": 0.7493232268543584,
+          "failure_prevalence": 0.06958912037037036,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.2184882823085605,
+            2.191887243049911,
+            3.294413194944529,
+            4.220540677824855,
+            1.2219745848624481,
+            0.75,
+            3.3870509365025323,
+            0.8841805258316671
+          ],
+          "final_negative_log_likelihood": 17.67171808811507,
+          "pf_absolute_error": 0.00557002314814814,
+          "precision": 0.7819209039548023,
+          "predicted_failure_prevalence": 0.06401909722222222,
+          "recall": 0.7193347193347194
+        }
+      },
+      "repeat": 12
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.8114476204229135,
+        "normal_stress_path_scale": 0.9252083046292394,
+        "pressure_amplitude_scale": 0.9424815299103385,
+        "shear_relaxation_fraction": 0.5496166214147726,
+        "shear_stress_path_scale": 0.8591571417859941,
+        "stress_transition_scale": 1.0387347387653134,
+        "stress_transition_width_mpa": 1.0061473756599122
+      },
+      "instance_seed": 2290012,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.8501560874089491,
+          "failure_prevalence": 0.06958912037037036,
+          "final_lengthscales": [
+            2.0314622268485567,
+            1.0470077956348527,
+            2.596075398556673,
+            0.8700217458188684,
+            4.220540677824855,
+            1.5607492236651985,
+            0.8952783777725385,
+            2.0429148019606473,
+            0.8291211269046952
+          ],
+          "final_negative_log_likelihood": 4.581951320024189,
+          "pf_absolute_error": 0.00014467592592591616,
+          "precision": 0.8510416666666667,
+          "predicted_failure_prevalence": 0.06944444444444445,
+          "recall": 0.8492723492723493
+        },
+        "iso200_active_u": {
+          "f1": 0.8448185165702262,
+          "failure_prevalence": 0.06958912037037036,
+          "pf_absolute_error": 0.00166377314814814,
+          "precision": 0.8551650692225772,
+          "predicted_failure_prevalence": 0.06792534722222222,
+          "recall": 0.8347193347193347
+        },
+        "iso50_active_u": {
+          "f1": 0.8469226722777485,
+          "failure_prevalence": 0.06958912037037036,
+          "pf_absolute_error": 0.00166377314814814,
+          "precision": 0.8572949946751863,
+          "predicted_failure_prevalence": 0.06792534722222222,
+          "recall": 0.8367983367983368
+        },
+        "lvgp200_active_u": {
+          "f1": 0.8513302034428796,
+          "failure_prevalence": 0.06958912037037036,
+          "pf_absolute_error": 0.0005063657407407274,
+          "precision": 0.8544502617801047,
+          "predicted_failure_prevalence": 0.06908275462962964,
+          "recall": 0.8482328482328483
+        },
+        "qmc_ard200": {
+          "f1": 0.8017839444995044,
+          "failure_prevalence": 0.06958912037037036,
+          "final_lengthscales": [
+            3.223485548371697,
+            1.4590972572744976,
+            3.192242067988666,
+            0.6156771731075028,
+            2.3063808459030315,
+            1.8258087919773487,
+            0.886856636215858,
+            1.790191527170866,
+            1.386835977830065
+          ],
+          "final_negative_log_likelihood": -20.978724007531753,
+          "pf_absolute_error": 0.006799768518518531,
+          "precision": 0.7660984848484849,
+          "predicted_failure_prevalence": 0.0763888888888889,
+          "recall": 0.840956340956341
+        },
+        "random_ard200": {
+          "f1": 0.775251189846642,
+          "failure_prevalence": 0.06958912037037036,
+          "final_lengthscales": [
+            3.166451507240983,
+            1.1484059812082867,
+            2.8313708043675074,
+            1.1984822655143288,
+            4.220540677824855,
+            2.0265736554172404,
+            0.880833018395019,
+            4.220540677824855,
+            0.8221502847682445
+          ],
+          "final_negative_log_likelihood": -19.847819193910425,
+          "pf_absolute_error": 0.0023871527777777762,
+          "precision": 0.7890204520990313,
+          "predicted_failure_prevalence": 0.06720196759259259,
+          "recall": 0.761954261954262
+        }
+      },
+      "repeat": 12
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.9348398083869569,
+        "normal_stress_path_scale": 0.9862572503625545,
+        "pressure_amplitude_scale": 1.0658748122329786,
+        "shear_relaxation_fraction": 0.6332138095991743,
+        "shear_stress_path_scale": 0.8538413522812969,
+        "stress_transition_scale": 1.1113833670102464,
+        "stress_transition_width_mpa": 0.8811100822469168
+      },
+      "instance_seed": 2290013,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.8023679417122039,
+          "failure_prevalence": 0.07776331018518519,
+          "final_lengthscales": [
+            3.142706676658341,
+            1.3676733036357758,
+            2.297695266620405,
+            1.9983551707134577,
+            4.220540677824855,
+            1.5819652884575799,
+            0.8179762823746329,
+            3.1055768450917594,
+            1.3640659075174093
+          ],
+          "final_negative_log_likelihood": 1.521914875814133,
+          "pf_absolute_error": 0.0033275462962962937,
+          "precision": 0.7859054415700267,
+          "predicted_failure_prevalence": 0.08109085648148148,
+          "recall": 0.8195348837209302
+        },
+        "iso200_active_u": {
+          "f1": 0.7844827586206896,
+          "failure_prevalence": 0.07776331018518519,
+          "pf_absolute_error": 0.004484953703703706,
+          "precision": 0.8084896347482725,
+          "predicted_failure_prevalence": 0.07327835648148148,
+          "recall": 0.761860465116279
+        },
+        "iso50_active_u": {
+          "f1": 0.8143599433160134,
+          "failure_prevalence": 0.07776331018518519,
+          "pf_absolute_error": 0.0023871527777777762,
+          "precision": 0.8272552783109405,
+          "predicted_failure_prevalence": 0.07537615740740741,
+          "recall": 0.8018604651162791
+        },
+        "lvgp200_active_u": {
+          "f1": 0.8068869241507677,
+          "failure_prevalence": 0.07776331018518519,
+          "pf_absolute_error": 7.233796296296502e-05,
+          "precision": 0.8072625698324022,
+          "predicted_failure_prevalence": 0.07769097222222222,
+          "recall": 0.8065116279069767
+        },
+        "qmc_ard200": {
+          "f1": 0.7520075578649033,
+          "failure_prevalence": 0.07776331018518519,
+          "final_lengthscales": [
+            3.240907044231196,
+            1.2197175219471725,
+            2.0545482159968285,
+            2.7539312258825395,
+            1.8047725315620295,
+            1.4590972572744976,
+            0.8022507834299103,
+            2.0545482159968285,
+            2.8313708043675074
+          ],
+          "final_negative_log_likelihood": 5.507162438343158,
+          "pf_absolute_error": 0.0023871527777777762,
+          "precision": 0.763915547024952,
+          "predicted_failure_prevalence": 0.07537615740740741,
+          "recall": 0.7404651162790697
+        },
+        "random_ard200": {
+          "f1": 0.7909090909090908,
+          "failure_prevalence": 0.07776331018518519,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.27494857255793,
+            2.161867891418459,
+            2.8239027372332153,
+            2.262040942240928,
+            1.3302666721993972,
+            0.75,
+            2.5570931180190506,
+            1.7013226492893072
+          ],
+          "final_negative_log_likelihood": 16.168319429230735,
+          "pf_absolute_error": 0.00361689814814814,
+          "precision": 0.7733333333333333,
+          "predicted_failure_prevalence": 0.08138020833333333,
+          "recall": 0.8093023255813954
+        }
+      },
+      "repeat": 13
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "instance_parameters": {
+        "normal_stiffening_gain": 0.9348398083869569,
+        "normal_stress_path_scale": 0.9862572503625545,
+        "pressure_amplitude_scale": 1.0658748122329786,
+        "shear_relaxation_fraction": 0.6332138095991743,
+        "shear_stress_path_scale": 0.8538413522812969,
+        "stress_transition_scale": 1.1113833670102464,
+        "stress_transition_width_mpa": 0.8811100822469168
+      },
+      "instance_seed": 2290013,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.8571428571428572,
+          "failure_prevalence": 0.07776331018518519,
+          "final_lengthscales": [
+            2.530473470063855,
+            1.1617916942888702,
+            2.9866960981104214,
+            1.0764492869845341,
+            4.220540677824855,
+            1.4024229615756536,
+            0.8372100723790559,
+            2.4467601032007265,
+            0.7435029670394342
+          ],
+          "final_negative_log_likelihood": -5.416063952080663,
+          "pf_absolute_error": 0.0010850694444444475,
+          "precision": 0.8632075471698113,
+          "predicted_failure_prevalence": 0.07667824074074074,
+          "recall": 0.8511627906976744
+        },
+        "iso200_active_u": {
+          "f1": 0.8223590715300805,
+          "failure_prevalence": 0.07776331018518519,
+          "pf_absolute_error": 0.0028211805555555525,
+          "precision": 0.8378378378378378,
+          "predicted_failure_prevalence": 0.07494212962962964,
+          "recall": 0.8074418604651162
+        },
+        "iso50_active_u": {
+          "f1": 0.8212106992022524,
+          "failure_prevalence": 0.07776331018518519,
+          "pf_absolute_error": 0.0013744212962962937,
+          "precision": 0.8285984848484849,
+          "predicted_failure_prevalence": 0.0763888888888889,
+          "recall": 0.813953488372093
+        },
+        "lvgp200_active_u": {
+          "f1": 0.8371212121212122,
+          "failure_prevalence": 0.07776331018518519,
+          "pf_absolute_error": 0.0027488425925926013,
+          "precision": 0.8524590163934426,
+          "predicted_failure_prevalence": 0.07501446759259259,
+          "recall": 0.8223255813953488
+        },
+        "qmc_ard200": {
+          "f1": 0.833816425120773,
+          "failure_prevalence": 0.07776331018518519,
+          "final_lengthscales": [
+            3.223485548371697,
+            1.3944820591238019,
+            2.6685223107716047,
+            0.8647391420190526,
+            4.220540677824855,
+            1.7864997214255236,
+            0.9182902540519781,
+            2.161867891418459,
+            1.3519155025424843
+          ],
+          "final_negative_log_likelihood": -12.514804692393284,
+          "pf_absolute_error": 0.005787037037037035,
+          "precision": 0.8673366834170855,
+          "predicted_failure_prevalence": 0.07197627314814815,
+          "recall": 0.8027906976744186
+        },
+        "random_ard200": {
+          "f1": 0.8275862068965518,
+          "failure_prevalence": 0.07776331018518519,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.0592116209151394,
+            3.0215087494570643,
+            1.0587753685511538,
+            4.220540677824855,
+            1.5819652884575799,
+            0.9057136591000571,
+            3.186345798722926,
+            0.9048079909831848
+          ],
+          "final_negative_log_likelihood": -1.1505464553867455,
+          "pf_absolute_error": 0.00180844907407407,
+          "precision": 0.8181818181818182,
+          "predicted_failure_prevalence": 0.07957175925925926,
+          "recall": 0.8372093023255814
+        }
+      },
+      "repeat": 13
+    },
+    {
+      "benchmark": "M2",
+      "budget": 150,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0437874264201266,
+        "normal_stress_path_scale": 1.1225395210213749,
+        "pressure_amplitude_scale": 0.9735880048507896,
+        "shear_relaxation_fraction": 0.3968938848520839,
+        "shear_stress_path_scale": 1.1669387149355455,
+        "stress_transition_scale": 1.1245682744978298,
+        "stress_transition_width_mpa": 0.9419578748722166
+      },
+      "instance_seed": 2290014,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.7879350348027843,
+          "failure_prevalence": 0.07508680555555555,
+          "final_lengthscales": [
+            3.6984293981671295,
+            1.3640659075174093,
+            2.0429148019606473,
+            1.8150498402783,
+            2.9380214468804944,
+            1.5515521896792048,
+            0.7439406473103245,
+            1.6916892950393498,
+            1.3302666721993972
+          ],
+          "final_negative_log_likelihood": 7.544516921854665,
+          "pf_absolute_error": 0.005714699074074084,
+          "precision": 0.7600716204118174,
+          "predicted_failure_prevalence": 0.08080150462962964,
+          "recall": 0.8179190751445087
+        },
+        "iso200_active_u": {
+          "f1": 0.7220512820512821,
+          "failure_prevalence": 0.07508680555555555,
+          "pf_absolute_error": 0.009114583333333329,
+          "precision": 0.7719298245614035,
+          "predicted_failure_prevalence": 0.06597222222222222,
+          "recall": 0.6782273603082851
+        },
+        "iso50_active_u": {
+          "f1": 0.7926940639269406,
+          "failure_prevalence": 0.07508680555555555,
+          "pf_absolute_error": 0.008246527777777776,
+          "precision": 0.7534722222222222,
+          "predicted_failure_prevalence": 0.08333333333333333,
+          "recall": 0.8362235067437379
+        },
+        "lvgp200_active_u": {
+          "f1": 0.7827285254937987,
+          "failure_prevalence": 0.07508680555555555,
+          "pf_absolute_error": 0.007306134259259259,
+          "precision": 0.7480245829675154,
+          "predicted_failure_prevalence": 0.08239293981481481,
+          "recall": 0.8208092485549133
+        },
+        "qmc_ard200": {
+          "f1": 0.7913736521331458,
+          "failure_prevalence": 0.07508680555555555,
+          "final_lengthscales": [
+            4.220540677824855,
+            1.386264788407817,
+            1.5511048408350028,
+            1.5386976511255024,
+            3.380794843163414,
+            1.711407467789605,
+            0.75,
+            2.8153388083302766,
+            1.7417309673400965
+          ],
+          "final_negative_log_likelihood": -1.5734932843771503,
+          "pf_absolute_error": 0.004123263888888895,
+          "precision": 0.7707762557077625,
+          "predicted_failure_prevalence": 0.07921006944444445,
+          "recall": 0.8131021194605009
+        },
+        "random_ard200": {
+          "f1": 0.7748583204533745,
+          "failure_prevalence": 0.07508680555555555,
+          "final_lengthscales": [
+            3.494929635392579,
+            1.386835977830065,
+            1.4824151451047327,
+            1.1322112880085218,
+            4.220540677824855,
+            1.3944820591238019,
+            0.7862044251726428,
+            1.9599370248510781,
+            1.8883990895236906
+          ],
+          "final_negative_log_likelihood": 28.66236881728335,
+          "pf_absolute_error": 0.009765625,
+          "precision": 0.832779623477298,
+          "predicted_failure_prevalence": 0.06532118055555555,
+          "recall": 0.7244701348747592
+        }
+      },
+      "repeat": 14
+    },
+    {
+      "benchmark": "M2",
+      "budget": 300,
+      "instance_parameters": {
+        "normal_stiffening_gain": 1.0437874264201266,
+        "normal_stress_path_scale": 1.1225395210213749,
+        "pressure_amplitude_scale": 0.9735880048507896,
+        "shear_relaxation_fraction": 0.3968938848520839,
+        "shear_stress_path_scale": 1.1669387149355455,
+        "stress_transition_scale": 1.1245682744978298,
+        "stress_transition_width_mpa": 0.9419578748722166
+      },
+      "instance_seed": 2290014,
+      "methods": {
+        "ard200_active_u": {
+          "f1": 0.8802619270346119,
+          "failure_prevalence": 0.07508680555555555,
+          "final_lengthscales": [
+            1.9983551707134577,
+            1.5874746411021166,
+            3.780897546267778,
+            0.9051808034198395,
+            4.220540677824855,
+            1.9104100933042558,
+            0.8131561898481285,
+            4.220540677824855,
+            0.6332506127637545
+          ],
+          "final_negative_log_likelihood": -11.43857374829787,
+          "pf_absolute_error": 0.004484953703703706,
+          "precision": 0.8554545454545455,
+          "predicted_failure_prevalence": 0.07957175925925926,
+          "recall": 0.9065510597302505
+        },
+        "iso200_active_u": {
+          "f1": 0.8470254957507082,
+          "failure_prevalence": 0.07508680555555555,
+          "pf_absolute_error": 0.0030381944444444475,
+          "precision": 0.8305555555555556,
+          "predicted_failure_prevalence": 0.078125,
+          "recall": 0.8641618497109826
+        },
+        "iso50_active_u": {
+          "f1": 0.8421545667447307,
+          "failure_prevalence": 0.07508680555555555,
+          "pf_absolute_error": 0.004267939814814811,
+          "precision": 0.8195077484047402,
+          "predicted_failure_prevalence": 0.07935474537037036,
+          "recall": 0.8660886319845857
+        },
+        "lvgp200_active_u": {
+          "f1": 0.8376865671641791,
+          "failure_prevalence": 0.07508680555555555,
+          "pf_absolute_error": 0.0049189814814814825,
+          "precision": 0.8119349005424955,
+          "predicted_failure_prevalence": 0.08000578703703703,
+          "recall": 0.8651252408477842
+        },
+        "qmc_ard200": {
+          "f1": 0.7676864244741873,
+          "failure_prevalence": 0.07508680555555555,
+          "final_lengthscales": [
+            3.780897546267778,
+            1.208243832872327,
+            4.220540677824855,
+            1.0587753685511538,
+            4.220540677824855,
+            1.7907078301888808,
+            0.75,
+            1.145408237254584,
+            2.0712823900249284
+          ],
+          "final_negative_log_likelihood": -32.40022164697285,
+          "pf_absolute_error": 0.0011574074074074125,
+          "precision": 0.7618595825426945,
+          "predicted_failure_prevalence": 0.07624421296296297,
+          "recall": 0.7736030828516378
+        },
+        "random_ard200": {
+          "f1": 0.7966631908237748,
+          "failure_prevalence": 0.07508680555555555,
+          "final_lengthscales": [
+            2.4139460956749783,
+            1.2924194153282427,
+            1.7864997214255236,
+            1.01188817176223,
+            4.220540677824855,
+            1.9104100933042558,
+            1.1022107410808584,
+            2.905008285781638,
+            1.0677525058080155
+          ],
+          "final_negative_log_likelihood": -1.0964766548443095,
+          "pf_absolute_error": 0.01142939814814814,
+          "precision": 0.8681818181818182,
+          "predicted_failure_prevalence": 0.06365740740740741,
+          "recall": 0.7360308285163777
+        }
+      },
+      "repeat": 14
+    }
+  ],
+  "registry": {
+    "analysis": {
+      "bootstrap_resamples": 50000,
+      "bootstrap_seed": 20263901,
+      "budgets": [
+        150,
+        300
+      ],
+      "contrasts": [
+        "ard200_active_u minus qmc_ard200",
+        "ard200_active_u minus random_ard200",
+        "ard200_active_u minus lvgp200_active_u",
+        "ard200_active_u minus iso200_active_u",
+        "iso200_active_u minus iso50_active_u"
+      ]
+    },
+    "arms": [
+      "iso50_active_u",
+      "iso200_active_u",
+      "ard200_active_u",
+      "lvgp200_active_u",
+      "qmc_ard200",
+      "random_ard200"
+    ],
+    "batch_size": 20,
+    "benchmarks": [
+      {
+        "hyperprior": "m1_hyperprior.yaml",
+        "instance_seed_base": 2280000,
+        "name": "M1"
+      },
+      {
+        "hyperprior": "m2_hyperprior.yaml",
+        "instance_seed_base": 2290000,
+        "name": "M2"
+      }
+    ],
+    "budgets": [
+      150,
+      300
+    ],
+    "candidate_per_configuration": 64,
+    "configuration_count": 54,
+    "deep_evaluation_budget": 200,
+    "implementation_files": [
+      "experiments/ard_deep_tuning_campaign.yaml",
+      "experiments/run_ard_campaign.py",
+      "src/paper1/ard_gp.py",
+      "src/paper1/mixed_gp.py",
+      "src/paper1/latent_gp.py",
+      "src/paper1/acquisition.py",
+      "src/paper1/metrics.py",
+      "src/paper1/benchmark_instances.py",
+      "src/paper1/scenario_generator.py",
+      "src/paper1/gmb.py",
+      "src/paper1/reduced_model.py",
+      "src/paper1/qmc.py",
+      "src/paper1/config_io.py",
+      "experiments/run_pilot.py",
+      "experiments/run_factorial_ablation.py",
+      "experiments/m1_hyperprior.yaml",
+      "experiments/m2_hyperprior.yaml",
+      "experiments/registry_lock.py"
+    ],
+    "initial_design_size": 90,
+    "instances_per_benchmark": 20,
+    "interpretation": {
+      "geological_validation_claim": false,
+      "role": "locked kernel and optimisation robustness check; descriptive paired intervals"
+    },
+    "oracle_per_configuration": 256,
+    "pool_skip_base": 530000000,
+    "pool_stride": 500000,
+    "random_seed_base": 20263900,
+    "reference_evaluation_budget": 50,
+    "schema_version": "1.0.0",
+    "scope": "Anisotropic (ARD) per-factor kernel and deeper hyperparameter optimisation (200 evaluations) in the harmonized design",
+    "status": "frozen_ard_deep_tuning_before_execution",
+    "strict_initial_margin_epsilon_mpa": 1e-12
+  },
+  "status": "complete_ard_campaign_shard"
+}

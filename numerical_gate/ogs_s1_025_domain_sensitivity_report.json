@@ -1,0 +1,170 @@
+{
+  "case_id": "S1-025",
+  "purpose": "registered doubled-domain sensitivity on the production discretisation",
+  "nominal_domain_m": {
+    "width": 12000.0,
+    "height": 4000.0
+  },
+  "doubled_domain_m": {
+    "width": 24000.0,
+    "height": 8000.0
+  },
+  "invariants": {
+    "mesh_scale": 0.75,
+    "time_grid": "identical 168-step candidate schedule",
+    "internal_geometry_and_physics": "unchanged"
+  },
+  "thresholds_prespecified_before_run": {
+    "maximum_fault_pressure_relative_change": 0.02,
+    "minimum_coulomb_margin_absolute_change_pa": 100000.0,
+    "application": "all nine registered scientific output times"
+  },
+  "doubled_domain_solver": {
+    "ogs_version": "6.5.9.dirty",
+    "completed": true,
+    "accepted_steps": 168,
+    "rejected_steps": 0,
+    "nonlinear_iterations": 3
+  },
+  "missing_output_times_s": [],
+  "comparisons": [
+    {
+      "time_s": 86400.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 1455.5999478697777,
+        "minimum_coulomb_margin_pa": 8443786.572891947
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 1453.7240412011743,
+        "minimum_coulomb_margin_pa": 8443783.775624149
+      },
+      "fault_pressure_relative_change": 0.0012904145597354279,
+      "minimum_margin_absolute_change_pa": 2.79726779833436,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 604800.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 64849.90765101835,
+        "minimum_coulomb_margin_pa": 8430119.167743033
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 64835.412581041455,
+        "minimum_coulomb_margin_pa": 8431782.358700743
+      },
+      "fault_pressure_relative_change": 0.00022356717417010093,
+      "minimum_margin_absolute_change_pa": 1663.190957710147,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 2592000.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 462277.7344179563,
+        "minimum_coulomb_margin_pa": 8349432.581141245
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 462292.1346736476,
+        "minimum_coulomb_margin_pa": 8360182.170751773
+      },
+      "fault_pressure_relative_change": 3.114968785144025e-05,
+      "minimum_margin_absolute_change_pa": 10749.5896105282,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 7776000.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 1682872.919188179,
+        "minimum_coulomb_margin_pa": 8129617.432150368
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 1682787.4677342176,
+        "minimum_coulomb_margin_pa": 8160997.999795073
+      },
+      "fault_pressure_relative_change": 5.0779706647380574e-05,
+      "minimum_margin_absolute_change_pa": 31380.567644705065,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 15552000.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 3635471.385838613,
+        "minimum_coulomb_margin_pa": 7799944.704267485
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 3634718.0999967903,
+        "minimum_coulomb_margin_pa": 7849153.7450689785
+      },
+      "fault_pressure_relative_change": 0.00020724739060872131,
+      "minimum_margin_absolute_change_pa": 49209.04080149345,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 31557600.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 7804317.90813959,
+        "minimum_coulomb_margin_pa": 7099953.100497827
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 7799636.880906682,
+        "minimum_coulomb_margin_pa": 7154144.993611531
+      },
+      "fault_pressure_relative_change": 0.0006001596361962377,
+      "minimum_margin_absolute_change_pa": 54191.8931137044,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 63115200.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 8452435.236895714,
+        "minimum_coulomb_margin_pa": 6928153.747766446
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 8410945.915952995,
+        "minimum_coulomb_margin_pa": 6901041.777278906
+      },
+      "fault_pressure_relative_change": 0.004932777045210333,
+      "minimum_margin_absolute_change_pa": 27111.970487540588,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 157788000.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 8768717.391234335,
+        "minimum_coulomb_margin_pa": 6491482.5864823
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 8640894.31409362,
+        "minimum_coulomb_margin_pa": 6492201.932927227
+      },
+      "fault_pressure_relative_change": 0.014792806449701715,
+      "minimum_margin_absolute_change_pa": 719.3464449262246,
+      "pressure_pass": true,
+      "margin_pass": true
+    },
+    {
+      "time_s": 788940000.0,
+      "nominal": {
+        "maximum_fault_pressure_increase_pa": 8847970.96902245,
+        "minimum_coulomb_margin_pa": 5818121.929613807
+      },
+      "doubled": {
+        "maximum_fault_pressure_increase_pa": 8870481.92798397,
+        "minimum_coulomb_margin_pa": 5862722.6091212295
+      },
+      "fault_pressure_relative_change": 0.002537737988113629,
+      "minimum_margin_absolute_change_pa": 44600.67950742226,
+      "pressure_pass": true,
+      "margin_pass": true
+    }
+  ],
+  "maximum_fault_pressure_relative_change": 0.014792806449701715,
+  "maximum_margin_absolute_change_pa": 54191.8931137044,
+  "status": "pass"
+}

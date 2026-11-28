@@ -1,0 +1,892 @@
+{
+  "registry": {
+    "case_selection_rule": "pre-existing frozen sentinel: one S1 consequence-blind case per hydraulic-architecture by stress-regime cell, restricted to proximal single-planar configurations; no reduced-model output used in selection",
+    "cases": [
+      "S1-007",
+      "S1-008",
+      "S1-025",
+      "S1-026",
+      "S1-043",
+      "S1-044"
+    ],
+    "comparison": {
+      "ogs_quantity": "minimum Coulomb margin on the fault at the final output time (2 years)",
+      "reduced_quantity": "M0 scenario-level margin at the same injection intensity",
+      "reported": [
+        "sign agreement (reactivated versus stable) over the 12 runs",
+        "Spearman rank correlation of margins",
+        "OGS minus M0 margin per run",
+        "maximum fault pressure increase OGS versus M0"
+      ],
+      "time_grid_reference_check": "S1-025 nominal at 1 and 2 years versus the existing 168-step production-mesh 25-year run at the same times"
+    },
+    "heterogeneous_materials": true,
+    "implementation_files": [
+      "experiments/ogs_sentinel_campaign_v1.yaml",
+      "experiments/run_ogs_sentinel_campaign.py",
+      "experiments/build_ogs_sentinel_dryrun.py",
+      "experiments/analyze_ogs_long_horizon.py",
+      "experiments/analyze_ogs_sentinel_dryrun.py",
+      "experiments/analyze_ogs_stress_projection.py",
+      "experiments/registry_lock.py",
+      "src/paper1/reduced_model.py",
+      "src/paper1/gmb.py",
+      "src/paper1/config_io.py",
+      "numerical_gate/ogs_sentinel_manifest.csv",
+      "numerical_gate/ogs_sentinel_baseline_v0.json"
+    ],
+    "interpretation": {
+      "acceptance_thresholds": "none; descriptive comparison",
+      "role": "numerical consistency check of the reduced benchmark physics on six single-planar configurations; not geological validation, not multi-geometry transfer, not a test of M1/M2 regimes"
+    },
+    "levels": {
+      "nominal": "manifest injection intensity",
+      "upper": "upper bound of the declared control range"
+    },
+    "mesh_note": "production mesh scale of the 25-year S1-025 audit",
+    "mesh_scale": 0.75,
+    "output_times_s": [
+      86400.0,
+      604800.0,
+      2592000.0,
+      7776000.0,
+      15552000.0,
+      31557600.0,
+      63115200.0
+    ],
+    "ramp_seconds": 31557600.0,
+    "schema_version": "1.0.0",
+    "scope": "Six-case OGS HYDRO_MECHANICS_WITH_LIE sentinel campaign over a reduced two-year horizon, compared with the reduced M0 benchmark at the same injection intensity",
+    "stage_repeats": [
+      16,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "status": "frozen_before_execution",
+    "time_grid_note": "first seven stages of the fine 25-year grid (twice the coarse grid that passed the development time-convergence probe after day one)",
+    "upper_injection_mpa": 18.0
+  },
+  "runs": [
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-007",
+      "configuration_id": "sealing__proximal__single_planar__normal",
+      "injection_intensity_mpa": 17.880435047747106,
+      "level": "nominal",
+      "m0_failed": true,
+      "m0_initial_margin_mpa": 5.945367641959818,
+      "m0_margin_mpa": -1.1383922604612948,
+      "m0_pressure_increase_mpa": 13.694617284456806,
+      "ogs_margin_mpa": 3.7591738950232276,
+      "ogs_pressure_increase_mpa": 10.866942335960138,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 8.899845357984305e-06,
+          "minimum_coulomb_margin_mpa": 5.94534427168089,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.0002901146028861403,
+          "minimum_coulomb_margin_mpa": 5.944641542509195,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.02096090217017755,
+          "minimum_coulomb_margin_mpa": 5.936470836474709,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.45208086644354833,
+          "minimum_coulomb_margin_mpa": 5.89241715597203,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 1.8742562530265041,
+          "minimum_coulomb_margin_mpa": 5.661660527409831,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 6.233668533279814,
+          "minimum_coulomb_margin_mpa": 4.840753686994457,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 10.866942335960138,
+          "minimum_coulomb_margin_mpa": 3.7591738950232276,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 1875.7802245616913,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-007",
+      "configuration_id": "sealing__proximal__single_planar__normal",
+      "injection_intensity_mpa": 18.0,
+      "level": "upper",
+      "m0_failed": true,
+      "m0_initial_margin_mpa": 5.945367641959818,
+      "m0_margin_mpa": -1.1857607619682318,
+      "m0_pressure_increase_mpa": 13.786192028436204,
+      "ogs_margin_mpa": 3.7445517964711414,
+      "ogs_pressure_increase_mpa": 10.939608657323513,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 8.959357615560293e-06,
+          "minimum_coulomb_margin_mpa": 5.945344115405609,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.00029205457435920834,
+          "minimum_coulomb_margin_mpa": 5.944636687143557,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.021101065944474192,
+          "minimum_coulomb_margin_mpa": 5.936411344290978,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.45510389284532143,
+          "minimum_coulomb_margin_mpa": 5.892063080564496,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 1.8867892455890776,
+          "minimum_coulomb_margin_mpa": 5.659762811630329,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 6.275352545909379,
+          "minimum_coulomb_margin_mpa": 4.833356128653964,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 10.939608657323513,
+          "minimum_coulomb_margin_mpa": 3.7445517964711414,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 1690.4977729320526,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-008",
+      "configuration_id": "sealing__proximal__single_planar__reverse",
+      "injection_intensity_mpa": 12.437680054733216,
+      "level": "nominal",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 9.748577078557325,
+      "m0_margin_mpa": 6.452119932158141,
+      "m0_pressure_increase_mpa": 7.496180052751471,
+      "ogs_margin_mpa": 3.224665639278816,
+      "ogs_pressure_increase_mpa": 9.065066431487024,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 8.108022470027208e-06,
+          "minimum_coulomb_margin_mpa": 9.74845131464504,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.0008528671832196415,
+          "minimum_coulomb_margin_mpa": 9.744333935998295,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.07691286500975117,
+          "minimum_coulomb_margin_mpa": 9.666810917171368,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.7308348595041745,
+          "minimum_coulomb_margin_mpa": 9.170811375451516,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 2.266245070901636,
+          "minimum_coulomb_margin_mpa": 8.068694016449964,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 6.253722766562171,
+          "minimum_coulomb_margin_mpa": 5.226876018036496,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 9.065066431487024,
+          "minimum_coulomb_margin_mpa": 3.224665639278816,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 1046.7265791893005,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-008",
+      "configuration_id": "sealing__proximal__single_planar__reverse",
+      "injection_intensity_mpa": 18.0,
+      "level": "upper",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 9.748577078557325,
+      "m0_margin_mpa": 4.97789409153157,
+      "m0_pressure_increase_mpa": 10.848585938514937,
+      "ogs_margin_mpa": 0.3070728678206969,
+      "ogs_pressure_increase_mpa": 13.119102196206008,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 1.1734032120555639e-05,
+          "minimum_coulomb_margin_mpa": 9.748395071131165,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.0012342823551371694,
+          "minimum_coulomb_margin_mpa": 9.742436338046517,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.11130946958981082,
+          "minimum_coulomb_margin_mpa": 9.630243836618744,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 1.0576753392849751,
+          "minimum_coulomb_margin_mpa": 8.91242379494846,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 3.2797443810278066,
+          "minimum_coulomb_margin_mpa": 7.317412342730224,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 9.050482823460996,
+          "minimum_coulomb_margin_mpa": 3.2046921566690876,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 13.119102196206008,
+          "minimum_coulomb_margin_mpa": 0.3070728678206969,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 881.5986440181732,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-025",
+      "configuration_id": "intermediate__proximal__single_planar__normal",
+      "injection_intensity_mpa": 8.925621421437878,
+      "level": "nominal",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 8.444201897346996,
+      "m0_margin_mpa": 3.4276896472474334,
+      "m0_pressure_increase_mpa": 8.715303333713068,
+      "ogs_margin_mpa": 6.9281537160256335,
+      "ogs_pressure_increase_mpa": 8.452435266544875,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 0.0015596728918589652,
+          "minimum_coulomb_margin_mpa": 8.443778603998453,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.06486638010697439,
+          "minimum_coulomb_margin_mpa": 8.430116150573577,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.4622798938841522,
+          "minimum_coulomb_margin_mpa": 8.349432478130689,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 1.6828733593905456,
+          "minimum_coulomb_margin_mpa": 8.12961743842886,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 3.6354715441362186,
+          "minimum_coulomb_margin_mpa": 7.799944690652278,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 7.804317970362991,
+          "minimum_coulomb_margin_mpa": 7.099953068797304,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 8.452435266544875,
+          "minimum_coulomb_margin_mpa": 6.9281537160256335,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 1999.5301859378815,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-025",
+      "configuration_id": "intermediate__proximal__single_planar__normal",
+      "injection_intensity_mpa": 18.0,
+      "level": "upper",
+      "m0_failed": true,
+      "m0_initial_margin_mpa": 8.444201897346996,
+      "m0_margin_mpa": -1.6724293418979341,
+      "m0_pressure_increase_mpa": 17.575858598488853,
+      "ogs_margin_mpa": 5.38592090110879,
+      "ogs_pressure_increase_mpa": 17.045741357099264,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 0.0031453398087732494,
+          "minimum_coulomb_margin_mpa": 8.443348255929658,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.1308138433283493,
+          "minimum_coulomb_margin_mpa": 8.41579563813113,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.9322642868207619,
+          "minimum_coulomb_margin_mpa": 8.253081792291558,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 3.393794002350755,
+          "minimum_coulomb_margin_mpa": 7.809719606476072,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 7.331532964956578,
+          "minimum_coulomb_margin_mpa": 7.144365735916772,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 15.738705049241975,
+          "minimum_coulomb_margin_mpa": 5.729876033299897,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 17.045741357099264,
+          "minimum_coulomb_margin_mpa": 5.38592090110879,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 1896.9717576503754,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-026",
+      "configuration_id": "intermediate__proximal__single_planar__reverse",
+      "injection_intensity_mpa": 3.4828664284239887,
+      "level": "nominal",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 9.618751996743368,
+      "m0_margin_mpa": 7.890474541202517,
+      "m0_pressure_increase_mpa": 3.7599724934133376,
+      "ogs_margin_mpa": 7.347453286948303,
+      "ogs_pressure_increase_mpa": 3.037715189360224,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 1.3619913652539253e-05,
+          "minimum_coulomb_margin_mpa": 9.618660101788755,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.005651096689589322,
+          "minimum_coulomb_margin_mpa": 9.613341660139959,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.09446897362729907,
+          "minimum_coulomb_margin_mpa": 9.548121030378045,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.4613663104687035,
+          "minimum_coulomb_margin_mpa": 9.281210061836711,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 1.110141319196418,
+          "minimum_coulomb_margin_mpa": 8.804618738346159,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 2.566132983193539,
+          "minimum_coulomb_margin_mpa": 7.724415105331298,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 3.037715189360224,
+          "minimum_coulomb_margin_mpa": 7.347453286948303,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 954.4917335510254,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-026",
+      "configuration_id": "intermediate__proximal__single_planar__reverse",
+      "injection_intensity_mpa": 18.0,
+      "level": "upper",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 9.618751996743368,
+      "m0_margin_mpa": 0.6867430210755163,
+      "m0_pressure_increase_mpa": 19.432127608771186,
+      "ogs_margin_mpa": -2.119678372021103,
+      "ogs_pressure_increase_mpa": 15.699388539627943,
+      "ogs_reactivated": true,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 7.038995910435914e-05,
+          "minimum_coulomb_margin_mpa": 9.61827706912171,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.02920575419212878,
+          "minimum_coulomb_margin_mpa": 9.590790528308313,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.48823047355160865,
+          "minimum_coulomb_margin_mpa": 9.253720033039727,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 2.384413458927363,
+          "minimum_coulomb_margin_mpa": 7.874280216483193,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 5.737384462711271,
+          "minimum_coulomb_margin_mpa": 5.41117756963644,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 13.262177736543562,
+          "minimum_coulomb_margin_mpa": -0.17148294160179423,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 15.699388539627943,
+          "minimum_coulomb_margin_mpa": -2.119678372021103,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 1170.2120513916016,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-043",
+      "configuration_id": "conductive__proximal__single_planar__normal",
+      "injection_intensity_mpa": 0.7519370792578548,
+      "level": "nominal",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 5.802864999395426,
+      "m0_margin_mpa": 5.696700607553828,
+      "m0_pressure_increase_mpa": 0.17366578327154356,
+      "ogs_margin_mpa": 5.718721582746329,
+      "ogs_pressure_increase_mpa": 0.36888365999767186,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 2.456576079130173e-07,
+          "minimum_coulomb_margin_mpa": 5.802864199109391,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 7.071338944137097e-06,
+          "minimum_coulomb_margin_mpa": 5.802841664928671,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.00019793322756141423,
+          "minimum_coulomb_margin_mpa": 5.802559353783043,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.007470909722618759,
+          "minimum_coulomb_margin_mpa": 5.8008658751221445,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.04199042033022642,
+          "minimum_coulomb_margin_mpa": 5.796765168822044,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.1727982746453397,
+          "minimum_coulomb_margin_mpa": 5.771008515667318,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.36888365999767186,
+          "minimum_coulomb_margin_mpa": 5.718721582746329,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 601.2972962856293,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-043",
+      "configuration_id": "conductive__proximal__single_planar__normal",
+      "injection_intensity_mpa": 18.0,
+      "level": "upper",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 5.802864999395426,
+      "m0_margin_mpa": 3.261483405293282,
+      "m0_pressure_increase_mpa": 4.157241589912099,
+      "ogs_margin_mpa": 3.7770851235560103,
+      "ogs_pressure_increase_mpa": 8.83035310040475,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 5.879958998411894e-06,
+          "minimum_coulomb_margin_mpa": 5.802845841431804,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.00016927430066466332,
+          "minimum_coulomb_margin_mpa": 5.802306414311937,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.004738159292981029,
+          "minimum_coulomb_margin_mpa": 5.795548401227042,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.17883994252765922,
+          "minimum_coulomb_margin_mpa": 5.755009615901581,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 1.0051739296617135,
+          "minimum_coulomb_margin_mpa": 5.656846200141011,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 4.136470090363883,
+          "minimum_coulomb_margin_mpa": 5.0394488512387134,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 8.83035310040475,
+          "minimum_coulomb_margin_mpa": 3.7770851235560103,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 783.9975552558899,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-044",
+      "configuration_id": "conductive__proximal__single_planar__reverse",
+      "injection_intensity_mpa": 13.275155621215609,
+      "level": "nominal",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 6.917549631492289,
+      "m0_margin_mpa": 5.840467918583784,
+      "m0_pressure_increase_mpa": 2.1292807996563345,
+      "ogs_margin_mpa": 0.5917311328673736,
+      "ogs_pressure_increase_mpa": 9.853976975803857,
+      "ogs_reactivated": false,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 3.4328497648239137e-06,
+          "minimum_coulomb_margin_mpa": 6.917397027684094,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.0022817124029025433,
+          "minimum_coulomb_margin_mpa": 6.913354189396408,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.1253696734776646,
+          "minimum_coulomb_margin_mpa": 6.837875401088594,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.929684894393757,
+          "minimum_coulomb_margin_mpa": 6.358417915121841,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 2.671063324301239,
+          "minimum_coulomb_margin_mpa": 5.304656448880902,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 7.061160553163036,
+          "minimum_coulomb_margin_mpa": 2.5701012840142177,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 9.853976975803857,
+          "minimum_coulomb_margin_mpa": 0.5917311328673736,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 962.6651949882507,
+      "solver_completed": true
+    },
+    {
+      "accepted_steps": 88,
+      "case_id": "S1-044",
+      "configuration_id": "conductive__proximal__single_planar__reverse",
+      "injection_intensity_mpa": 18.0,
+      "level": "upper",
+      "m0_failed": false,
+      "m0_initial_margin_mpa": 6.917549631492289,
+      "m0_margin_mpa": 5.457116971752383,
+      "m0_pressure_increase_mpa": 2.887126560879021,
+      "ogs_margin_mpa": -1.6616853735751844,
+      "ogs_pressure_increase_mpa": 13.360905966644705,
+      "ogs_reactivated": true,
+      "ogs_series": [
+        {
+          "maximum_fault_pressure_increase_mpa": 4.654643833637238e-06,
+          "minimum_coulomb_margin_mpa": 6.917342713513952,
+          "time_s": 86400.0,
+          "time_years": 0.0027378507871321013
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.003093811147771776,
+          "minimum_coulomb_margin_mpa": 6.911860963146276,
+          "time_s": 604800.0,
+          "time_years": 0.019164955509924708
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 0.16999079674735293,
+          "minimum_coulomb_margin_mpa": 6.809518008745995,
+          "time_s": 2592000.0,
+          "time_years": 0.08213552361396304
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 1.2605729560914338,
+          "minimum_coulomb_margin_mpa": 6.159408674445478,
+          "time_s": 7776000.0,
+          "time_years": 0.2464065708418891
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 3.6217144630989395,
+          "minimum_coulomb_margin_mpa": 4.730534020419018,
+          "time_s": 15552000.0,
+          "time_years": 0.4928131416837782
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 9.574163324142917,
+          "minimum_coulomb_margin_mpa": 1.0219027076260523,
+          "time_s": 31557600.0,
+          "time_years": 1.0
+        },
+        {
+          "maximum_fault_pressure_increase_mpa": 13.360905966644705,
+          "minimum_coulomb_margin_mpa": -1.6616853735751844,
+          "time_s": 63115200.0,
+          "time_years": 2.0
+        }
+      ],
+      "rejected_steps": 0,
+      "runtime_seconds": 920.8382084369659,
+      "solver_completed": true
+    }
+  ],
+  "sources_sha256": {
+    "S1-007_nominal": "205cbc4e5d05b8266a1744ddb3dbaeab2f99a942e7c41911fa6af9aa5e40af39",
+    "S1-007_upper": "4ebeeabf0eaf41ba31b193b9dd84dcb2a866d73efb62c096c5b1f14676121521",
+    "S1-008_nominal": "34a5297482ed973c15efb37b4db73f63394e14e6da778f6b95f03bb55ea34df7",
+    "S1-008_upper": "4705d08cbb8a3544e2084ae093165e13e8f714c0944fdd4ce2577c70d00adb40",
+    "S1-025_nominal": "c82b7c054cb3760b26181b8144e12429e34042cab88fbb53888230b81848b865",
+    "S1-025_upper": "17d1e132ce4b37dad3803d700d292358aeb58ebbd7f0572438407d01895c84ef",
+    "S1-026_nominal": "526a692544268d726bf7e0a94bbaf99395dd9d3a4b91e55199a627dca2736a8c",
+    "S1-026_upper": "f65b495e411423e607e685b7bdbee202c0c54c14d4800947b876c049f867b15f",
+    "S1-043_nominal": "25dbfde3aa8f581ea116e56ebc9f76c16699c6dcfa14fb50a1ac93836af768e2",
+    "S1-043_upper": "fde04a89779c6de54b99f2fc4b1d05eda0fb15aa35d63ed637baf1fc9fbce0d2",
+    "S1-044_nominal": "365313f83f4c71ecc9e1e2f3e417f884ade9307a1dc5b651e3ea3fc2add67382",
+    "S1-044_upper": "1da7fdedf673a11321a6e3907ebce8c242045da724783712e88a40da3611935a"
+  },
+  "status": "descriptive_ogs_sentinel_comparison",
+  "summary": {
+    "all_solvers_completed": true,
+    "confusion_ogs_as_truth": {
+      "both_reactivated": 0,
+      "both_stable": 7,
+      "m0_only": 3,
+      "ogs_only": 2
+    },
+    "m0_failed_count": 3,
+    "mean_ogs_minus_m0_margin_mpa": -0.22424513131841337,
+    "n_runs": 12,
+    "ogs_reactivated_count": 2,
+    "range_ogs_minus_m0_margin_mpa": [
+      -7.118802345327567,
+      7.058350243006724
+    ],
+    "sign_agreement_fraction": 0.5833333333333334,
+    "spearman_margin": 0.07692307692307693,
+    "time_grid_reference_check_s1_025": [
+      {
+        "campaign_margin_mpa": 8.443778603998453,
+        "campaign_pressure_mpa": 0.0015596728918589652,
+        "production_margin_mpa": 8.443786572891947,
+        "production_pressure_mpa": 0.0014555999478697776,
+        "time_years": 0.0027378507871321013
+      },
+      {
+        "campaign_margin_mpa": 8.430116150573577,
+        "campaign_pressure_mpa": 0.06486638010697439,
+        "production_margin_mpa": 8.430119167743033,
+        "production_pressure_mpa": 0.06484990765101835,
+        "time_years": 0.019164955509924708
+      },
+      {
+        "campaign_margin_mpa": 8.349432478130689,
+        "campaign_pressure_mpa": 0.4622798938841522,
+        "production_margin_mpa": 8.349432581141244,
+        "production_pressure_mpa": 0.46227773441795633,
+        "time_years": 0.08213552361396304
+      },
+      {
+        "campaign_margin_mpa": 8.12961743842886,
+        "campaign_pressure_mpa": 1.6828733593905456,
+        "production_margin_mpa": 8.129617432150368,
+        "production_pressure_mpa": 1.682872919188179,
+        "time_years": 0.2464065708418891
+      },
+      {
+        "campaign_margin_mpa": 7.799944690652278,
+        "campaign_pressure_mpa": 3.6354715441362186,
+        "production_margin_mpa": 7.799944704267485,
+        "production_pressure_mpa": 3.635471385838613,
+        "time_years": 0.4928131416837782
+      },
+      {
+        "campaign_margin_mpa": 7.099953068797304,
+        "campaign_pressure_mpa": 7.804317970362991,
+        "production_margin_mpa": 7.099953100497827,
+        "production_pressure_mpa": 7.80431790813959,
+        "time_years": 1.0
+      },
+      {
+        "campaign_margin_mpa": 6.9281537160256335,
+        "campaign_pressure_mpa": 8.452435266544875,
+        "production_margin_mpa": 6.928153747766446,
+        "production_pressure_mpa": 8.452435236895713,
+        "time_years": 2.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "0.1.0",
+  "status": "provisional_baseline_for_sentinel_only",
+  "physical_scope": "single-phase brine pressure propagation and pre-slip poroelastic response",
+  "not_claimed": [
+    "multiphase CO2 plume simulation",
+    "site-specific Smeaheia prediction",
+    "post-slip frictional evolution",
+    "certification model"
+  ],
+  "geometry": {
+    "coordinate_system": "2D vertical plane strain; x horizontal, z positive upward",
+    "reservoir_centre_depth_m": 2000.0,
+    "domain_width_m": 12000.0,
+    "domain_height_m": 4000.0,
+    "reservoir_thickness_m": 200.0,
+    "caprock_thickness_m": 300.0,
+    "fault_length_m": 3000.0,
+    "completion_length_m": 20.0,
+    "well_x_m": "-well_fault_distance_m",
+    "fault_reservoir_intersection_m": [0.0, 0.0],
+    "required_size_sensitivity": {
+      "domain_width_m": 24000.0,
+      "domain_height_m": 8000.0,
+      "max_pressure_relative_change": 0.02,
+      "min_coulomb_margin_absolute_change_mpa": 0.1
+    }
+  },
+  "fluid": {
+    "model": "single-phase brine proxy",
+    "density_kg_m3": 1000.0,
+    "dynamic_viscosity_pa_s": 0.001,
+    "compressibility_pa_inverse": 4.4e-10
+  },
+  "reservoir": {
+    "porosity": 0.30,
+    "young_modulus_pa": 5.56e9,
+    "poisson_ratio": 0.22,
+    "biot_coefficient": 1.0,
+    "specific_storage_pa_inverse": 1.5e-10,
+    "intrinsic_permeability": "10**reservoir_log10_permeability_m2"
+  },
+  "surrounding_rock": {
+    "porosity": 0.10,
+    "young_modulus_pa": 5.0e9,
+    "poisson_ratio": 0.40,
+    "biot_coefficient": 1.0,
+    "specific_storage_pa_inverse": 7.0e-11,
+    "intrinsic_permeability_m2": 1.0e-19
+  },
+  "fracture_interface": {
+    "constitutive_model": "linear elastic pre-slip interface",
+    "initial_aperture_m": 1.0e-4,
+    "normal_stiffness_pa_per_m": 1.0e11,
+    "shear_stiffness_pa_per_m": 1.0e11,
+    "specific_storage_pa_inverse": 1.0e-12,
+    "biot_coefficient": 1.0,
+    "intrinsic_permeability": "fault_intrinsic_permeability_m2",
+    "failure_evaluation": "post-process minimum Coulomb margin; do not simulate post-slip response"
+  },
+  "operation": {
+    "duration_years": 25.0,
+    "pressure_ramp_years": 1.0,
+    "completion_pressure": "initial_pressure_mpa + injection_intensity_mpa * ramp(t)",
+    "ramp": "linear from 0 to 1 during pressure_ramp_years, then hold"
+  },
+  "mandatory_sensitivities": {
+    "biot_coefficient": [0.8, 1.0],
+    "surrounding_young_modulus_pa": [2.0e9, 5.0e9, 7.0e9],
+    "initial_aperture_m": [1.0e-5, 1.0e-4, 1.0e-3],
+    "fracture_stiffness_pa_per_m": [1.0e10, 1.0e11, 1.0e12],
+    "architecture_representation": [
+      "tip_connectivity_plus_conditional_permeability",
+      "conditional_permeability_only"
+    ]
+  },
+  "source_basis": {
+    "smeaheia_geomechanics": "https://doi.org/10.1016/j.ijggc.2023.103881",
+    "smeaheia_biot_sensitivity": "https://doi.org/10.3997/2214-4609.202210880",
+    "ogs_constant_permeability_case": "https://raw.githubusercontent.com/ufz/ogs/6.5.9/Tests/Data/LIE/HydroMechanics/single_fracture_constK.prj"
+  }
+}

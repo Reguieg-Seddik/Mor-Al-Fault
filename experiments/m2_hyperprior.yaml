@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "benchmark": "M2",
+  "distribution": "independent_uniform",
+  "ranges": {
+    "normal_stiffening_gain": [0.75, 1.15],
+    "normal_stress_path_scale": [0.85, 1.15],
+    "pressure_amplitude_scale": [0.90, 1.10],
+    "shear_relaxation_fraction": [0.35, 0.75],
+    "shear_stress_path_scale": [0.80, 1.20],
+    "stress_transition_scale": [0.85, 1.15],
+    "stress_transition_width_mpa": [0.75, 1.50]
+  },
+  "development_acceptance_diagnostics": {
+    "sampled_control_failure_prevalence": [0.03, 0.20],
+    "margin_nonmonotone_fraction": [0.10, 0.80]
+  },
+  "interpretation": "Ranges are development-only and must be physically reviewed before confirmatory use; no instance is rejected using active-learning performance"
+}

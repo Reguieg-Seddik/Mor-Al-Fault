@@ -1,0 +1,190 @@
+{
+  "result": {
+    "allocation_share": {
+      "balanced_qmc": {
+        "conductive__distal__single_planar__normal": 0.08333333333333333,
+        "conductive__distal__single_planar__reverse": 0.08333333333333333,
+        "conductive__proximal__single_planar__normal": 0.08333333333333333,
+        "conductive__proximal__single_planar__reverse": 0.08333333333333333,
+        "intermediate__distal__single_planar__normal": 0.08333333333333333,
+        "intermediate__distal__single_planar__reverse": 0.08333333333333333,
+        "intermediate__proximal__single_planar__normal": 0.08333333333333333,
+        "intermediate__proximal__single_planar__reverse": 0.08333333333333333,
+        "sealing__distal__single_planar__normal": 0.08333333333333333,
+        "sealing__distal__single_planar__reverse": 0.08333333333333333,
+        "sealing__proximal__single_planar__normal": 0.08333333333333333,
+        "sealing__proximal__single_planar__reverse": 0.08333333333333333
+      },
+      "mor_al_fault": {
+        "conductive__distal__single_planar__normal": 0.06944444444444445,
+        "conductive__distal__single_planar__reverse": 0.03819444444444445,
+        "conductive__proximal__single_planar__normal": 0.09375,
+        "conductive__proximal__single_planar__reverse": 0.11805555555555555,
+        "intermediate__distal__single_planar__normal": 0.06944444444444445,
+        "intermediate__distal__single_planar__reverse": 0.024305555555555556,
+        "intermediate__proximal__single_planar__normal": 0.125,
+        "intermediate__proximal__single_planar__reverse": 0.125,
+        "sealing__distal__single_planar__normal": 0.06944444444444445,
+        "sealing__distal__single_planar__reverse": 0.020833333333333332,
+        "sealing__proximal__single_planar__normal": 0.13541666666666666,
+        "sealing__proximal__single_planar__reverse": 0.1111111111111111
+      },
+      "mor_al_fault_m0r": {
+        "conductive__distal__single_planar__normal": 0.10069444444444445,
+        "conductive__distal__single_planar__reverse": 0.03819444444444445,
+        "conductive__proximal__single_planar__normal": 0.11458333333333333,
+        "conductive__proximal__single_planar__reverse": 0.10069444444444445,
+        "intermediate__distal__single_planar__normal": 0.10416666666666667,
+        "intermediate__distal__single_planar__reverse": 0.03125,
+        "intermediate__proximal__single_planar__normal": 0.11805555555555555,
+        "intermediate__proximal__single_planar__reverse": 0.09027777777777778,
+        "sealing__distal__single_planar__normal": 0.0763888888888889,
+        "sealing__distal__single_planar__reverse": 0.017361111111111112,
+        "sealing__proximal__single_planar__normal": 0.11458333333333333,
+        "sealing__proximal__single_planar__reverse": 0.09375
+      }
+    },
+    "codebook": {
+      "fault_hydraulic_architecture": {
+        "conductive": 0,
+        "intermediate": 1,
+        "sealing": 2
+      },
+      "stress_regime": {
+        "normal": 0,
+        "reverse": 1
+      },
+      "structural_continuity": {
+        "single_planar": 0
+      },
+      "well_fault_relation": {
+        "distal": 0,
+        "proximal": 1
+      }
+    },
+    "factors": [
+      "fault_hydraulic_architecture",
+      "well_fault_relation",
+      "structural_continuity",
+      "stress_regime"
+    ],
+    "lvgp_latent_positions": {
+      "fault_hydraulic_architecture": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.22391012343908645,
+          0.0
+        ],
+        [
+          0.15692199282052566,
+          0.19420206367773699
+        ]
+      ],
+      "stress_regime": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.0079727250470794,
+          0.0
+        ]
+      ],
+      "structural_continuity": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "well_fault_relation": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.6355882487482002,
+          0.0
+        ]
+      ]
+    },
+    "lvgp_level_distances": {
+      "fault_hydraulic_architecture": [
+        [
+          0.0,
+          0.22391012343908645,
+          0.2496776989790176
+        ],
+        [
+          0.22391012343908645,
+          0.0,
+          0.20543089149507474
+        ],
+        [
+          0.2496776989790176,
+          0.20543089149507474,
+          0.0
+        ]
+      ],
+      "stress_regime": [
+        [
+          0.0,
+          2.0079727250470794
+        ],
+        [
+          2.0079727250470794,
+          0.0
+        ]
+      ],
+      "structural_continuity": [
+        [
+          0.0
+        ]
+      ],
+      "well_fault_relation": [
+        [
+          0.0,
+          0.6355882487482002
+        ],
+        [
+          0.6355882487482002,
+          0.0
+        ]
+      ]
+    },
+    "n": 480,
+    "ogs_margin": {
+      "lengthscale": 1.6161504908026065,
+      "transfer_correlation": {
+        "fault_hydraulic_architecture": 0.9455659226600541,
+        "stress_regime": 0.1376739803716005,
+        "well_fault_relation": 0.8321298359824787
+      }
+    },
+    "ogs_minus_m0r": {
+      "lengthscale": 0.7244574563064478,
+      "transfer_correlation": {
+        "fault_hydraulic_architecture": 0.9455659226600541,
+        "stress_regime": 0.11207273818383029,
+        "well_fault_relation": 0.39151644192466567
+      }
+    },
+    "pool_prevalence_by_configuration": {
+      "conductive__distal__single_planar__normal": 0.005555555555555556,
+      "conductive__distal__single_planar__reverse": 0.027777777777777776,
+      "conductive__proximal__single_planar__normal": 0.027777777777777776,
+      "conductive__proximal__single_planar__reverse": 0.09444444444444444,
+      "intermediate__distal__single_planar__normal": 0.022222222222222223,
+      "intermediate__distal__single_planar__reverse": 0.011111111111111112,
+      "intermediate__proximal__single_planar__normal": 0.05,
+      "intermediate__proximal__single_planar__reverse": 0.11666666666666667,
+      "sealing__distal__single_planar__normal": 0.0,
+      "sealing__distal__single_planar__reverse": 0.011111111111111112,
+      "sealing__proximal__single_planar__normal": 0.011111111111111112,
+      "sealing__proximal__single_planar__reverse": 0.08333333333333333
+    }
+  },
+  "status": "ogs_oracle_v1_interpretation"
+}
