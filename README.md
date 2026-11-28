@@ -1,5 +1,7 @@
 # Mor-AL-Fault
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24632796.svg)](https://doi.org/10.5281/zenodo.24632796)
+
 Code, data and reproduction material for
 
 > S. Reguieg and Y. Omari. *Diagnose, recalibrate, then learn: physics-corrected active screening of fault reactivation over factorised geological alternatives.* Submitted to *Computers & Geosciences*.
@@ -15,8 +17,8 @@ Mor-AL-Fault screens injection scenarios for quasi-static reactivation of a know
 Requires Python ≥ 3.11.
 
 ```bash
-git clone <repository URL>
-cd mor-al-fault
+git clone https://github.com/Reguieg-Seddik/Mor-Al-Fault.git
+cd Mor-Al-Fault
 python -m pip install -r requirements.txt
 python -m pytest -q tests          # 4 tests, a few seconds
 ```
@@ -78,3 +80,7 @@ MIT (see `LICENSE`). Please cite the paper and the archived release (`CITATION.c
 ## Contact
 
 Seddik Reguieg, University of Oran 2 Mohamed Ben Ahmed, Algeria. Use the e-mail given in the paper, or open an issue.
+
+## Citation
+
+If you use this code or data, please cite the paper above and the archived release: S. Reguieg and Y. Omari (2026). *Mor-AL-Fault* (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24632796
