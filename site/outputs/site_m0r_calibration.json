@@ -1,0 +1,252 @@
+{
+  "status": "frozen_site_m0r_calibration",
+  "fidelity_gate_passed": true,
+  "max_abs_screening_minus_production_mpa": 0.07208317622652138,
+  "same_states": true,
+  "time_factor": 0.5262624376719236,
+  "stress_path_coefficient": 0.31345976807996945,
+  "generic": {
+    "all": {
+      "mean_error_mpa": 0.6394748253154677,
+      "rmse_mpa": 0.7769071082595063,
+      "max_error_mpa": 1.5286073792756283
+    },
+    "bounding": {
+      "mean_error_mpa": 0.897980714263322,
+      "rmse_mpa": 1.0083894949796761,
+      "max_error_mpa": 1.5286073792756283
+    },
+    "self_juxtaposed": {
+      "mean_error_mpa": 0.3809689363676135,
+      "rmse_mpa": 0.4362567319170335,
+      "max_error_mpa": 0.7309779826565554
+    }
+  },
+  "site": {
+    "all": {
+      "mean_error_mpa": 0.007944048736926584,
+      "rmse_mpa": 0.31613820620903244,
+      "max_error_mpa": 0.44445281338764997
+    },
+    "bounding": {
+      "mean_error_mpa": 0.26644993768478087,
+      "rmse_mpa": 0.29905532519582595,
+      "max_error_mpa": 0.44445281338764997
+    },
+    "self_juxtaposed": {
+      "mean_error_mpa": -0.2505618402109277,
+      "rmse_mpa": 0.3323441639658326,
+      "max_error_mpa": -0.04052202822375417
+    }
+  },
+  "runs": [
+    {
+      "case_id": "SS-00",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "moderate_dip__self_juxtaposed__cohesionless__normal",
+      "production_margin": 0.40290539773291295,
+      "production_dp": 1.2157428274861246,
+      "screening_margin": 0.4220770409044975,
+      "screening_dp": 1.1995118506745452,
+      "generic_m0r_margin": 0.548659451673724,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": 0.20203321447625955
+    },
+    {
+      "case_id": "SS-00",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "moderate_dip__self_juxtaposed__cohesionless__normal",
+      "production_margin": 0.16681856038231718,
+      "production_dp": 3.6069356054610484,
+      "screening_margin": 0.22368983707320564,
+      "screening_dp": 3.5587806120776797,
+      "generic_m0r_margin": 0.5992501003623432,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": -0.42914051700040345
+    },
+    {
+      "case_id": "SS-01",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "moderate_dip__self_juxtaposed__rodby_smear__normal",
+      "production_margin": 4.79126941313002,
+      "production_dp": 1.2157428274861246,
+      "screening_margin": 4.790510080184317,
+      "screening_dp": 1.1995118506745452,
+      "generic_m0r_margin": 5.0376506454172745,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": 4.750747384906266
+    },
+    {
+      "case_id": "SS-01",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "moderate_dip__self_juxtaposed__rodby_smear__normal",
+      "production_margin": 4.779547237527144,
+      "production_dp": 3.6069356054610484,
+      "screening_margin": 4.777294404941156,
+      "screening_dp": 3.5587806120776797,
+      "generic_m0r_margin": 5.510525220183699,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": 4.659324158239221
+    },
+    {
+      "case_id": "SS-02",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "moderate_dip__bounding__cohesionless__normal",
+      "production_margin": 0.060595977656350025,
+      "production_dp": 1.517838687132036,
+      "screening_margin": 0.0849030914256363,
+      "screening_dp": 1.5199891551016087,
+      "generic_m0r_margin": 0.548659451673724,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": 0.20203321447625955
+    },
+    {
+      "case_id": "SS-02",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "moderate_dip__bounding__cohesionless__normal",
+      "production_margin": -0.8487656050481712,
+      "production_dp": 4.503210941981743,
+      "screening_margin": -0.7766824288216498,
+      "screening_dp": 4.509591074346696,
+      "generic_m0r_margin": 0.5992501003623432,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": -0.42914051700040345
+    },
+    {
+      "case_id": "SS-03",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "moderate_dip__bounding__rodby_smear__normal",
+      "production_margin": 4.639083477760549,
+      "production_dp": 1.517838687132036,
+      "screening_margin": 4.662212295554031,
+      "screening_dp": 1.5199891551016087,
+      "generic_m0r_margin": 5.0376506454172745,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": 4.750747384906266
+    },
+    {
+      "case_id": "SS-03",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "moderate_dip__bounding__rodby_smear__normal",
+      "production_margin": 4.328030555806672,
+      "production_dp": 4.503210941981743,
+      "screening_margin": 4.396636828012309,
+      "screening_dp": 4.509591074346696,
+      "generic_m0r_margin": 5.510525220183699,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": 4.659324158239221
+    },
+    {
+      "case_id": "SS-04",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "steep_dip__self_juxtaposed__cohesionless__normal",
+      "production_margin": 0.18681429406135996,
+      "production_dp": 1.2109225840270277,
+      "screening_margin": 0.20831954892111149,
+      "screening_dp": 1.1948519402867017,
+      "generic_m0r_margin": 0.3386469595313337,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": -0.026774905827482876
+    },
+    {
+      "case_id": "SS-04",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "steep_dip__self_juxtaposed__cohesionless__normal",
+      "production_margin": 0.010107182100558984,
+      "production_dp": 3.592634630531208,
+      "screening_margin": 0.07389617258175585,
+      "screening_dp": 3.544955322501229,
+      "generic_m0r_margin": 0.46057338281177795,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": -0.6235811830762004
+    },
+    {
+      "case_id": "SS-05",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "steep_dip__self_juxtaposed__rodby_smear__normal",
+      "production_margin": 4.950082162194024,
+      "production_dp": 1.2109225840270277,
+      "screening_margin": 4.95115154539071,
+      "screening_dp": 1.1948519402867017,
+      "generic_m0r_margin": 5.174417883335426,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": 4.899754971588158
+    },
+    {
+      "case_id": "SS-05",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "steep_dip__self_juxtaposed__rodby_smear__normal",
+      "production_margin": 4.935264094217962,
+      "production_dp": 3.592634630531208,
+      "screening_margin": 4.93843680170771,
+      "screening_dp": 3.544955322501229,
+      "generic_m0r_margin": 5.600836188971628,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": 4.78595049635306
+    },
+    {
+      "case_id": "SS-06",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "steep_dip__bounding__cohesionless__normal",
+      "production_margin": -0.1765802955356548,
+      "production_dp": 1.5177369842376454,
+      "screening_margin": -0.15246228602936746,
+      "screening_dp": 1.5201022105845254,
+      "generic_m0r_margin": 0.3386469595313337,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": -0.026774905827482876
+    },
+    {
+      "case_id": "SS-06",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "steep_dip__bounding__cohesionless__normal",
+      "production_margin": -1.0680339964638503,
+      "production_dp": 4.5029092040573335,
+      "screening_margin": -0.9965173947175677,
+      "screening_dp": 4.509926493831715,
+      "generic_m0r_margin": 0.46057338281177795,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": -0.6235811830762004
+    },
+    {
+      "case_id": "SS-07",
+      "level": "nominal",
+      "q": 1.5227396040429086,
+      "configuration_id": "steep_dip__bounding__rodby_smear__normal",
+      "production_margin": 4.765311607072586,
+      "production_dp": 1.5177369842376454,
+      "screening_margin": 4.774636920454556,
+      "screening_dp": 1.5201022105845254,
+      "generic_m0r_margin": 5.174417883335426,
+      "generic_m0r_dp": 1.3477574798607768,
+      "site_m0r_margin": 4.899754971588158
+    },
+    {
+      "case_id": "SS-07",
+      "level": "upper",
+      "q": 4.517751264721166,
+      "configuration_id": "steep_dip__bounding__rodby_smear__normal",
+      "production_margin": 4.38707239693215,
+      "production_dp": 4.5029092040573335,
+      "screening_margin": 4.414687156094686,
+      "screening_dp": 4.509926493831715,
+      "generic_m0r_margin": 5.600836188971628,
+      "generic_m0r_dp": 3.998604254471641,
+      "site_m0r_margin": 4.78595049635306
+    }
+  ]
+}
