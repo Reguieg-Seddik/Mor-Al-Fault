@@ -55,6 +55,16 @@ flagged = result.flagged(threshold_mpa=0.5)   # conservative screen
 
 See [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md) for the inputs, outputs, options and limitations.
 
+## Site-based case: Smeaheia (Vette fault)
+
+Version 1.1.0 adds a site-based application to the Alpha structure of the Smeaheia CO2 storage prospect (northern North Sea), built from published data (Rahman et al., 2021, 2022; Michie et al., 2021). The site GMB has 16 configurations: four fault-rock scenarios, two cross-fault juxtapositions (self-juxtaposed or bounding fault against shale) and two dip interpretations. The campaign is frozen in `experiments/smeaheia_site_campaign_v1.yaml`. The site has not been injected, so OpenGeoSys is the reference; this is not a history match.
+
+```bash
+bash site/rerun_site_queue.sh                     # OpenGeoSys runs (resumable), sentinel gate and site recalibration (portable copy of the frozen run_site_queue.sh)
+python site/run_site_al.py --output site/outputs/my_rerun.json
+python site/analyze_site_campaign.py --input site/outputs/my_rerun.json --output site/outputs/my_rerun_analysis.json
+```
+
 ## Repository layout
 
 | Path | Content |
@@ -64,6 +74,7 @@ See [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md) for the inputs, outputs, options 
 | `experiments/` | One frozen registry per campaign (`*.yaml`, with the SHA-256 lock `*.lock.json`), the runners, and the analysis and figure scripts |
 | `outputs/` | Raw campaign outputs (never overwritten) |
 | `numerical_gate/` | OpenGeoSys campaigns: per-run `result.json` (pressure and margin histories; volumetric fields are not kept), manifests and analyses |
+| `site/` | Smeaheia (Vette fault) site case: site model, site GMB, runners, manifests, per-run `result.json` of the 4,832 campaign runs and of the development probes, site recalibration and analysis (`site/outputs/`) |
 | `tutorials/`, `docs/` | Tutorials and user guide |
 | `REPRODUCE.md` | Which script and file produce each table and figure of the paper |
 
@@ -71,7 +82,7 @@ See [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md) for the inputs, outputs, options 
 
 Every campaign was frozen before execution in a registry whose content hash is recorded, together with the hashes of the implementation files, in a `.lock.json` file. Runners verify the lock and refuse to overwrite an existing output. Post-hoc analyses first reproduce the registered aggregates exactly.
 
-The OpenGeoSys runs take 10 to 25 s each at screening fidelity on one core. The full coupled set (about 7,700 runs, including the production-mesh sentinels) takes about 30 to 35 core-hours.
+The OpenGeoSys runs take 10 to 25 s each at screening fidelity on one core. The full coupled set (about 12,500 runs, including the production-mesh sentinels and the 4,832 runs of the Smeaheia site case) takes about 45 to 50 core-hours.
 
 ## Licence
 
@@ -83,4 +94,4 @@ Seddik Reguieg, University of Oran 2 Mohamed Ben Ahmed, Algeria. Use the e-mail 
 
 ## Citation
 
-If you use this code or data, please cite the paper above and the archived release: S. Reguieg and Y. Omari (2026). *Mor-AL-Fault* (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24632796
+If you use this code or data, please cite the paper above and the archived release: S. Reguieg and Y. Omari (2026). *Mor-AL-Fault* (version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24632796

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "status": "site_baseline_for_smeaheia_case",
+  "site": "Smeaheia, Alpha structure in the footwall of the Vette fault zone (northern North Sea)",
+  "physical_scope": "single-phase brine pressure propagation and pre-slip poroelastic response on an E-W plane-strain section normal to the N-S striking Vette fault",
+  "not_claimed": [
+    "history match (no injection has taken place at Smeaheia)",
+    "multiphase CO2 plume simulation",
+    "post-slip frictional evolution",
+    "tensile fracturing of reservoir or caprock"
+  ],
+  "geometry": {
+    "coordinate_system": "2D vertical plane strain; x horizontal (east positive), z positive upward, origin at the fault/footwall-reservoir intersection (reservoir centre)",
+    "reservoir_centre_depth_m": 1260.0,
+    "domain_width_m": 12000.0,
+    "domain_top_m": 900.0,
+    "domain_bottom_m": -3100.0,
+    "reservoir_thickness_m": 100.0,
+    "caprock_thickness_m": 106.0,
+    "fault_length_m": 1800.0,
+    "completion_length_m": 20.0,
+    "well_side": "footwall (x = +well_fault_distance_m); the fault dips west, the Alpha closure lies in its footwall",
+    "hanging_wall_offset": "self_juxtaposed: 0 m throw; bounding: throw of 150 m (1.5 reservoir thicknesses), footwall reservoir juxtaposed against hanging-wall shale"
+  },
+  "fluid": {
+    "model": "single-phase brine proxy",
+    "density_kg_m3": 1025.0,
+    "dynamic_viscosity_pa_s": 0.001,
+    "compressibility_pa_inverse": 4.4e-10
+  },
+  "reservoir": {
+    "name": "Sognefjord Formation",
+    "porosity": 0.26,
+    "young_modulus_pa": 2.63e9,
+    "poisson_ratio": 0.34,
+    "biot_coefficient": 1.0,
+    "specific_storage_pa_inverse": 2.2e-10,
+    "intrinsic_permeability": "10**reservoir_log10_permeability_m2"
+  },
+  "surrounding_rock": {
+    "name": "Draupne/Heather shale (caprock, underburden and hanging-wall shale)",
+    "porosity": 0.10,
+    "young_modulus_pa": 2.15e9,
+    "poisson_ratio": 0.37,
+    "biot_coefficient": 1.0,
+    "specific_storage_pa_inverse": 7.0e-11,
+    "intrinsic_permeability_m2": 1.0e-19
+  },
+  "fracture_interface": {
+    "constitutive_model": "linear elastic pre-slip interface",
+    "initial_aperture_m": 1.0e-4,
+    "normal_stiffness_pa_per_m": 1.0e11,
+    "shear_stiffness_pa_per_m": 1.0e11,
+    "specific_storage_pa_inverse": 1.0e-12,
+    "biot_coefficient": 1.0,
+    "failure_evaluation": "post-process 100 m patch-averaged Coulomb margin with the fault-rock friction and cohesion of the scenario"
+  },
+  "in_situ": {
+    "vertical_stress_mpa": 22.25,
+    "source": "Rahman et al. (2021) Table 2: Sv 22.25 +/- 0.65, Sh 16.85 +/- 0.95, Pp 10.48 +/- 1.32 MPa; Sh = SH (normal faulting)"
+  },
+  "operation": {
+    "horizon_years": 2.0,
+    "pressure_ramp_years": 1.0,
+    "completion_pressure": "initial_pressure_mpa + injection_intensity_mpa * ramp(t)"
+  },
+  "sources": {
+    "rahman2021": "https://doi.org/10.1016/j.ijggc.2021.103315",
+    "rahman2022": "https://doi.org/10.3390/en15041407",
+    "michie2021": "https://doi.org/10.5194/se-12-1259-2021",
+    "skurtveit2023": "https://doi.org/10.1016/j.ijggc.2023.103881"
+  }
+}
