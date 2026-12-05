@@ -12,7 +12,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 METHODS = [
-    ("minimal_active_u", "Mor-AL-Fault", "#2a78d6", "o"),
+    ("minimal_active_u", "Active-U, per-factor GP", "#2a78d6", "o"),
     ("lvgp_active_u", "LVGP Active-U", "#eb6834", "s"),
     ("factor_sur", "Approximate SUR", "#1baf7a", "D"),
     ("random_continuation", "Random continuation", "#eda100", "^"),

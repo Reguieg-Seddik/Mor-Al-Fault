@@ -20,7 +20,7 @@ ARMS = [
     ("balanced_qmc", "Balanced QMC", "#e87ba4"),
     ("random_continuation", "Random", "#eda100"),
     ("lvgp_active_u", "LVGP Active-U", "#eb6834"),
-    ("mor_al_fault", "Mor-AL-Fault", "#2a78d6"),
+    ("mor_al_fault", "Active-U, per-factor GP", "#2a78d6"),
     ("mor_al_fault_m0r", "Mor-AL-Fault + M0-R prior", "#1baf7a"),
 ]
 
