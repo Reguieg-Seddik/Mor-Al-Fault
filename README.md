@@ -94,4 +94,4 @@ Seddik Reguieg, University of Oran 2 Mohamed Ben Ahmed, Algeria. Use the e-mail 
 
 ## Citation
 
-If you use this code or data, please cite the paper above and the archived release: S. Reguieg and Y. Omari (2026). *Mor-AL-Fault* (version 1.2.0). Zenodo. All versions: https://doi.org/10.5281/zenodo.24632795
+If you use this code or data, please cite the paper above and the archived release: S. Reguieg and Y. Omari (2026). *Mor-AL-Fault* (version 1.2.0). Zenodo. https://doi.org/10.5281/zenodo.24860305. All versions: https://doi.org/10.5281/zenodo.24632795
