@@ -1,0 +1,33 @@
+{
+ "status": "posthoc_not_registered",
+ "results": {
+  "synthetic M1/M2: zero-mean Active-U - QMC, B=150": {
+   "n": 40,
+   "mean": 0.08452980784325266,
+   "sd": 0.06374298671323987,
+   "mde_80": 0.028962273366555026,
+   "min_signflip_p": null
+  },
+  "open reservoirs: M0-R+Active-U - M0-R+QMC, B=72": {
+   "n": 12,
+   "mean": 0.015943696286250763,
+   "sd": 0.033997134801266156,
+   "mde_80": 0.030193311712707914,
+   "min_signflip_p": 0.00048828125
+  },
+  "closed compartments: M0-R+Active-U - M0-R+QMC, B=108": {
+   "n": 12,
+   "mean": 0.09649122807017545,
+   "sd": 0.08346962748407989,
+   "mde_80": 0.07413049646397188,
+   "min_signflip_p": 0.00048828125
+  },
+  "Smeaheia: site M0-R+Active-U - M0-R+QMC, B=128": {
+   "n": 8,
+   "mean": 0.03289473684210528,
+   "sd": 0.048217125332258116,
+   "mde_80": 0.05558543693366323,
+   "min_signflip_p": 0.0078125
+  }
+ }
+}
